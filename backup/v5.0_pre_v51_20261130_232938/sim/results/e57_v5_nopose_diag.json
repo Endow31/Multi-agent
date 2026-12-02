@@ -1,0 +1,2463 @@
+{
+ "version": "v5.0",
+ "n_failed": 126,
+ "gates": [
+  "beta",
+  "exposure",
+  "downward",
+  "clearance",
+  "distance",
+  "incidence",
+  "coverage",
+  "fov",
+  "centering",
+  "standoff",
+  "hard_V"
+ ],
+ "rows": [
+  {
+   "port": "U_mid",
+   "delta": 0.0,
+   "kappa": 0.0,
+   "L": 0,
+   "exposed": 0.0,
+   "beta": 28.0,
+   "first_missing": "exposure",
+   "missing": [
+    "exposure",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.0,
+   "theta": 61.99,
+   "cover": 0.0,
+   "ctr": 0.99187,
+   "depth": 126.0
+  },
+  {
+   "port": "U_mid",
+   "delta": 0.0,
+   "kappa": 0.0,
+   "L": 8,
+   "exposed": 0.0,
+   "beta": 24.132,
+   "first_missing": "exposure",
+   "missing": [
+    "exposure",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.0,
+   "theta": 59.4458,
+   "cover": 0.0,
+   "ctr": 0.914569,
+   "depth": 125.4885
+  },
+  {
+   "port": "U_mid",
+   "delta": 0.0,
+   "kappa": 0.0,
+   "L": 16,
+   "exposed": 0.5714285714285714,
+   "beta": 28.0,
+   "first_missing": "exposure",
+   "missing": [
+    "exposure",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.566659,
+   "theta": 61.99,
+   "cover": 0.571429,
+   "ctr": 0.99187,
+   "depth": 126.0
+  },
+  {
+   "port": "U_mid",
+   "delta": 0.0,
+   "kappa": 1.0,
+   "L": 0,
+   "exposed": 1.0,
+   "beta": 22.211,
+   "first_missing": "incidence",
+   "missing": [
+    "incidence",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.0,
+   "theta": 123.0492,
+   "cover": 0.0,
+   "ctr": 0.637413,
+   "depth": 125.2572
+  },
+  {
+   "port": "U_mid",
+   "delta": 0.0,
+   "kappa": 1.0,
+   "L": 8,
+   "exposed": 1.0,
+   "beta": 28.0,
+   "first_missing": "incidence",
+   "missing": [
+    "incidence",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.0,
+   "theta": 113.1175,
+   "cover": 0.0,
+   "ctr": 0.989352,
+   "depth": 127.3203
+  },
+  {
+   "port": "U_mid",
+   "delta": 0.0,
+   "kappa": 1.0,
+   "L": 16,
+   "exposed": 1.0,
+   "beta": 28.0,
+   "first_missing": "incidence",
+   "missing": [
+    "incidence",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.0,
+   "theta": 93.6907,
+   "cover": 0.0,
+   "ctr": 0.993104,
+   "depth": 125.1068
+  },
+  {
+   "port": "U_mid",
+   "delta": 0.0,
+   "kappa": 1.0,
+   "L": 20,
+   "exposed": 1.0,
+   "beta": 28.0,
+   "first_missing": "incidence",
+   "missing": [
+    "incidence",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.0,
+   "theta": 88.1529,
+   "cover": 0.0,
+   "ctr": 0.990168,
+   "depth": 129.8654
+  },
+  {
+   "port": "U_mid",
+   "delta": 0.0,
+   "kappa": 1.0,
+   "L": 24,
+   "exposed": 1.0,
+   "beta": 32.0,
+   "first_missing": "centering",
+   "missing": [
+    "centering",
+    "hard_V"
+   ],
+   "n_gates_ok": 9,
+   "V": 0.056567,
+   "theta": 61.843,
+   "cover": 0.959184,
+   "ctr": 0.067413,
+   "depth": 49.4715
+  },
+  {
+   "port": "U_mid",
+   "delta": 0.0,
+   "kappa": 1.0,
+   "L": 28,
+   "exposed": 1.0,
+   "beta": 31.858,
+   "first_missing": "centering",
+   "missing": [
+    "centering",
+    "hard_V"
+   ],
+   "n_gates_ok": 9,
+   "V": 0.236035,
+   "theta": 62.1504,
+   "cover": 1.0,
+   "ctr": 0.236035,
+   "depth": 66.3556
+  },
+  {
+   "port": "U_mid",
+   "delta": 0.0,
+   "kappa": 1.0,
+   "L": 40,
+   "exposed": 1.0,
+   "beta": 24.0,
+   "first_missing": "hard_V",
+   "missing": [
+    "hard_V"
+   ],
+   "n_gates_ok": 10,
+   "V": 0.77687,
+   "theta": 61.9057,
+   "cover": 1.0,
+   "ctr": 0.77687,
+   "depth": 56.874
+  },
+  {
+   "port": "U_mid",
+   "delta": 30.0,
+   "kappa": 0.0,
+   "L": 0,
+   "exposed": 0.0,
+   "beta": 26.826,
+   "first_missing": "exposure",
+   "missing": [
+    "exposure",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.0,
+   "theta": 62.9016,
+   "cover": 0.0,
+   "ctr": 0.990399,
+   "depth": 115.4275
+  },
+  {
+   "port": "U_mid",
+   "delta": 30.0,
+   "kappa": 0.0,
+   "L": 8,
+   "exposed": 0.0,
+   "beta": 24.312,
+   "first_missing": "exposure",
+   "missing": [
+    "exposure",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.0,
+   "theta": 59.9489,
+   "cover": 0.0,
+   "ctr": 0.867348,
+   "depth": 116.5834
+  },
+  {
+   "port": "U_mid",
+   "delta": 30.0,
+   "kappa": 0.0,
+   "L": 16,
+   "exposed": 0.5714285714285714,
+   "beta": 26.826,
+   "first_missing": "exposure",
+   "missing": [
+    "exposure",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.565762,
+   "theta": 62.9016,
+   "cover": 0.571429,
+   "ctr": 0.990399,
+   "depth": 115.4275
+  },
+  {
+   "port": "U_mid",
+   "delta": 30.0,
+   "kappa": 1.0,
+   "L": 0,
+   "exposed": 1.0,
+   "beta": 34.842,
+   "first_missing": "incidence",
+   "missing": [
+    "incidence",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.0,
+   "theta": 96.7513,
+   "cover": 0.0,
+   "ctr": 0.939276,
+   "depth": 49.8685
+  },
+  {
+   "port": "U_mid",
+   "delta": 30.0,
+   "kappa": 1.0,
+   "L": 8,
+   "exposed": 1.0,
+   "beta": 26.826,
+   "first_missing": "incidence",
+   "missing": [
+    "incidence",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.0,
+   "theta": 112.5482,
+   "cover": 0.0,
+   "ctr": 0.991538,
+   "depth": 116.7396
+  },
+  {
+   "port": "U_mid",
+   "delta": 30.0,
+   "kappa": 1.0,
+   "L": 16,
+   "exposed": 1.0,
+   "beta": 36.0,
+   "first_missing": "beta",
+   "missing": [
+    "beta",
+    "hard_V"
+   ],
+   "n_gates_ok": 9,
+   "V": 0.535376,
+   "theta": 59.9196,
+   "cover": 1.0,
+   "ctr": 0.663951,
+   "depth": 43.4015
+  },
+  {
+   "port": "U_mid",
+   "delta": 30.0,
+   "kappa": 1.0,
+   "L": 20,
+   "exposed": 1.0,
+   "beta": 34.842,
+   "first_missing": "hard_V",
+   "missing": [
+    "hard_V"
+   ],
+   "n_gates_ok": 10,
+   "V": 0.68253,
+   "theta": 60.9403,
+   "cover": 0.979592,
+   "ctr": 0.749152,
+   "depth": 48.3165
+  },
+  {
+   "port": "U_mid",
+   "delta": 70.0,
+   "kappa": 0.0,
+   "L": 0,
+   "exposed": 0.0,
+   "beta": 21.285,
+   "first_missing": "exposure",
+   "missing": [
+    "exposure",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.0,
+   "theta": 61.9953,
+   "cover": 0.0,
+   "ctr": 0.970496,
+   "depth": 75.4739
+  },
+  {
+   "port": "U_mid",
+   "delta": 70.0,
+   "kappa": 0.0,
+   "L": 8,
+   "exposed": 0.0,
+   "beta": 21.557,
+   "first_missing": "exposure",
+   "missing": [
+    "exposure",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.0,
+   "theta": 54.248,
+   "cover": 0.0,
+   "ctr": 0.734081,
+   "depth": 43.5631
+  },
+  {
+   "port": "U_mid",
+   "delta": 70.0,
+   "kappa": 0.0,
+   "L": 16,
+   "exposed": 0.5714285714285714,
+   "beta": 21.285,
+   "first_missing": "exposure",
+   "missing": [
+    "exposure",
+    "coverage",
+    "fov",
+    "hard_V"
+   ],
+   "n_gates_ok": 7,
+   "V": 0.524729,
+   "theta": 59.473,
+   "cover": 0.55102,
+   "ctr": 0.952286,
+   "depth": 79.5781
+  },
+  {
+   "port": "U_mid",
+   "delta": 70.0,
+   "kappa": 1.0,
+   "L": 0,
+   "exposed": 1.0,
+   "beta": 30.949,
+   "first_missing": "incidence",
+   "missing": [
+    "incidence",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.0,
+   "theta": 92.8997,
+   "cover": 0.0,
+   "ctr": 0.835898,
+   "depth": 58.2095
+  },
+  {
+   "port": "U_mid",
+   "delta": 70.0,
+   "kappa": 1.0,
+   "L": 8,
+   "exposed": 1.0,
+   "beta": 31.281,
+   "first_missing": "incidence",
+   "missing": [
+    "incidence",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.0,
+   "theta": 99.7163,
+   "cover": 0.0,
+   "ctr": 0.991942,
+   "depth": 118.924
+  },
+  {
+   "port": "U_mid",
+   "delta": 70.0,
+   "kappa": 1.0,
+   "L": 16,
+   "exposed": 1.0,
+   "beta": 54.579,
+   "first_missing": "beta",
+   "missing": [
+    "beta",
+    "downward",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.732261,
+   "theta": 63.6648,
+   "cover": 0.918367,
+   "ctr": 0.793738,
+   "depth": 112.6636
+  },
+  {
+   "port": "U_mid",
+   "delta": 70.0,
+   "kappa": 1.0,
+   "L": 20,
+   "exposed": 1.0,
+   "beta": 45.042,
+   "first_missing": "beta",
+   "missing": [
+    "beta",
+    "downward"
+   ],
+   "n_gates_ok": 9,
+   "V": 0.986575,
+   "theta": 61.0754,
+   "cover": 1.0,
+   "ctr": 0.986575,
+   "depth": 106.7918
+  },
+  {
+   "port": "U_mid",
+   "delta": 70.0,
+   "kappa": 1.0,
+   "L": 24,
+   "exposed": 1.0,
+   "beta": 39.204,
+   "first_missing": "beta",
+   "missing": [
+    "beta"
+   ],
+   "n_gates_ok": 10,
+   "V": 0.990898,
+   "theta": 61.9947,
+   "cover": 1.0,
+   "ctr": 0.990898,
+   "depth": 119.6003
+  },
+  {
+   "port": "U_left",
+   "delta": 0.0,
+   "kappa": 0.0,
+   "L": 0,
+   "exposed": 0.0,
+   "beta": 23.905,
+   "first_missing": "exposure",
+   "missing": [
+    "exposure",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.0,
+   "theta": 64.2786,
+   "cover": 0.0,
+   "ctr": 0.909949,
+   "depth": 124.4763
+  },
+  {
+   "port": "U_left",
+   "delta": 0.0,
+   "kappa": 0.0,
+   "L": 8,
+   "exposed": 0.0,
+   "beta": 21.0,
+   "first_missing": "exposure",
+   "missing": [
+    "exposure",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.0,
+   "theta": 61.4809,
+   "cover": 0.0,
+   "ctr": 0.891762,
+   "depth": 112.4763
+  },
+  {
+   "port": "U_left",
+   "delta": 0.0,
+   "kappa": 0.0,
+   "L": 16,
+   "exposed": 0.5714285714285714,
+   "beta": 23.905,
+   "first_missing": "exposure",
+   "missing": [
+    "exposure",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.52224,
+   "theta": 64.2786,
+   "cover": 0.571429,
+   "ctr": 0.909949,
+   "depth": 124.4763
+  },
+  {
+   "port": "U_left",
+   "delta": 0.0,
+   "kappa": 1.0,
+   "L": 0,
+   "exposed": 1.0,
+   "beta": 25.0,
+   "first_missing": "incidence",
+   "missing": [
+    "incidence",
+    "coverage",
+    "fov",
+    "hard_V"
+   ],
+   "n_gates_ok": 7,
+   "V": 0.0,
+   "theta": 115.9882,
+   "cover": 0.0,
+   "ctr": 0.993111,
+   "depth": 126.4218
+  },
+  {
+   "port": "U_left",
+   "delta": 0.0,
+   "kappa": 1.0,
+   "L": 8,
+   "exposed": 1.0,
+   "beta": 29.0,
+   "first_missing": "incidence",
+   "missing": [
+    "incidence",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.0,
+   "theta": 105.8795,
+   "cover": 0.0,
+   "ctr": 0.897375,
+   "depth": 95.8466
+  },
+  {
+   "port": "U_left",
+   "delta": 0.0,
+   "kappa": 1.0,
+   "L": 16,
+   "exposed": 1.0,
+   "beta": 25.0,
+   "first_missing": "incidence",
+   "missing": [
+    "incidence",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.0,
+   "theta": 91.4916,
+   "cover": 0.0,
+   "ctr": 0.992991,
+   "depth": 124.1558
+  },
+  {
+   "port": "U_left",
+   "delta": 0.0,
+   "kappa": 1.0,
+   "L": 20,
+   "exposed": 1.0,
+   "beta": 32.707,
+   "first_missing": "centering",
+   "missing": [
+    "centering",
+    "hard_V"
+   ],
+   "n_gates_ok": 9,
+   "V": 0.0,
+   "theta": 61.8156,
+   "cover": 0.918367,
+   "ctr": 0.0,
+   "depth": 48.5278
+  },
+  {
+   "port": "U_left",
+   "delta": 0.0,
+   "kappa": 1.0,
+   "L": 24,
+   "exposed": 1.0,
+   "beta": 28.447,
+   "first_missing": "centering",
+   "missing": [
+    "centering",
+    "hard_V"
+   ],
+   "n_gates_ok": 9,
+   "V": 0.13703,
+   "theta": 62.3558,
+   "cover": 0.918367,
+   "ctr": 0.172253,
+   "depth": 54.8529
+  },
+  {
+   "port": "U_left",
+   "delta": 0.0,
+   "kappa": 1.0,
+   "L": 28,
+   "exposed": 1.0,
+   "beta": 28.447,
+   "first_missing": "centering",
+   "missing": [
+    "centering",
+    "hard_V"
+   ],
+   "n_gates_ok": 9,
+   "V": 0.405949,
+   "theta": 63.0364,
+   "cover": 0.938776,
+   "ctr": 0.443181,
+   "depth": 77.8875
+  },
+  {
+   "port": "U_left",
+   "delta": 0.0,
+   "kappa": 1.0,
+   "L": 40,
+   "exposed": 1.0,
+   "beta": 21.0,
+   "first_missing": "hard_V",
+   "missing": [
+    "hard_V"
+   ],
+   "n_gates_ok": 10,
+   "V": 0.832965,
+   "theta": 62.2285,
+   "cover": 0.979592,
+   "ctr": 0.851966,
+   "depth": 68.883
+  },
+  {
+   "port": "U_left",
+   "delta": 30.0,
+   "kappa": 0.0,
+   "L": 0,
+   "exposed": 0.0,
+   "beta": 21.384,
+   "first_missing": "exposure",
+   "missing": [
+    "exposure",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.0,
+   "theta": 61.6883,
+   "cover": 0.0,
+   "ctr": 0.983922,
+   "depth": 90.1618
+  },
+  {
+   "port": "U_left",
+   "delta": 30.0,
+   "kappa": 0.0,
+   "L": 8,
+   "exposed": 0.0,
+   "beta": 21.384,
+   "first_missing": "exposure",
+   "missing": [
+    "exposure",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.0,
+   "theta": 63.1238,
+   "cover": 0.0,
+   "ctr": 0.824993,
+   "depth": 126.5349
+  },
+  {
+   "port": "U_left",
+   "delta": 30.0,
+   "kappa": 0.0,
+   "L": 16,
+   "exposed": 0.5714285714285714,
+   "beta": 21.384,
+   "first_missing": "exposure",
+   "missing": [
+    "exposure",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.563891,
+   "theta": 61.8975,
+   "cover": 0.571429,
+   "ctr": 0.978479,
+   "depth": 95.358
+  },
+  {
+   "port": "U_left",
+   "delta": 30.0,
+   "kappa": 1.0,
+   "L": 0,
+   "exposed": 1.0,
+   "beta": 33.0,
+   "first_missing": "incidence",
+   "missing": [
+    "incidence",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.0,
+   "theta": 92.791,
+   "cover": 0.0,
+   "ctr": 0.96294,
+   "depth": 54.2042
+  },
+  {
+   "port": "U_left",
+   "delta": 30.0,
+   "kappa": 1.0,
+   "L": 8,
+   "exposed": 1.0,
+   "beta": 32.083,
+   "first_missing": "incidence",
+   "missing": [
+    "incidence",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.0,
+   "theta": 102.2358,
+   "cover": 0.0,
+   "ctr": 0.991711,
+   "depth": 115.9145
+  },
+  {
+   "port": "U_left",
+   "delta": 30.0,
+   "kappa": 1.0,
+   "L": 16,
+   "exposed": 1.0,
+   "beta": 32.707,
+   "first_missing": "hard_V",
+   "missing": [
+    "hard_V"
+   ],
+   "n_gates_ok": 10,
+   "V": 0.711819,
+   "theta": 61.3874,
+   "cover": 0.959184,
+   "ctr": 0.806898,
+   "depth": 48.0821
+  },
+  {
+   "port": "U_left",
+   "delta": 70.0,
+   "kappa": 0.0,
+   "L": 0,
+   "exposed": 0.0,
+   "beta": 21.384,
+   "first_missing": "exposure",
+   "missing": [
+    "exposure",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.0,
+   "theta": 63.0046,
+   "cover": 0.0,
+   "ctr": 0.819066,
+   "depth": 50.3169
+  },
+  {
+   "port": "U_left",
+   "delta": 70.0,
+   "kappa": 0.0,
+   "L": 8,
+   "exposed": 0.0,
+   "beta": 1.077,
+   "first_missing": "beta",
+   "missing": [
+    "beta",
+    "exposure",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 7,
+   "V": 0.0,
+   "theta": 43.0326,
+   "cover": 0.0,
+   "ctr": 0.986801,
+   "depth": 120.1714
+  },
+  {
+   "port": "U_left",
+   "delta": 70.0,
+   "kappa": 0.0,
+   "L": 16,
+   "exposed": 0.5714285714285714,
+   "beta": 21.384,
+   "first_missing": "exposure",
+   "missing": [
+    "exposure",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.466489,
+   "theta": 63.0046,
+   "cover": 0.55102,
+   "ctr": 0.819066,
+   "depth": 50.3169
+  },
+  {
+   "port": "U_left",
+   "delta": 70.0,
+   "kappa": 0.0,
+   "L": 20,
+   "exposed": 1.0,
+   "beta": 13.538,
+   "first_missing": "beta",
+   "missing": [
+    "beta"
+   ],
+   "n_gates_ok": 10,
+   "V": 0.988562,
+   "theta": 61.3702,
+   "cover": 1.0,
+   "ctr": 0.988562,
+   "depth": 122.2235
+  },
+  {
+   "port": "U_left",
+   "delta": 70.0,
+   "kappa": 0.0,
+   "L": 24,
+   "exposed": 1.0,
+   "beta": 13.538,
+   "first_missing": "beta",
+   "missing": [
+    "beta"
+   ],
+   "n_gates_ok": 10,
+   "V": 0.988564,
+   "theta": 61.3702,
+   "cover": 1.0,
+   "ctr": 0.988564,
+   "depth": 122.2235
+  },
+  {
+   "port": "U_left",
+   "delta": 70.0,
+   "kappa": 0.0,
+   "L": 28,
+   "exposed": 1.0,
+   "beta": 13.538,
+   "first_missing": "beta",
+   "missing": [
+    "beta"
+   ],
+   "n_gates_ok": 10,
+   "V": 0.988564,
+   "theta": 61.3702,
+   "cover": 1.0,
+   "ctr": 0.988564,
+   "depth": 122.2235
+  },
+  {
+   "port": "U_left",
+   "delta": 70.0,
+   "kappa": 0.0,
+   "L": 32,
+   "exposed": 1.0,
+   "beta": 13.538,
+   "first_missing": "beta",
+   "missing": [
+    "beta"
+   ],
+   "n_gates_ok": 10,
+   "V": 0.988564,
+   "theta": 61.3702,
+   "cover": 1.0,
+   "ctr": 0.988564,
+   "depth": 122.2235
+  },
+  {
+   "port": "U_left",
+   "delta": 70.0,
+   "kappa": 0.0,
+   "L": 36,
+   "exposed": 1.0,
+   "beta": 13.538,
+   "first_missing": "beta",
+   "missing": [
+    "beta"
+   ],
+   "n_gates_ok": 10,
+   "V": 0.988564,
+   "theta": 61.3702,
+   "cover": 1.0,
+   "ctr": 0.988564,
+   "depth": 122.2235
+  },
+  {
+   "port": "U_left",
+   "delta": 70.0,
+   "kappa": 0.0,
+   "L": 40,
+   "exposed": 1.0,
+   "beta": 13.538,
+   "first_missing": "beta",
+   "missing": [
+    "beta"
+   ],
+   "n_gates_ok": 10,
+   "V": 0.988564,
+   "theta": 61.3702,
+   "cover": 1.0,
+   "ctr": 0.988564,
+   "depth": 122.2235
+  },
+  {
+   "port": "U_left",
+   "delta": 70.0,
+   "kappa": 0.0,
+   "L": 44,
+   "exposed": 1.0,
+   "beta": 13.538,
+   "first_missing": "beta",
+   "missing": [
+    "beta"
+   ],
+   "n_gates_ok": 10,
+   "V": 0.988564,
+   "theta": 61.3702,
+   "cover": 1.0,
+   "ctr": 0.988564,
+   "depth": 122.2235
+  },
+  {
+   "port": "U_left",
+   "delta": 70.0,
+   "kappa": 1.0,
+   "L": 0,
+   "exposed": 1.0,
+   "beta": 28.513,
+   "first_missing": "incidence",
+   "missing": [
+    "incidence",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.0,
+   "theta": 96.1646,
+   "cover": 0.0,
+   "ctr": 0.973632,
+   "depth": 77.1205
+  },
+  {
+   "port": "U_left",
+   "delta": 70.0,
+   "kappa": 1.0,
+   "L": 8,
+   "exposed": 1.0,
+   "beta": 28.862,
+   "first_missing": "incidence",
+   "missing": [
+    "incidence",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.0,
+   "theta": 95.9761,
+   "cover": 0.0,
+   "ctr": 0.991617,
+   "depth": 120.6768
+  },
+  {
+   "port": "U_left",
+   "delta": 70.0,
+   "kappa": 1.0,
+   "L": 16,
+   "exposed": 1.0,
+   "beta": 30.504,
+   "first_missing": "downward",
+   "missing": [
+    "downward",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.592218,
+   "theta": 63.3797,
+   "cover": 0.714286,
+   "ctr": 0.847178,
+   "depth": 50.0271
+  },
+  {
+   "port": "U_left",
+   "delta": 70.0,
+   "kappa": 1.0,
+   "L": 20,
+   "exposed": 1.0,
+   "beta": 34.778,
+   "first_missing": "downward",
+   "missing": [
+    "downward"
+   ],
+   "n_gates_ok": 10,
+   "V": 0.985025,
+   "theta": 60.4552,
+   "cover": 1.0,
+   "ctr": 0.985025,
+   "depth": 93.7911
+  },
+  {
+   "port": "U_right",
+   "delta": 0.0,
+   "kappa": 0.0,
+   "L": 0,
+   "exposed": 0.0,
+   "beta": 30.0,
+   "first_missing": "exposure",
+   "missing": [
+    "exposure",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.0,
+   "theta": 59.9908,
+   "cover": 0.0,
+   "ctr": 0.992182,
+   "depth": 130.0
+  },
+  {
+   "port": "U_right",
+   "delta": 0.0,
+   "kappa": 0.0,
+   "L": 8,
+   "exposed": 0.0,
+   "beta": 27.133,
+   "first_missing": "exposure",
+   "missing": [
+    "exposure",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.0,
+   "theta": 58.1514,
+   "cover": 0.0,
+   "ctr": 0.914383,
+   "depth": 129.4641
+  },
+  {
+   "port": "U_right",
+   "delta": 0.0,
+   "kappa": 0.0,
+   "L": 16,
+   "exposed": 0.5714285714285714,
+   "beta": 30.0,
+   "first_missing": "exposure",
+   "missing": [
+    "exposure",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.566907,
+   "theta": 59.9908,
+   "cover": 0.571429,
+   "ctr": 0.992182,
+   "depth": 130.0
+  },
+  {
+   "port": "U_right",
+   "delta": 0.0,
+   "kappa": 1.0,
+   "L": 0,
+   "exposed": 1.0,
+   "beta": 25.777,
+   "first_missing": "incidence",
+   "missing": [
+    "incidence",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.0,
+   "theta": 123.9563,
+   "cover": 0.0,
+   "ctr": 0.643,
+   "depth": 129.3209
+  },
+  {
+   "port": "U_right",
+   "delta": 0.0,
+   "kappa": 1.0,
+   "L": 8,
+   "exposed": 1.0,
+   "beta": 32.786,
+   "first_missing": "incidence",
+   "missing": [
+    "incidence",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.0,
+   "theta": 113.0921,
+   "cover": 0.0,
+   "ctr": 0.926443,
+   "depth": 125.0088
+  },
+  {
+   "port": "U_right",
+   "delta": 0.0,
+   "kappa": 1.0,
+   "L": 16,
+   "exposed": 1.0,
+   "beta": 30.0,
+   "first_missing": "incidence",
+   "missing": [
+    "incidence",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.0,
+   "theta": 96.5068,
+   "cover": 0.0,
+   "ctr": 0.993476,
+   "depth": 129.1055
+  },
+  {
+   "port": "U_right",
+   "delta": 0.0,
+   "kappa": 1.0,
+   "L": 20,
+   "exposed": 1.0,
+   "beta": 30.0,
+   "first_missing": "incidence",
+   "missing": [
+    "incidence",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.0,
+   "theta": 91.0953,
+   "cover": 0.0,
+   "ctr": 0.990017,
+   "depth": 127.7647
+  },
+  {
+   "port": "U_right",
+   "delta": 0.0,
+   "kappa": 1.0,
+   "L": 24,
+   "exposed": 1.0,
+   "beta": 33.442,
+   "first_missing": "centering",
+   "missing": [
+    "centering",
+    "hard_V"
+   ],
+   "n_gates_ok": 9,
+   "V": 0.0,
+   "theta": 61.475,
+   "cover": 0.938776,
+   "ctr": 0.002649,
+   "depth": 41.3023
+  },
+  {
+   "port": "U_right",
+   "delta": 0.0,
+   "kappa": 1.0,
+   "L": 28,
+   "exposed": 1.0,
+   "beta": 33.858,
+   "first_missing": "centering",
+   "missing": [
+    "centering",
+    "hard_V"
+   ],
+   "n_gates_ok": 9,
+   "V": 0.046779,
+   "theta": 62.2348,
+   "cover": 0.959184,
+   "ctr": 0.056588,
+   "depth": 57.9808
+  },
+  {
+   "port": "U_right",
+   "delta": 0.0,
+   "kappa": 1.0,
+   "L": 32,
+   "exposed": 1.0,
+   "beta": 30.0,
+   "first_missing": "hard_V",
+   "missing": [
+    "hard_V"
+   ],
+   "n_gates_ok": 10,
+   "V": 0.765406,
+   "theta": 62.724,
+   "cover": 0.959184,
+   "ctr": 0.801078,
+   "depth": 76.1002
+  },
+  {
+   "port": "U_right",
+   "delta": 0.0,
+   "kappa": 1.0,
+   "L": 40,
+   "exposed": 1.0,
+   "beta": 30.0,
+   "first_missing": "centering",
+   "missing": [
+    "centering",
+    "hard_V"
+   ],
+   "n_gates_ok": 9,
+   "V": 0.465757,
+   "theta": 63.0124,
+   "cover": 0.959184,
+   "ctr": 0.490854,
+   "depth": 82.5553
+  },
+  {
+   "port": "U_right",
+   "delta": 30.0,
+   "kappa": 0.0,
+   "L": 0,
+   "exposed": 0.0,
+   "beta": 32.848,
+   "first_missing": "exposure",
+   "missing": [
+    "exposure",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.0,
+   "theta": 64.6024,
+   "cover": 0.0,
+   "ctr": 0.991079,
+   "depth": 119.9343
+  },
+  {
+   "port": "U_right",
+   "delta": 30.0,
+   "kappa": 0.0,
+   "L": 8,
+   "exposed": 0.0,
+   "beta": 26.262,
+   "first_missing": "exposure",
+   "missing": [
+    "exposure",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.0,
+   "theta": 57.8177,
+   "cover": 0.0,
+   "ctr": 0.90346,
+   "depth": 115.7017
+  },
+  {
+   "port": "U_right",
+   "delta": 30.0,
+   "kappa": 0.0,
+   "L": 16,
+   "exposed": 0.5714285714285714,
+   "beta": 28.727,
+   "first_missing": "exposure",
+   "missing": [
+    "exposure",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.567034,
+   "theta": 60.8319,
+   "cover": 0.571429,
+   "ctr": 0.989858,
+   "depth": 125.1305
+  },
+  {
+   "port": "U_right",
+   "delta": 30.0,
+   "kappa": 1.0,
+   "L": 0,
+   "exposed": 1.0,
+   "beta": 22.254,
+   "first_missing": "incidence",
+   "missing": [
+    "incidence",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.0,
+   "theta": 141.2029,
+   "cover": 0.0,
+   "ctr": 0.964435,
+   "depth": 66.0891
+  },
+  {
+   "port": "U_right",
+   "delta": 30.0,
+   "kappa": 1.0,
+   "L": 8,
+   "exposed": 1.0,
+   "beta": 29.28,
+   "first_missing": "incidence",
+   "missing": [
+    "incidence",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.0,
+   "theta": 113.6593,
+   "cover": 0.0,
+   "ctr": 0.972801,
+   "depth": 85.9017
+  },
+  {
+   "port": "U_right",
+   "delta": 30.0,
+   "kappa": 1.0,
+   "L": 16,
+   "exposed": 1.0,
+   "beta": 37.702,
+   "first_missing": "beta",
+   "missing": [
+    "beta",
+    "centering",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.38565,
+   "theta": 59.9699,
+   "cover": 1.0,
+   "ctr": 0.50018,
+   "depth": 42.2515
+  },
+  {
+   "port": "U_right",
+   "delta": 30.0,
+   "kappa": 1.0,
+   "L": 20,
+   "exposed": 1.0,
+   "beta": 37.702,
+   "first_missing": "beta",
+   "missing": [
+    "beta",
+    "hard_V"
+   ],
+   "n_gates_ok": 9,
+   "V": 0.759723,
+   "theta": 61.6301,
+   "cover": 0.959184,
+   "ctr": 0.806154,
+   "depth": 52.3716
+  },
+  {
+   "port": "U_right",
+   "delta": 70.0,
+   "kappa": 0.0,
+   "L": 0,
+   "exposed": 0.0,
+   "beta": 21.445,
+   "first_missing": "exposure",
+   "missing": [
+    "exposure",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.0,
+   "theta": 59.36,
+   "cover": 0.0,
+   "ctr": 0.985242,
+   "depth": 95.3655
+  },
+  {
+   "port": "U_right",
+   "delta": 70.0,
+   "kappa": 0.0,
+   "L": 8,
+   "exposed": 0.0,
+   "beta": 21.445,
+   "first_missing": "exposure",
+   "missing": [
+    "exposure",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.0,
+   "theta": 61.3646,
+   "cover": 0.0,
+   "ctr": 0.911909,
+   "depth": 91.2612
+  },
+  {
+   "port": "U_right",
+   "delta": 70.0,
+   "kappa": 0.0,
+   "L": 16,
+   "exposed": 0.5714285714285714,
+   "beta": 26.198,
+   "first_missing": "exposure",
+   "missing": [
+    "exposure",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.431291,
+   "theta": 64.5892,
+   "cover": 0.55102,
+   "ctr": 0.774724,
+   "depth": 118.3452
+  },
+  {
+   "port": "U_right",
+   "delta": 70.0,
+   "kappa": 1.0,
+   "L": 0,
+   "exposed": 1.0,
+   "beta": 21.208,
+   "first_missing": "incidence",
+   "missing": [
+    "incidence",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.0,
+   "theta": 143.1796,
+   "cover": 0.0,
+   "ctr": 0.937896,
+   "depth": 51.1953
+  },
+  {
+   "port": "U_right",
+   "delta": 70.0,
+   "kappa": 1.0,
+   "L": 8,
+   "exposed": 1.0,
+   "beta": 32.875,
+   "first_missing": "incidence",
+   "missing": [
+    "incidence",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.0,
+   "theta": 100.5124,
+   "cover": 0.0,
+   "ctr": 0.992106,
+   "depth": 124.8174
+  },
+  {
+   "port": "U_right",
+   "delta": 70.0,
+   "kappa": 1.0,
+   "L": 16,
+   "exposed": 1.0,
+   "beta": 52.521,
+   "first_missing": "beta",
+   "missing": [
+    "beta",
+    "downward"
+   ],
+   "n_gates_ok": 9,
+   "V": 0.938239,
+   "theta": 63.3374,
+   "cover": 1.0,
+   "ctr": 0.938239,
+   "depth": 113.8401
+  },
+  {
+   "port": "U_right",
+   "delta": 70.0,
+   "kappa": 1.0,
+   "L": 20,
+   "exposed": 1.0,
+   "beta": 48.463,
+   "first_missing": "beta",
+   "missing": [
+    "beta"
+   ],
+   "n_gates_ok": 10,
+   "V": 0.989525,
+   "theta": 63.182,
+   "cover": 1.0,
+   "ctr": 0.989525,
+   "depth": 125.7713
+  },
+  {
+   "port": "L_low",
+   "delta": 0.0,
+   "kappa": 0.0,
+   "L": 0,
+   "exposed": 0.0,
+   "beta": 22.0,
+   "first_missing": "exposure",
+   "missing": [
+    "exposure",
+    "incidence",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 7,
+   "V": 0.0,
+   "theta": 67.9908,
+   "cover": 0.0,
+   "ctr": 0.992864,
+   "depth": 130.0
+  },
+  {
+   "port": "L_low",
+   "delta": 0.0,
+   "kappa": 0.0,
+   "L": 8,
+   "exposed": 0.0,
+   "beta": 18.133,
+   "first_missing": "beta",
+   "missing": [
+    "beta",
+    "exposure",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 7,
+   "V": 0.0,
+   "theta": 60.5451,
+   "cover": 0.0,
+   "ctr": 0.719056,
+   "depth": 63.5372
+  },
+  {
+   "port": "L_low",
+   "delta": 0.0,
+   "kappa": 0.0,
+   "L": 16,
+   "exposed": 0.5714285714285714,
+   "beta": 18.0,
+   "first_missing": "beta",
+   "missing": [
+    "beta",
+    "exposure",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 7,
+   "V": 0.494157,
+   "theta": 64.3996,
+   "cover": 0.571429,
+   "ctr": 0.886543,
+   "depth": 99.5372
+  },
+  {
+   "port": "L_low",
+   "delta": 0.0,
+   "kappa": 0.0,
+   "L": 20,
+   "exposed": 1.0,
+   "beta": 18.133,
+   "first_missing": "beta",
+   "missing": [
+    "beta",
+    "hard_V"
+   ],
+   "n_gates_ok": 9,
+   "V": 0.829995,
+   "theta": 62.9296,
+   "cover": 1.0,
+   "ctr": 0.829995,
+   "depth": 81.5372
+  },
+  {
+   "port": "L_low",
+   "delta": 0.0,
+   "kappa": 0.0,
+   "L": 24,
+   "exposed": 1.0,
+   "beta": 18.133,
+   "first_missing": "beta",
+   "missing": [
+    "beta",
+    "hard_V"
+   ],
+   "n_gates_ok": 9,
+   "V": 0.829995,
+   "theta": 62.9296,
+   "cover": 1.0,
+   "ctr": 0.829995,
+   "depth": 81.5372
+  },
+  {
+   "port": "L_low",
+   "delta": 0.0,
+   "kappa": 0.0,
+   "L": 28,
+   "exposed": 1.0,
+   "beta": 18.133,
+   "first_missing": "beta",
+   "missing": [
+    "beta",
+    "hard_V"
+   ],
+   "n_gates_ok": 9,
+   "V": 0.829995,
+   "theta": 62.9296,
+   "cover": 1.0,
+   "ctr": 0.829995,
+   "depth": 81.5372
+  },
+  {
+   "port": "L_low",
+   "delta": 0.0,
+   "kappa": 0.0,
+   "L": 32,
+   "exposed": 1.0,
+   "beta": 18.133,
+   "first_missing": "beta",
+   "missing": [
+    "beta",
+    "hard_V"
+   ],
+   "n_gates_ok": 9,
+   "V": 0.829995,
+   "theta": 62.9296,
+   "cover": 1.0,
+   "ctr": 0.829995,
+   "depth": 81.5372
+  },
+  {
+   "port": "L_low",
+   "delta": 0.0,
+   "kappa": 0.0,
+   "L": 36,
+   "exposed": 1.0,
+   "beta": 18.133,
+   "first_missing": "beta",
+   "missing": [
+    "beta",
+    "hard_V"
+   ],
+   "n_gates_ok": 9,
+   "V": 0.829995,
+   "theta": 62.9296,
+   "cover": 1.0,
+   "ctr": 0.829995,
+   "depth": 81.5372
+  },
+  {
+   "port": "L_low",
+   "delta": 0.0,
+   "kappa": 0.0,
+   "L": 40,
+   "exposed": 1.0,
+   "beta": 18.133,
+   "first_missing": "beta",
+   "missing": [
+    "beta",
+    "hard_V"
+   ],
+   "n_gates_ok": 9,
+   "V": 0.829995,
+   "theta": 62.9296,
+   "cover": 1.0,
+   "ctr": 0.829995,
+   "depth": 81.5372
+  },
+  {
+   "port": "L_low",
+   "delta": 0.0,
+   "kappa": 0.0,
+   "L": 44,
+   "exposed": 1.0,
+   "beta": 18.133,
+   "first_missing": "beta",
+   "missing": [
+    "beta",
+    "hard_V"
+   ],
+   "n_gates_ok": 9,
+   "V": 0.829995,
+   "theta": 62.9296,
+   "cover": 1.0,
+   "ctr": 0.829995,
+   "depth": 81.5372
+  },
+  {
+   "port": "L_low",
+   "delta": 0.0,
+   "kappa": 1.0,
+   "L": 0,
+   "exposed": 1.0,
+   "beta": 22.0,
+   "first_missing": "incidence",
+   "missing": [
+    "incidence",
+    "coverage",
+    "fov",
+    "hard_V"
+   ],
+   "n_gates_ok": 7,
+   "V": 0.0,
+   "theta": 112.9428,
+   "cover": 0.0,
+   "ctr": 0.993373,
+   "depth": 125.2923
+  },
+  {
+   "port": "L_low",
+   "delta": 0.0,
+   "kappa": 1.0,
+   "L": 8,
+   "exposed": 1.0,
+   "beta": 26.0,
+   "first_missing": "incidence",
+   "missing": [
+    "incidence",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.0,
+   "theta": 105.0605,
+   "cover": 0.0,
+   "ctr": 0.953101,
+   "depth": 124.7629
+  },
+  {
+   "port": "L_low",
+   "delta": 0.0,
+   "kappa": 1.0,
+   "L": 16,
+   "exposed": 1.0,
+   "beta": 22.0,
+   "first_missing": "incidence",
+   "missing": [
+    "incidence",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.0,
+   "theta": 87.6552,
+   "cover": 0.0,
+   "ctr": 0.993505,
+   "depth": 129.1702
+  },
+  {
+   "port": "L_low",
+   "delta": 0.0,
+   "kappa": 1.0,
+   "L": 20,
+   "exposed": 1.0,
+   "beta": 29.71,
+   "first_missing": "centering",
+   "missing": [
+    "centering",
+    "hard_V"
+   ],
+   "n_gates_ok": 9,
+   "V": 0.0,
+   "theta": 60.5467,
+   "cover": 1.0,
+   "ctr": 0.0,
+   "depth": 47.9202
+  },
+  {
+   "port": "L_low",
+   "delta": 0.0,
+   "kappa": 1.0,
+   "L": 24,
+   "exposed": 1.0,
+   "beta": 25.86,
+   "first_missing": "centering",
+   "missing": [
+    "centering",
+    "hard_V"
+   ],
+   "n_gates_ok": 9,
+   "V": 0.471239,
+   "theta": 62.2548,
+   "cover": 1.0,
+   "ctr": 0.471239,
+   "depth": 66.1959
+  },
+  {
+   "port": "L_low",
+   "delta": 0.0,
+   "kappa": 1.0,
+   "L": 28,
+   "exposed": 1.0,
+   "beta": 22.0,
+   "first_missing": "hard_V",
+   "missing": [
+    "hard_V"
+   ],
+   "n_gates_ok": 10,
+   "V": 0.765517,
+   "theta": 62.2703,
+   "cover": 0.959184,
+   "ctr": 0.80072,
+   "depth": 60.5627
+  },
+  {
+   "port": "L_low",
+   "delta": 0.0,
+   "kappa": 1.0,
+   "L": 40,
+   "exposed": 1.0,
+   "beta": 14.0,
+   "first_missing": "beta",
+   "missing": [
+    "beta"
+   ],
+   "n_gates_ok": 10,
+   "V": 0.991609,
+   "theta": 62.7258,
+   "cover": 1.0,
+   "ctr": 0.991609,
+   "depth": 129.8738
+  },
+  {
+   "port": "L_low",
+   "delta": 0.0,
+   "kappa": 1.0,
+   "L": 44,
+   "exposed": 1.0,
+   "beta": 14.0,
+   "first_missing": "beta",
+   "missing": [
+    "beta"
+   ],
+   "n_gates_ok": 10,
+   "V": 0.990807,
+   "theta": 55.7899,
+   "cover": 1.0,
+   "ctr": 0.990807,
+   "depth": 124.0137
+  },
+  {
+   "port": "L_low",
+   "delta": 30.0,
+   "kappa": 0.0,
+   "L": 0,
+   "exposed": 0.0,
+   "beta": 30.702,
+   "first_missing": "exposure",
+   "missing": [
+    "exposure",
+    "incidence",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 7,
+   "V": 0.0,
+   "theta": 73.2307,
+   "cover": 0.0,
+   "ctr": 0.993217,
+   "depth": 129.9558
+  },
+  {
+   "port": "L_low",
+   "delta": 30.0,
+   "kappa": 0.0,
+   "L": 8,
+   "exposed": 0.0,
+   "beta": 4.333,
+   "first_missing": "beta",
+   "missing": [
+    "beta",
+    "exposure",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 7,
+   "V": 0.0,
+   "theta": 59.0558,
+   "cover": 0.0,
+   "ctr": 0.899008,
+   "depth": 126.6053
+  },
+  {
+   "port": "L_low",
+   "delta": 30.0,
+   "kappa": 0.0,
+   "L": 16,
+   "exposed": 0.5714285714285714,
+   "beta": 11.155,
+   "first_missing": "beta",
+   "missing": [
+    "beta",
+    "exposure",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 7,
+   "V": 0.567027,
+   "theta": 63.2828,
+   "cover": 0.571429,
+   "ctr": 0.992475,
+   "depth": 129.9558
+  },
+  {
+   "port": "L_low",
+   "delta": 30.0,
+   "kappa": 0.0,
+   "L": 20,
+   "exposed": 1.0,
+   "beta": 11.155,
+   "first_missing": "beta",
+   "missing": [
+    "beta"
+   ],
+   "n_gates_ok": 10,
+   "V": 0.992475,
+   "theta": 63.2828,
+   "cover": 1.0,
+   "ctr": 0.992475,
+   "depth": 129.9558
+  },
+  {
+   "port": "L_low",
+   "delta": 30.0,
+   "kappa": 0.0,
+   "L": 24,
+   "exposed": 1.0,
+   "beta": 11.155,
+   "first_missing": "beta",
+   "missing": [
+    "beta"
+   ],
+   "n_gates_ok": 10,
+   "V": 0.992475,
+   "theta": 63.2828,
+   "cover": 1.0,
+   "ctr": 0.992475,
+   "depth": 129.9558
+  },
+  {
+   "port": "L_low",
+   "delta": 30.0,
+   "kappa": 0.0,
+   "L": 28,
+   "exposed": 1.0,
+   "beta": 11.155,
+   "first_missing": "beta",
+   "missing": [
+    "beta"
+   ],
+   "n_gates_ok": 10,
+   "V": 0.992475,
+   "theta": 63.2828,
+   "cover": 1.0,
+   "ctr": 0.992475,
+   "depth": 129.9558
+  },
+  {
+   "port": "L_low",
+   "delta": 30.0,
+   "kappa": 0.0,
+   "L": 32,
+   "exposed": 1.0,
+   "beta": 11.155,
+   "first_missing": "beta",
+   "missing": [
+    "beta"
+   ],
+   "n_gates_ok": 10,
+   "V": 0.992475,
+   "theta": 63.2828,
+   "cover": 1.0,
+   "ctr": 0.992475,
+   "depth": 129.9558
+  },
+  {
+   "port": "L_low",
+   "delta": 30.0,
+   "kappa": 0.0,
+   "L": 36,
+   "exposed": 1.0,
+   "beta": 11.155,
+   "first_missing": "beta",
+   "missing": [
+    "beta"
+   ],
+   "n_gates_ok": 10,
+   "V": 0.992475,
+   "theta": 63.2828,
+   "cover": 1.0,
+   "ctr": 0.992475,
+   "depth": 129.9558
+  },
+  {
+   "port": "L_low",
+   "delta": 30.0,
+   "kappa": 0.0,
+   "L": 40,
+   "exposed": 1.0,
+   "beta": 11.155,
+   "first_missing": "beta",
+   "missing": [
+    "beta"
+   ],
+   "n_gates_ok": 10,
+   "V": 0.992475,
+   "theta": 63.2828,
+   "cover": 1.0,
+   "ctr": 0.992475,
+   "depth": 129.9558
+  },
+  {
+   "port": "L_low",
+   "delta": 30.0,
+   "kappa": 0.0,
+   "L": 44,
+   "exposed": 1.0,
+   "beta": 11.155,
+   "first_missing": "beta",
+   "missing": [
+    "beta"
+   ],
+   "n_gates_ok": 10,
+   "V": 0.992475,
+   "theta": 63.2828,
+   "cover": 1.0,
+   "ctr": 0.992475,
+   "depth": 129.9558
+  },
+  {
+   "port": "L_low",
+   "delta": 30.0,
+   "kappa": 1.0,
+   "L": 0,
+   "exposed": 1.0,
+   "beta": 32.233,
+   "first_missing": "incidence",
+   "missing": [
+    "incidence",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.0,
+   "theta": 97.8937,
+   "cover": 0.0,
+   "ctr": 0.981005,
+   "depth": 77.3099
+  },
+  {
+   "port": "L_low",
+   "delta": 30.0,
+   "kappa": 1.0,
+   "L": 8,
+   "exposed": 1.0,
+   "beta": 30.702,
+   "first_missing": "incidence",
+   "missing": [
+    "incidence",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.0,
+   "theta": 101.3064,
+   "cover": 0.0,
+   "ctr": 0.992262,
+   "depth": 125.555
+  },
+  {
+   "port": "L_low",
+   "delta": 30.0,
+   "kappa": 1.0,
+   "L": 16,
+   "exposed": 1.0,
+   "beta": 29.71,
+   "first_missing": "hard_V",
+   "missing": [
+    "hard_V"
+   ],
+   "n_gates_ok": 10,
+   "V": 0.743736,
+   "theta": 60.9688,
+   "cover": 0.979592,
+   "ctr": 0.871606,
+   "depth": 45.727
+  },
+  {
+   "port": "L_low",
+   "delta": 70.0,
+   "kappa": 0.0,
+   "L": 0,
+   "exposed": 0.0,
+   "beta": 26.414,
+   "first_missing": "exposure",
+   "missing": [
+    "exposure",
+    "incidence",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 7,
+   "V": 0.0,
+   "theta": 81.8398,
+   "cover": 0.0,
+   "ctr": 0.989527,
+   "depth": 106.6275
+  },
+  {
+   "port": "L_low",
+   "delta": 70.0,
+   "kappa": 0.0,
+   "L": 8,
+   "exposed": 0.0,
+   "beta": 5.146,
+   "first_missing": "beta",
+   "missing": [
+    "beta",
+    "exposure",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 7,
+   "V": 0.0,
+   "theta": 27.3767,
+   "cover": 0.0,
+   "ctr": 0.974252,
+   "depth": 93.9987
+  },
+  {
+   "port": "L_low",
+   "delta": 70.0,
+   "kappa": 0.0,
+   "L": 16,
+   "exposed": 0.5714285714285714,
+   "beta": 10.983,
+   "first_missing": "beta",
+   "missing": [
+    "beta",
+    "exposure",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 7,
+   "V": 0.565231,
+   "theta": 63.6133,
+   "cover": 0.571429,
+   "ctr": 0.9808,
+   "depth": 108.6796
+  },
+  {
+   "port": "L_low",
+   "delta": 70.0,
+   "kappa": 0.0,
+   "L": 20,
+   "exposed": 1.0,
+   "beta": 4.13,
+   "first_missing": "beta",
+   "missing": [
+    "beta"
+   ],
+   "n_gates_ok": 10,
+   "V": 0.979678,
+   "theta": 54.8925,
+   "cover": 1.0,
+   "ctr": 0.979678,
+   "depth": 108.6796
+  },
+  {
+   "port": "L_low",
+   "delta": 70.0,
+   "kappa": 0.0,
+   "L": 24,
+   "exposed": 1.0,
+   "beta": 4.13,
+   "first_missing": "beta",
+   "missing": [
+    "beta"
+   ],
+   "n_gates_ok": 10,
+   "V": 0.986519,
+   "theta": 54.3724,
+   "cover": 1.0,
+   "ctr": 0.986519,
+   "depth": 106.6275
+  },
+  {
+   "port": "L_low",
+   "delta": 70.0,
+   "kappa": 0.0,
+   "L": 28,
+   "exposed": 1.0,
+   "beta": 4.13,
+   "first_missing": "beta",
+   "missing": [
+    "beta"
+   ],
+   "n_gates_ok": 10,
+   "V": 0.986519,
+   "theta": 54.3724,
+   "cover": 1.0,
+   "ctr": 0.986519,
+   "depth": 106.6275
+  },
+  {
+   "port": "L_low",
+   "delta": 70.0,
+   "kappa": 0.0,
+   "L": 32,
+   "exposed": 1.0,
+   "beta": 4.13,
+   "first_missing": "beta",
+   "missing": [
+    "beta"
+   ],
+   "n_gates_ok": 10,
+   "V": 0.986519,
+   "theta": 54.3724,
+   "cover": 1.0,
+   "ctr": 0.986519,
+   "depth": 106.6275
+  },
+  {
+   "port": "L_low",
+   "delta": 70.0,
+   "kappa": 0.0,
+   "L": 36,
+   "exposed": 1.0,
+   "beta": 4.13,
+   "first_missing": "beta",
+   "missing": [
+    "beta"
+   ],
+   "n_gates_ok": 10,
+   "V": 0.986519,
+   "theta": 54.3724,
+   "cover": 1.0,
+   "ctr": 0.986519,
+   "depth": 106.6275
+  },
+  {
+   "port": "L_low",
+   "delta": 70.0,
+   "kappa": 0.0,
+   "L": 40,
+   "exposed": 1.0,
+   "beta": 4.13,
+   "first_missing": "beta",
+   "missing": [
+    "beta"
+   ],
+   "n_gates_ok": 10,
+   "V": 0.986519,
+   "theta": 54.3724,
+   "cover": 1.0,
+   "ctr": 0.986519,
+   "depth": 106.6275
+  },
+  {
+   "port": "L_low",
+   "delta": 70.0,
+   "kappa": 0.0,
+   "L": 44,
+   "exposed": 1.0,
+   "beta": 4.13,
+   "first_missing": "beta",
+   "missing": [
+    "beta"
+   ],
+   "n_gates_ok": 10,
+   "V": 0.986519,
+   "theta": 54.3724,
+   "cover": 1.0,
+   "ctr": 0.986519,
+   "depth": 106.6275
+  },
+  {
+   "port": "L_low",
+   "delta": 70.0,
+   "kappa": 1.0,
+   "L": 0,
+   "exposed": 1.0,
+   "beta": 34.288,
+   "first_missing": "incidence",
+   "missing": [
+    "incidence",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.0,
+   "theta": 91.9854,
+   "cover": 0.0,
+   "ctr": 0.990651,
+   "depth": 106.8555
+  },
+  {
+   "port": "L_low",
+   "delta": 70.0,
+   "kappa": 1.0,
+   "L": 8,
+   "exposed": 1.0,
+   "beta": 26.414,
+   "first_missing": "incidence",
+   "missing": [
+    "incidence",
+    "coverage",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.0,
+   "theta": 94.8836,
+   "cover": 0.0,
+   "ctr": 0.990685,
+   "depth": 107.0271
+  },
+  {
+   "port": "L_low",
+   "delta": 70.0,
+   "kappa": 1.0,
+   "L": 16,
+   "exposed": 1.0,
+   "beta": 28.863,
+   "first_missing": "downward",
+   "missing": [
+    "downward",
+    "centering",
+    "hard_V"
+   ],
+   "n_gates_ok": 8,
+   "V": 0.003707,
+   "theta": 59.7295,
+   "cover": 0.979592,
+   "ctr": 0.006762,
+   "depth": 35.9533
+  },
+  {
+   "port": "L_low",
+   "delta": 70.0,
+   "kappa": 1.0,
+   "L": 20,
+   "exposed": 1.0,
+   "beta": 41.691,
+   "first_missing": "beta",
+   "missing": [
+    "beta",
+    "downward"
+   ],
+   "n_gates_ok": 9,
+   "V": 0.921819,
+   "theta": 61.3506,
+   "cover": 1.0,
+   "ctr": 0.921819,
+   "depth": 112.917
+  },
+  {
+   "port": "L_low",
+   "delta": 70.0,
+   "kappa": 1.0,
+   "L": 44,
+   "exposed": 1.0,
+   "beta": 18.523,
+   "first_missing": "beta",
+   "missing": [
+    "beta"
+   ],
+   "n_gates_ok": 10,
+   "V": 0.987092,
+   "theta": 55.8534,
+   "cover": 1.0,
+   "ctr": 0.987092,
+   "depth": 110.5476
+  }
+ ],
+ "wall_sec": 534.960143327713
+}

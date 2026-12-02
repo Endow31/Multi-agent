@@ -1,0 +1,261 @@
+{
+ "dx": [
+  {
+   "dx": 0.0,
+   "Vmax": 1.0,
+   "L_at_Vmax": 16.0,
+   "O_at_Vmax": 1.0,
+   "O_min": 0.0,
+   "V_first09": 16.0
+  },
+  {
+   "dx": -1.0,
+   "Vmax": 1.0,
+   "L_at_Vmax": 16.0,
+   "O_at_Vmax": 1.0,
+   "O_min": 0.0,
+   "V_first09": 16.0
+  },
+  {
+   "dx": -2.0,
+   "Vmax": 1.0,
+   "L_at_Vmax": 18.0,
+   "O_at_Vmax": 1.0,
+   "O_min": 0.0,
+   "V_first09": 18.0
+  },
+  {
+   "dx": -3.0,
+   "Vmax": 0.857,
+   "L_at_Vmax": 16.0,
+   "O_at_Vmax": 0.857,
+   "O_min": 0.0,
+   "V_first09": null
+  },
+  {
+   "dx": -4.0,
+   "Vmax": 0.857,
+   "L_at_Vmax": 16.0,
+   "O_at_Vmax": 0.857,
+   "O_min": 0.0,
+   "V_first09": null
+  },
+  {
+   "dx": -5.0,
+   "Vmax": 0.714,
+   "L_at_Vmax": 16.0,
+   "O_at_Vmax": 0.714,
+   "O_min": 0.0,
+   "V_first09": null
+  },
+  {
+   "dx": -6.0,
+   "Vmax": 0.714,
+   "L_at_Vmax": 16.0,
+   "O_at_Vmax": 0.714,
+   "O_min": 0.0,
+   "V_first09": null
+  },
+  {
+   "dx": -7.0,
+   "Vmax": 0.633,
+   "L_at_Vmax": 18.0,
+   "O_at_Vmax": 0.857,
+   "O_min": 0.0,
+   "V_first09": null
+  },
+  {
+   "dx": -8.0,
+   "Vmax": 0.571,
+   "L_at_Vmax": 16.0,
+   "O_at_Vmax": 0.571,
+   "O_min": 0.0,
+   "V_first09": null
+  },
+  {
+   "dx": -9.0,
+   "Vmax": 0.531,
+   "L_at_Vmax": 18.0,
+   "O_at_Vmax": 0.714,
+   "O_min": 0.0,
+   "V_first09": null
+  },
+  {
+   "dx": -10.0,
+   "Vmax": 0.429,
+   "L_at_Vmax": 16.0,
+   "O_at_Vmax": 0.429,
+   "O_min": 0.0,
+   "V_first09": null
+  },
+  {
+   "dx": -11.0,
+   "Vmax": 0.429,
+   "L_at_Vmax": 18.0,
+   "O_at_Vmax": 0.571,
+   "O_min": 0.0,
+   "V_first09": null
+  },
+  {
+   "dx": -12.0,
+   "Vmax": 0.286,
+   "L_at_Vmax": 16.0,
+   "O_at_Vmax": 0.286,
+   "O_min": 0.0,
+   "V_first09": null
+  },
+  {
+   "dx": -13.0,
+   "Vmax": 0.286,
+   "L_at_Vmax": 18.0,
+   "O_at_Vmax": 0.429,
+   "O_min": 0.0,
+   "V_first09": null
+  },
+  {
+   "dx": -14.0,
+   "Vmax": 0.143,
+   "L_at_Vmax": 16.0,
+   "O_at_Vmax": 0.143,
+   "O_min": 0.0,
+   "V_first09": null
+  },
+  {
+   "dx": -15.0,
+   "Vmax": 0.143,
+   "L_at_Vmax": 18.0,
+   "O_at_Vmax": 0.286,
+   "O_min": 0.0,
+   "V_first09": null
+  },
+  {
+   "dx": -16.0,
+   "Vmax": 0.0,
+   "L_at_Vmax": 0.0,
+   "O_at_Vmax": 0.0,
+   "O_min": 0.0,
+   "V_first09": null
+  },
+  {
+   "dx": -17.0,
+   "Vmax": 0.0,
+   "L_at_Vmax": 0.0,
+   "O_at_Vmax": 0.0,
+   "O_min": 0.0,
+   "V_first09": null
+  },
+  {
+   "dx": -18.0,
+   "Vmax": 0.0,
+   "L_at_Vmax": 0.0,
+   "O_at_Vmax": 0.0,
+   "O_min": 0.0,
+   "V_first09": null
+  },
+  {
+   "dx": -19.0,
+   "Vmax": 0.0,
+   "L_at_Vmax": 0.0,
+   "O_at_Vmax": 0.0,
+   "O_min": 0.0,
+   "V_first09": null
+  },
+  {
+   "dx": -20.0,
+   "Vmax": 0.0,
+   "L_at_Vmax": 0.0,
+   "O_at_Vmax": 0.0,
+   "O_min": 0.0,
+   "V_first09": null
+  },
+  {
+   "dx": -21.0,
+   "Vmax": 0.0,
+   "L_at_Vmax": 0.0,
+   "O_at_Vmax": 0.0,
+   "O_min": 0.0,
+   "V_first09": null
+  },
+  {
+   "dx": -22.0,
+   "Vmax": 0.0,
+   "L_at_Vmax": 0.0,
+   "O_at_Vmax": 0.0,
+   "O_min": 0.0,
+   "V_first09": null
+  },
+  {
+   "dx": -23.0,
+   "Vmax": 0.0,
+   "L_at_Vmax": 0.0,
+   "O_at_Vmax": 0.0,
+   "O_min": 0.0,
+   "V_first09": null
+  },
+  {
+   "dx": -24.0,
+   "Vmax": 0.0,
+   "L_at_Vmax": 0.0,
+   "O_at_Vmax": 0.0,
+   "O_min": 0.0,
+   "V_first09": null
+  },
+  {
+   "dx": -25.0,
+   "Vmax": 0.0,
+   "L_at_Vmax": 0.0,
+   "O_at_Vmax": 0.0,
+   "O_min": 0.0,
+   "V_first09": null
+  }
+ ],
+ "L": [
+  0.0,
+  1.0,
+  2.0,
+  3.0,
+  4.0,
+  5.0,
+  6.0,
+  7.0,
+  8.0,
+  9.0,
+  10.0,
+  11.0,
+  12.0,
+  13.0,
+  14.0,
+  15.0,
+  16.0,
+  17.0,
+  18.0,
+  19.0,
+  20.0,
+  21.0,
+  22.0,
+  23.0,
+  24.0,
+  25.0,
+  26.0,
+  27.0,
+  28.0,
+  29.0,
+  30.0,
+  31.0,
+  32.0,
+  33.0,
+  34.0,
+  35.0,
+  36.0,
+  37.0,
+  38.0,
+  39.0,
+  40.0,
+  41.0,
+  42.0,
+  43.0,
+  44.0,
+  45.0
+ ],
+ "note": "Continuous L sweep on the mesh cache; camera and aim fixed at nominal."
+}

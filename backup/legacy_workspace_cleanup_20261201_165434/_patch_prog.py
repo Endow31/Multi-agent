@@ -1,0 +1,10 @@
+﻿from pathlib import Path
+p=Path('sim/scene_v6.py')
+s=p.read_text(encoding='utf-8')
+s=s.replace('def exposure_progress(targets, psi, rho, span=20.0):','def exposure_progress(targets, psi, rho, span=7.0):')
+p.write_text(s,encoding='utf-8',newline='\n')
+p=Path('sim/exp_v6_closed_loop.py')
+s=p.read_text(encoding='utf-8')
+s=s.replace('max(0.0, 0.90 - g["progress"]) * 4.0,','max(0.0, 0.90 - g["progress"]) * 8.0,')
+p.write_text(s,encoding='utf-8',newline='\n')
+print('patched')

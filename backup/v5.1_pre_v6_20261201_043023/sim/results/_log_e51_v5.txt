@@ -1,0 +1,97 @@
+U_mid   d 0 k0 dx  0  9.6s
+U_mid   d 0 k0 dx-12  31.3s
+U_mid   d 0 k0 dx-24  38.1s
+U_mid   d 0 k0 dx-36  41.4s
+U_mid   d 0 k1 dx  0  58.7s
+U_mid   d 0 k1 dx-12  83.7s
+U_mid   d 0 k1 dx-24  107.5s
+U_mid   d 0 k1 dx-36  130.2s
+U_mid   d30 k0 dx  0  138.1s
+U_mid   d30 k0 dx-12  143.8s
+U_mid   d30 k0 dx-24  149.4s
+U_mid   d30 k0 dx-36  152.0s
+U_mid   d30 k1 dx  0  162.9s
+U_mid   d30 k1 dx-12  180.7s
+U_mid   d30 k1 dx-24  199.1s
+U_mid   d30 k1 dx-36  224.8s
+U_mid   d70 k0 dx  0  249.2s
+U_mid   d70 k0 dx-12  266.5s
+U_mid   d70 k0 dx-24  274.3s
+U_mid   d70 k0 dx-36  276.2s
+U_mid   d70 k1 dx  0  293.4s
+U_mid   d70 k1 dx-12  311.6s
+U_mid   d70 k1 dx-24  330.9s
+U_mid   d70 k1 dx-36  344.2s
+U_left  d 0 k0 dx  0  366.0s
+U_left  d 0 k0 dx-12  382.7s
+U_left  d 0 k0 dx-24  392.1s
+U_left  d 0 k0 dx-36  394.6s
+U_left  d 0 k1 dx  0  408.2s
+U_left  d 0 k1 dx-12  430.0s
+U_left  d 0 k1 dx-24  451.3s
+U_left  d 0 k1 dx-36  473.2s
+U_left  d30 k0 dx  0  479.3s
+U_left  d30 k0 dx-12  483.6s
+U_left  d30 k0 dx-24  488.3s
+U_left  d30 k0 dx-36  490.6s
+U_left  d30 k1 dx  0  502.2s
+U_left  d30 k1 dx-12  515.9s
+U_left  d30 k1 dx-24  532.6s
+U_left  d30 k1 dx-36  551.6s
+U_left  d70 k0 dx  0  562.8s
+U_left  d70 k0 dx-12  570.4s
+U_left  d70 k0 dx-24  575.3s
+U_left  d70 k0 dx-36  576.4s
+U_left  d70 k1 dx  0  584.5s
+U_left  d70 k1 dx-12  594.3s
+U_left  d70 k1 dx-24  604.4s
+U_left  d70 k1 dx-36  613.7s
+U_right d 0 k0 dx  0  621.4s
+U_right d 0 k0 dx-12  627.7s
+U_right d 0 k0 dx-24  633.7s
+U_right d 0 k0 dx-36  636.5s
+U_right d 0 k1 dx  0  656.2s
+U_right d 0 k1 dx-12  678.0s
+U_right d 0 k1 dx-24  701.5s
+U_right d 0 k1 dx-36  725.8s
+U_right d30 k0 dx  0  734.0s
+U_right d30 k0 dx-12  740.6s
+U_right d30 k0 dx-24  746.9s
+U_right d30 k0 dx-36  749.9s
+U_right d30 k1 dx  0  761.3s
+U_right d30 k1 dx-12  780.3s
+U_right d30 k1 dx-24  805.0s
+U_right d30 k1 dx-36  828.1s
+U_right d70 k0 dx  0  836.2s
+U_right d70 k0 dx-12  841.0s
+U_right d70 k0 dx-24  845.4s
+U_right d70 k0 dx-36  847.2s
+U_right d70 k1 dx  0  860.3s
+U_right d70 k1 dx-12  874.1s
+U_right d70 k1 dx-24  887.5s
+U_right d70 k1 dx-36  900.2s
+L_low   d 0 k0 dx  0  910.8s
+L_low   d 0 k0 dx-12  919.3s
+L_low   d 0 k0 dx-24  925.2s
+L_low   d 0 k0 dx-36  926.8s
+L_low   d 0 k1 dx  0  937.8s
+L_low   d 0 k1 dx-12  950.8s
+L_low   d 0 k1 dx-24  965.7s
+L_low   d 0 k1 dx-36  978.2s
+L_low   d30 k0 dx  0  989.6s
+L_low   d30 k0 dx-12  997.8s
+L_low   d30 k0 dx-24  1003.2s
+L_low   d30 k0 dx-36  1004.5s
+L_low   d30 k1 dx  0  1011.9s
+L_low   d30 k1 dx-12  1021.1s
+L_low   d30 k1 dx-24  1031.3s
+L_low   d30 k1 dx-36  1042.6s
+L_low   d70 k0 dx  0  1049.1s
+L_low   d70 k0 dx-12  1053.1s
+L_low   d70 k0 dx-24  1055.2s
+L_low   d70 k0 dx-36  1055.7s
+L_low   d70 k1 dx  0  1061.7s
+L_low   d70 k1 dx-12  1067.1s
+L_low   d70 k1 dx-24  1072.8s
+L_low   d70 k1 dx-36  1078.1s
+wrote e51_v5_dx.json rows=768

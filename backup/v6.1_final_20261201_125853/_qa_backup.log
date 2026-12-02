@@ -1,0 +1,210 @@
+OK   figures numbered consecutively 1..7  found [1, 2, 3, 4, 5, 6, 7]
+OK   all image files exist  []
+OK   exactly 8 images (7 evidence + architecture)  8 images
+OK   evidence figures appear in the documented order  ['fig24_v6_scene_definition', 'fig25_v6_retraction_coupling', 'fig26_v6_grid_port_scope_kappa', 'fig27_v6_success_failure', 'fig28_v6_insertion', 'fig29_v6_roll', 'fig30_v6_closed_loop']
+OK   no dangling 图 N reference  refs=[1, 2, 3, 4, 5, 6, 7]
+OK   figure exists: fig24_v6_scene_definition
+OK   figure sidecar exists: fig24_v6_scene_definition
+OK   figure exists: fig25_v6_retraction_coupling
+OK   figure sidecar exists: fig25_v6_retraction_coupling
+OK   figure exists: fig26_v6_grid_port_scope_kappa
+OK   figure sidecar exists: fig26_v6_grid_port_scope_kappa
+OK   figure exists: fig27_v6_success_failure
+OK   figure sidecar exists: fig27_v6_success_failure
+OK   figure exists: fig28_v6_insertion
+OK   figure sidecar exists: fig28_v6_insertion
+OK   figure exists: fig29_v6_roll
+OK   figure sidecar exists: fig29_v6_roll
+OK   figure exists: fig30_v6_closed_loop
+OK   figure sidecar exists: fig30_v6_closed_loop
+OK   reference list is 1..55  55 entries
+OK   all 55 references cited in body  uncited=[]
+OK   no U+FFFD in markdown
+OK   no BOM in markdown
+OK   no U+FFFD in README
+OK   no tab characters in markdown
+OK   no eaten backslash escapes in math  []
+OK   no stale v6.0 wording: 5 维
+OK   no stale v6.0 wording: 5维
+OK   no stale v6.0 wording: L∈[18,44]
+OK   no stale v6.0 wording: 24-L
+OK   no stale v6.0 wording: 横移镜尖
+OK   no stale v6.0 wording: C 75%
+OK   no stale v6.0 wording: B3=0%
+OK   no stale v6.0 wording: 814.0 ms/步
+OK   no stale v6.0 wording: 1014.3 ms/步
+OK   no stale v6.0 wording: 28.77 s
+OK   no stale v6.0 wording: 33.39 s
+OK   no stale v6.0 wording: C=C-local=75%
+OK   no stale v6.0 wording: 0.19,0.00
+OK   report states v6.1 version
+OK   report states kappa1 C-local 65 > C 55
+OK   no deprecated version/terminology/number  []
+OK   e60: 1920 states  1920
+OK   e60: psi 16 x rho 5 x kappa 2 x delta 3 x port 4
+OK   e67: version v6.1  v6.1
+OK   e67: nonconvex rescue is present and true  True
+OK   e67: timing summary has p50/p99
+OK   e67 grid_total k0 U_mid 0 = 80  80
+OK   e67 grid_total k0 U_mid 30 = 80  80
+OK   e67 grid_total k0 U_mid 70 = 80  80
+OK   e67 grid_total k0 U_left 0 = 80  80
+OK   e67 grid_total k0 U_left 30 = 80  80
+OK   e67 grid_total k0 U_left 70 = 80  80
+OK   e67 grid_total k0 U_right 0 = 80  80
+OK   e67 grid_total k0 U_right 30 = 80  80
+OK   e67 grid_total k0 U_right 70 = 80  80
+OK   e67 grid_total k0 L_low 0 = 80  80
+OK   e67 grid_total k0 L_low 30 = 80  80
+OK   e67 grid_total k0 L_low 70 = 80  80
+OK   e67 grid_total k1 U_mid 0 = 80  80
+OK   e67 grid_total k1 U_mid 30 = 80  80
+OK   e67 grid_total k1 U_mid 70 = 80  80
+OK   e67 grid_total k1 U_left 0 = 80  80
+OK   e67 grid_total k1 U_left 30 = 80  80
+OK   e67 grid_total k1 U_left 70 = 80  80
+OK   e67 grid_total k1 U_right 0 = 80  80
+OK   e67 grid_total k1 U_right 30 = 80  80
+OK   e67 grid_total k1 U_right 70 = 80  80
+OK   e67 grid_total k1 L_low 0 = 80  80
+OK   e67 grid_total k1 L_low 30 = 80  80
+OK   e67 grid_total k1 L_low 70 = 80  80
+OK   e67 counts == e60 aggregation k0 U_mid 0  25 vs 25
+OK   e67 counts == e60 aggregation k0 U_mid 30  25 vs 25
+OK   e67 counts == e60 aggregation k0 U_mid 70  25 vs 25
+OK   e67 counts == e60 aggregation k0 U_left 0  0 vs 0
+OK   e67 counts == e60 aggregation k0 U_left 30  25 vs 25
+OK   e67 counts == e60 aggregation k0 U_left 70  0 vs 0
+OK   e67 counts == e60 aggregation k0 U_right 0  25 vs 25
+OK   e67 counts == e60 aggregation k0 U_right 30  25 vs 25
+OK   e67 counts == e60 aggregation k0 U_right 70  25 vs 25
+OK   e67 counts == e60 aggregation k0 L_low 0  0 vs 0
+OK   e67 counts == e60 aggregation k0 L_low 30  0 vs 0
+OK   e67 counts == e60 aggregation k0 L_low 70  0 vs 0
+OK   e67 counts == e60 aggregation k1 U_mid 0  0 vs 0
+OK   e67 counts == e60 aggregation k1 U_mid 30  11 vs 11
+OK   e67 counts == e60 aggregation k1 U_mid 70  0 vs 0
+OK   e67 counts == e60 aggregation k1 U_left 0  0 vs 0
+OK   e67 counts == e60 aggregation k1 U_left 30  0 vs 0
+OK   e67 counts == e60 aggregation k1 U_left 70  0 vs 0
+OK   e67 counts == e60 aggregation k1 U_right 0  0 vs 0
+OK   e67 counts == e60 aggregation k1 U_right 30  19 vs 19
+OK   e67 counts == e60 aggregation k1 U_right 70  19 vs 19
+OK   e67 counts == e60 aggregation k1 L_low 0  0 vs 0
+OK   e67 counts == e60 aggregation k1 L_low 30  0 vs 0
+OK   e67 counts == e60 aggregation k1 L_low 70  0 vs 0
+OK   report grid table found
+OK   report grid table matches e67/e60
+OK   report uses /80 cells
+OK   e61: 310 rows  310
+OK   report pure-retraction table found
+OK   report pure-retraction table matches e61  rows=10
+OK   e61 kappa=1 rho=16 psi=150 shift 7.78 mm  7.785
+OK   e61 kappa=1 rho=16 psi=150 tilt 11.94 deg  11.94
+OK   e61 kappa=1 rho=16 psi=150 z 5.03 mm  5.025
+OK   e61 kappa=1 rho=16 psi=150 normal up (nz=0.978)  0.9784
+OK   e62 exposed/hard dx=0 -> 5/5  (5, 5)
+OK   e62 exposed/hard dx=-12 -> 3/0  (3, 0)
+OK   e62 exposed/hard dx=-24/-36 -> 0/0  {-36: (0, 0), -24: (0, 0), -12: (3, 0), 0: (5, 5)}
+OK   report active-switch table found
+OK   report active-switch table matches e62
+OK   e63: 126 insertion rows  126
+OK   e63: 15 roll cases  15
+OK   e63 30deg ds=0: 5 plausible, V median 0.960  0.9601004814446413
+OK   e63 30deg ds=+20: 5 plausible, V median 0.407  0.40706422366291967
+OK   report insertion table found
+OK   report insertion table matches e63 medians  [('0°', '0', 0.196), ('0°', '+20', 0.0), ('30°', '−20', 0.185), ('30°', '0', 0.96), ('30°', '+20', 0.407), ('30°', '+40', 0.0), ('70°', '−20', 0.029), ('70°', '0', 0.475)]
+OK   e63 30deg aim_raw 0/5 hard, residual ~40.2 deg  (0, 40.21433379022513)
+OK   e63 30deg aim_der 5/5 hard, residual 0  (5, 1.0147296368422583e-15)
+OK   e63 70deg aim_raw 0/5 hard, residual ~52.4 deg  (0, 52.36367673038761)
+OK   e63 70deg aim_der 0/5 hard  (0, 4.51801169992407e-16)
+OK   e63 0deg all 0/5 hard
+OK   fig29 roll sidecar matches e63
+OK   e64: 20 steps  20
+OK   e64: version v6.1  v6.1
+OK   e64: fair shared initial psi=20 rho=16  {'psi': 20.0, 'rho': 16.0, 'beta': 22.0, 'az': 180.0, 's': 190.0, 'roll': 0.0}
+OK   e64: psi is exogenous pull script
+OK   e64: unified success gate  geom_exposed>=0.90 AND usable_hard
+OK   e64: B2o is scope-only oracle  scope-only per-state oracle, same psi/rho
+OK   e64: timing components declared disjoint  ['grad', 'qp', 'verify', 'prep', 'online_total']
+OK   e64 kappa1 B0 succ=0.10 meanV=0.628  0.100/0.628
+OK   e64 kappa1 B1 succ=0.00 meanV=0.000  0.000/0.000
+OK   e64 kappa1 B2 succ=0.00 meanV=0.117  0.000/0.118
+OK   e64 kappa1 B2o succ=0.60 meanV=0.571  0.600/0.571
+OK   e64 kappa1 B3 succ=0.50 meanV=0.490  0.500/0.490
+OK   e64 kappa1 C succ=0.55 meanV=0.669  0.550/0.669
+OK   e64 kappa1 C-local succ=0.65 meanV=0.688  0.650/0.688
+OK   e64 kappa0 B0 succ=0.65 meanV=0.697  0.650/0.697
+OK   e64 kappa0 B1 succ=0.00 meanV=0.000  0.000/0.000
+OK   e64 kappa0 B2 succ=0.00 meanV=0.068  0.000/0.067
+OK   e64 kappa0 B2o succ=0.65 meanV=0.646  0.650/0.646
+OK   e64 kappa0 B3 succ=0.50 meanV=0.512  0.500/0.512
+OK   e64 kappa0 C succ=0.65 meanV=0.726  0.650/0.726
+OK   e64 kappa0 C-local succ=0.65 meanV=0.705  0.650/0.705
+OK   e64 kappa1: C-local > C (fair protocol reversal)  0.65 vs 0.55
+OK   e64 kappa0: C == B0 == C-local (no joint advantage)  0.65
+OK   e64 kappa0 C online components sum to total  0.0183 vs 0.0184
+OK   e64 kappa0 C-local online components sum to total  0.0154 vs 0.0155
+OK   e64 kappa1 C online components sum to total  0.0198 vs 0.0199
+OK   e64 kappa1 C-local online components sum to total  0.0172 vs 0.0173
+OK   report timing table found
+OK   timing kappa1 components are disjoint and sum to total
+OK   timing kappa1 slow plan matches e64  1.00 vs 1.00
+OK   timing kappa0 components are disjoint and sum to total
+OK   timing kappa0 slow plan matches e64  1.01 vs 1.01
+OK   report timing table has both kappa rows  rows=2
+OK   report closed-loop table found
+OK   report closed-loop table matches e64
+OK   fig30 closed-loop sidecar matches e64
+OK   fig30 nonconvex sidecar matches e68
+OK   e65: version v6.1  v6.1
+OK   e65: 40 reps x 6 states
+OK   e65 p50 sanity 5-20 ms / p99 5-25 ms  8.100/9.314
+OK   e65 state k1 components sum to end-to-end  7.996 vs 7.996
+OK   e65 state k1 components sum to end-to-end  8.885 vs 8.885
+OK   e65 state k1 components sum to end-to-end  8.617 vs 8.617
+OK   e65 state k0 components sum to end-to-end  7.400 vs 7.400
+OK   e65 state k0 components sum to end-to-end  8.206 vs 8.206
+OK   e65 state k0 components sum to end-to-end  7.991 vs 7.991
+OK   e68: version v6.1  v6.1
+OK   e68: kappa=1 challenge state
+OK   e68: C-local fails at V approximately 0.771  0.7706
+OK   e68: C-slow rescues to V approximately 0.968  0.9676
+OK   e68: B2o scope-only oracle still fails  0.8685
+OK   e68: rescued flag true
+OK   e68: slow plan within 1.2 s  0.996
+OK   e68: report rescue table present
+OK   e66: 840 rows  840
+OK   e66 k0/d0 exposure 40 centring 25 hard_V 25 none 50  Counter({None: 50, 'exposure': 40, 'centring': 25, 'hard_V': 25})
+OK   e66 k1/d30 exposure 64 centring 38 hard_V 19 none 19  Counter({'exposure': 64, 'centring': 38, 'hard_V': 19, None: 19})
+OK   e66 k1/d70 exposure 64 centring 52 hard_V 5 none 19  Counter({'exposure': 64, 'centring': 52, None: 19, 'hard_V': 5})
+OK   e66 first-failure never clearance/sight-line
+OK   report diagnosis table found
+OK   report diagnosis table matches e66
+OK   fig24 theta 57.652 / alpha 25.592 / delta 30 / beta 20.003  57.652
+OK   fig24 target normal is upward (nz=0.9733)  [-0.2297, 0.0, 0.9733]
+OK   fig24 P_r=(120,70,120)  [120.0, 70.0, 120.0]
+OK   fig24 image-plane projection is (-0.01, 0.10)  (-0.0057, 0.0998)
+OK   report 1.2.1 projection matches fig24 sidecar
+OK   fig26 sidecar has grid_total/grid_counts/grid_first_exposed
+OK   fig26 grid_total == 80
+OK   fig25 pure kappa1 rho16 active 17 / fixed 6
+OK   fig28 insertion sidecar present
+OK   fig27 four ports present
+OK   fig27 U_mid V=0.9044 theta=57.652 beta=20.003  {'V': 0.9044, 'alpha': 25.592, 'beta': 20.003, 'hard': True, 'theta': 57.652}
+OK   fig27 U_right V=0.9822 theta=62.964 beta=20.188  {'V': 0.9822, 'alpha': 29.865, 'beta': 20.188, 'hard': True, 'theta': 62.964}
+OK   report 7.4 matches fig27 readings
+OK   HTML exists
+OK   DOCX exists
+OK   HTML has 8 embedded images  8
+OK   HTML has no leftover $$
+OK   HTML has no leftover \frac
+OK   HTML has no U+FFFD
+OK   DOCX has 8 images  8
+OK   DOCX has no leftover $$
+OK   DOCX has no leftover \frac
+OK   DOCX has no U+FFFD
+OK   HTML embedded images equal current figures  8 embedded vs 8 source
+OK   DOCX embedded images equal current figures  8 embedded vs 8 source
+
+ALL CHECKS PASSED

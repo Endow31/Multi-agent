@@ -1,0 +1,53 @@
+{
+ "version": "v6.1",
+ "generated": "2026-12-01 17:56:35",
+ "fps": 18,
+ "resolution": [
+  1920,
+  1080
+ ],
+ "items": [
+  {
+   "name": "anim1_retraction_vs_active",
+   "mp4": "D:\\Zhao\\Research\\Paper\\Multi-agent\\figures\\animations\\anim1_retraction_vs_active.mp4",
+   "gif": "D:\\Zhao\\Research\\Paper\\Multi-agent\\figures\\animations\\anim1_retraction_vs_active.gif",
+   "preview": "D:\\Zhao\\Research\\Paper\\Multi-agent\\figures\\animations\\preview_anim1_retraction_vs_active.png",
+   "frames": 147,
+   "fps": 18,
+   "seconds": 8.167,
+   "width": 1920,
+   "height": 1080,
+   "mp4_bytes": 1001801,
+   "gif_bytes": 2904593,
+   "preview_bytes": 544646
+  },
+  {
+   "name": "anim2_trap_rescue_e68",
+   "mp4": "D:\\Zhao\\Research\\Paper\\Multi-agent\\figures\\animations\\anim2_trap_rescue_e68.mp4",
+   "gif": "D:\\Zhao\\Research\\Paper\\Multi-agent\\figures\\animations\\anim2_trap_rescue_e68.gif",
+   "preview": "D:\\Zhao\\Research\\Paper\\Multi-agent\\figures\\animations\\preview_anim2_trap_rescue_e68.png",
+   "frames": 108,
+   "fps": 18,
+   "seconds": 6.0,
+   "width": 1920,
+   "height": 1080,
+   "mp4_bytes": 441563,
+   "gif_bytes": 1073173,
+   "preview_bytes": 545888
+  },
+  {
+   "name": "anim3_derotation_demo",
+   "mp4": "D:\\Zhao\\Research\\Paper\\Multi-agent\\figures\\animations\\anim3_derotation_demo.mp4",
+   "gif": "D:\\Zhao\\Research\\Paper\\Multi-agent\\figures\\animations\\anim3_derotation_demo.gif",
+   "preview": "D:\\Zhao\\Research\\Paper\\Multi-agent\\figures\\animations\\preview_anim3_derotation_demo.png",
+   "frames": 120,
+   "fps": 18,
+   "seconds": 6.667,
+   "width": 1920,
+   "height": 1080,
+   "mp4_bytes": 1483135,
+   "gif_bytes": 4763603,
+   "preview_bytes": 623586
+  }
+ ]
+}

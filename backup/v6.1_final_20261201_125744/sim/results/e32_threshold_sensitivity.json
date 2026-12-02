@@ -1,0 +1,48 @@
+{
+ "condition": {
+  "L": 32,
+  "dx": -16.0,
+  "C": [
+   76.971,
+   0.0,
+   21.9
+  ],
+  "rc": [
+   22.0,
+   0.0,
+   -0.6
+  ]
+ },
+ "theta_min": 65.1,
+ "theta_max": 70.0,
+ "theta_mean": 67.7,
+ "O": 1.0,
+ "rows": [
+  {
+   "threshold_deg": 55,
+   "I": 0.0,
+   "V": 0.0
+  },
+  {
+   "threshold_deg": 60,
+   "I": 0.0,
+   "V": 0.0
+  },
+  {
+   "threshold_deg": 65,
+   "I": 0.0,
+   "V": 0.0
+  },
+  {
+   "threshold_deg": 70,
+   "I": 1.0,
+   "V": 1.0
+  },
+  {
+   "threshold_deg": 75,
+   "I": 1.0,
+   "V": 1.0
+  }
+ ],
+ "note": "65 deg is an engineering assumption, not a clinical guideline. Failure is threshold-dependent: I=0 for 55-65, I=1 for 70-75."
+}

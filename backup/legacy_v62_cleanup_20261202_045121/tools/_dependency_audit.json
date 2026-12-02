@@ -1,0 +1,171 @@
+{
+ "active_py_count": 78,
+ "sim_py": [
+  "controller_v62.py",
+  "exp_v62_compare.py",
+  "exp_v62_events.py",
+  "exp_v62_grasp.py",
+  "exp_v62_scope.py",
+  "exp_v62_timing.py",
+  "exp_v62_tradeoff.py",
+  "exp_v62_trajectory.py",
+  "figstyle_v4.py",
+  "flap_v5.py",
+  "flap_v6.py",
+  "make_fig_v62.py",
+  "make_ppt_animations_v62.py",
+  "metrics_v5.py",
+  "protocol_v62.py",
+  "qa_report_v62.py",
+  "rigid_scope.py",
+  "scene_v5.py",
+  "scene_v6.py",
+  "scene_v62.py",
+  "tissue_3d_v62.py"
+ ],
+ "tools_py": [
+  "_archive_tools.py",
+  "_audit_v62.py",
+  "_build_docx.py",
+  "_build_html.py",
+  "_fixqa.py",
+  "_importcheck.py",
+  "_patch_agg.py",
+  "_patch_ctrl.py",
+  "_patch_events.py",
+  "_patch_events2.py",
+  "_patch_fastpose.py",
+  "_patch_norm.py",
+  "_patch_proto.py",
+  "_patch_proto2.py",
+  "_patch_proto3.py",
+  "_patch_repair.py",
+  "_patch_repair2.py",
+  "_patch_rollclean.py",
+  "_patch_scene2.py",
+  "_patch_scene3.py",
+  "_patch_serial.py",
+  "_patch_slow2.py",
+  "_patch_slow3.py",
+  "_patch_traj.py",
+  "_patchaudit.py",
+  "_probe_all.py",
+  "_probe_clear.py",
+  "_probe_clear2.py",
+  "_probe_clear3.py",
+  "_probe_clear4.py",
+  "_probe_clear5.py",
+  "_probe_clear6.py",
+  "_probe_clear_all.py",
+  "_probe_events.py",
+  "_probe_F.py",
+  "_probe_final_events.py",
+  "_probe_final_events2.py",
+  "_probe_final_fail.py",
+  "_probe_final_fail2.py",
+  "_probe_final_fail3.py",
+  "_probe_final_summary.py",
+  "_probe_final_xfinal.py",
+  "_probe_hist.py",
+  "_probe_roll.py",
+  "_probe_roll2.py",
+  "_probe_slow.py",
+  "_probe_slow_ab.py",
+  "_probe_slow_seed.py",
+  "_probe_ul.py",
+  "_probe_ul2.py",
+  "_probe_ul3.py",
+  "_sum_arc.py",
+  "assemble_v62.py",
+  "build_report.py",
+  "docx_writer.py",
+  "math_to_html.py",
+  "math_to_text.py"
+ ],
+ "imported_sim_modules": [
+  "controller_v62",
+  "figstyle_v4",
+  "flap_v5",
+  "flap_v6",
+  "metrics_v5",
+  "protocol_v62",
+  "rigid_scope",
+  "scene_v5",
+  "scene_v62",
+  "tissue_3d_v62"
+ ],
+ "missing_imports": {
+  "sim\\exp_v62_timing.py": [
+   "platform"
+  ],
+  "sim\\figstyle_v4.py": [
+   "hashlib",
+   "mpl_toolkits"
+  ],
+  "sim\\scene_v5.py": [
+   "importlib"
+  ],
+  "tools\\_archive_tools.py": [
+   "datetime"
+  ],
+  "tools\\_build_docx.py": [
+   "docx_writer",
+   "math_to_text"
+  ],
+  "tools\\_build_html.py": [
+   "base64",
+   "html",
+   "markdown_it",
+   "math_to_html"
+  ],
+  "tools\\_importcheck.py": [
+   "importlib",
+   "traceback"
+  ],
+  "tools\\_probe_all.py": [
+   "statistics"
+  ],
+  "tools\\docx_writer.py": [
+   "datetime",
+   "struct",
+   "xml"
+  ],
+  "tools\\math_to_html.py": [
+   "html"
+  ]
+ },
+ "report_figure_refs": [
+  "figures/fig31_v62_geometry.png",
+  "figures/fig32_v62_coupling.png",
+  "figures/fig33_v62_methods.png",
+  "figures/fig34_v62_tradeoff.png",
+  "figures/fig35_v62_grasp.png",
+  "figures/fig36_v62_timing.png",
+  "figures/fig37_v62_scope.png",
+  "figures/fig38_v62_events.png"
+ ],
+ "backup_dirs": [
+  "legacy_v62_cleanup_20261202_022625",
+  "legacy_workspace_cleanup_20261201_165434",
+  "v3.1_20261129_113308",
+  "v4.0_20261129_234856",
+  "v4.0_20261130_124531",
+  "v5.0_pre_fix_20261130_175749",
+  "v5.0_pre_rerun_20261130_224134",
+  "v5.0_pre_v51_20261130_232938",
+  "v5.1_final_20261201_042643",
+  "v5.1_final_20261201_042731",
+  "v5.1_final_20261201_042934",
+  "v5.1_pre_final_rerun_20261201_034319",
+  "v5.1_pre_v6_20261201_043023",
+  "v6.0_final_20261201_082328",
+  "v6.0_pre_v61_20261201_101251",
+  "v6.1_final_20261201_125621",
+  "v6.1_final_20261201_125744",
+  "v6.1_final_20261201_125853",
+  "v6.1_final_20261201_125853;",
+  "v6.1_pre_v62_20261201_182728",
+  "v6.2_pre_final_20261202_030622",
+  "v6_pre_20261201_054201"
+ ]
+}

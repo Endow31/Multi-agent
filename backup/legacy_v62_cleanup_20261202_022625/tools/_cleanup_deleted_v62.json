@@ -1,0 +1,1497 @@
+[
+ {
+  "path": "_ap_test.py",
+  "bytes": 36,
+  "kind": "scratch"
+ },
+ {
+  "path": "_ap_test2.py",
+  "bytes": 13,
+  "kind": "scratch"
+ },
+ {
+  "path": "_bench.py",
+  "bytes": 349,
+  "kind": "scratch"
+ },
+ {
+  "path": "_bench_occ.py",
+  "bytes": 775,
+  "kind": "scratch"
+ },
+ {
+  "path": "_bench_occ2.py",
+  "bytes": 733,
+  "kind": "scratch"
+ },
+ {
+  "path": "_bench_ray.py",
+  "bytes": 583,
+  "kind": "scratch"
+ },
+ {
+  "path": "_bench_roll.py",
+  "bytes": 674,
+  "kind": "scratch"
+ },
+ {
+  "path": "_bench_v62.py",
+  "bytes": 943,
+  "kind": "scratch"
+ },
+ {
+  "path": "_check_bed.py",
+  "bytes": 576,
+  "kind": "scratch"
+ },
+ {
+  "path": "_check_fold.py",
+  "bytes": 271,
+  "kind": "scratch"
+ },
+ {
+  "path": "_check_qp2.py",
+  "bytes": 677,
+  "kind": "scratch"
+ },
+ {
+  "path": "_check_scene.py",
+  "bytes": 774,
+  "kind": "scratch"
+ },
+ {
+  "path": "_check_scene2.py",
+  "bytes": 693,
+  "kind": "scratch"
+ },
+ {
+  "path": "_check_search.py",
+  "bytes": 728,
+  "kind": "scratch"
+ },
+ {
+  "path": "_check_traj.py",
+  "bytes": 741,
+  "kind": "scratch"
+ },
+ {
+  "path": "_check_traj2.py",
+  "bytes": 1302,
+  "kind": "scratch"
+ },
+ {
+  "path": "_crop_top.png",
+  "bytes": 81518,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_arc.py",
+  "bytes": 859,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_best.py",
+  "bytes": 1552,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_best2.py",
+  "bytes": 1365,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_brute.py",
+  "bytes": 1409,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_cam2.py",
+  "bytes": 606,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_camonly.py",
+  "bytes": 595,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_clear.py",
+  "bytes": 1119,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_conv.py",
+  "bytes": 442,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_cover.py",
+  "bytes": 810,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_cross.py",
+  "bytes": 1058,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_du.py",
+  "bytes": 900,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_du2.py",
+  "bytes": 775,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_e2e.py",
+  "bytes": 607,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_energy.py",
+  "bytes": 648,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_ep.py",
+  "bytes": 842,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_ep2.py",
+  "bytes": 699,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_ep3.py",
+  "bytes": 756,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_exp.py",
+  "bytes": 751,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_exp2.py",
+  "bytes": 835,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_fastpose.py",
+  "bytes": 587,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_fixed.py",
+  "bytes": 689,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_foldinit.py",
+  "bytes": 2017,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_folds.py",
+  "bytes": 1054,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_fp3.py",
+  "bytes": 606,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_frame.py",
+  "bytes": 649,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_free.py",
+  "bytes": 695,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_gap.py",
+  "bytes": 959,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_geom.py",
+  "bytes": 456,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_grad.py",
+  "bytes": 730,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_grasp.py",
+  "bytes": 669,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_grasp2.py",
+  "bytes": 652,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_grasp_ind.py",
+  "bytes": 433,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_high.py",
+  "bytes": 976,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_init.py",
+  "bytes": 510,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_jaw.py",
+  "bytes": 1887,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_jaw2.py",
+  "bytes": 2627,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_kb.py",
+  "bytes": 1654,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_land.py",
+  "bytes": 502,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_latyaw.py",
+  "bytes": 589,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_lift.py",
+  "bytes": 803,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_line.py",
+  "bytes": 454,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_noroll.py",
+  "bytes": 704,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_occ.py",
+  "bytes": 871,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_occ2.py",
+  "bytes": 903,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_occ4.py",
+  "bytes": 736,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_occ5.py",
+  "bytes": 780,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_occ6.py",
+  "bytes": 664,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_occl.py",
+  "bytes": 724,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_patchrow.py",
+  "bytes": 1713,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_pix.py",
+  "bytes": 598,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_ports.py",
+  "bytes": 924,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_proj.py",
+  "bytes": 1131,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_prox3.py",
+  "bytes": 807,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_prox4.py",
+  "bytes": 626,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_proxy.py",
+  "bytes": 558,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_proxy2.py",
+  "bytes": 556,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_psi_exp.py",
+  "bytes": 584,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_pull1.py",
+  "bytes": 435,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_qp.py",
+  "bytes": 655,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_qp3.py",
+  "bytes": 895,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_qp4.py",
+  "bytes": 726,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_qp6.py",
+  "bytes": 651,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_qp7.py",
+  "bytes": 445,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_ratio.py",
+  "bytes": 543,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_ratio2.py",
+  "bytes": 682,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_ray.py",
+  "bytes": 827,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_reach.py",
+  "bytes": 510,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_rh.py",
+  "bytes": 929,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_rho.py",
+  "bytes": 354,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_roll.py",
+  "bytes": 819,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_search.py",
+  "bytes": 876,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_shift.py",
+  "bytes": 1069,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_src.py",
+  "bytes": 335,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_stall.py",
+  "bytes": 665,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_stall2.py",
+  "bytes": 576,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_strain.py",
+  "bytes": 944,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_stuck.py",
+  "bytes": 871,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_tan.py",
+  "bytes": 409,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_thr.py",
+  "bytes": 739,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_tonic.py",
+  "bytes": 504,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_tri.py",
+  "bytes": 777,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_v.py",
+  "bytes": 681,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_v6t.py",
+  "bytes": 322,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_view.py",
+  "bytes": 612,
+  "kind": "scratch"
+ },
+ {
+  "path": "_dbg_worst.py",
+  "bytes": 532,
+  "kind": "scratch"
+ },
+ {
+  "path": "_endo_endc.png",
+  "bytes": 199281,
+  "kind": "scratch"
+ },
+ {
+  "path": "_endo_endfix.png",
+  "bytes": 189274,
+  "kind": "scratch"
+ },
+ {
+  "path": "_endo_start.png",
+  "bytes": 211134,
+  "kind": "scratch"
+ },
+ {
+  "path": "_extract.py",
+  "bytes": 440,
+  "kind": "scratch"
+ },
+ {
+  "path": "_f2.py",
+  "bytes": 235,
+  "kind": "scratch"
+ },
+ {
+  "path": "_f20.png",
+  "bytes": 574771,
+  "kind": "scratch"
+ },
+ {
+  "path": "_f3.py",
+  "bytes": 354,
+  "kind": "scratch"
+ },
+ {
+  "path": "_fixq.py",
+  "bytes": 184,
+  "kind": "scratch"
+ },
+ {
+  "path": "_fix_baselines.py",
+  "bytes": 2541,
+  "kind": "scratch"
+ },
+ {
+  "path": "_fix_exp1b.py",
+  "bytes": 1183,
+  "kind": "scratch"
+ },
+ {
+  "path": "_fix_exp1c.py",
+  "bytes": 1523,
+  "kind": "scratch"
+ },
+ {
+  "path": "_fix_exp1d.py",
+  "bytes": 1832,
+  "kind": "scratch"
+ },
+ {
+  "path": "_fix_exp2.py",
+  "bytes": 3671,
+  "kind": "scratch"
+ },
+ {
+  "path": "_fix_exp2b.py",
+  "bytes": 1166,
+  "kind": "scratch"
+ },
+ {
+  "path": "_fix_exp2c.py",
+  "bytes": 1644,
+  "kind": "scratch"
+ },
+ {
+  "path": "_fix_mask.py",
+  "bytes": 765,
+  "kind": "scratch"
+ },
+ {
+  "path": "_frame_check.png",
+  "bytes": 336562,
+  "kind": "scratch"
+ },
+ {
+  "path": "_f_anim2.png",
+  "bytes": 569017,
+  "kind": "scratch"
+ },
+ {
+  "path": "_hdr_0.png",
+  "bytes": 4594,
+  "kind": "scratch"
+ },
+ {
+  "path": "_hdr_1.png",
+  "bytes": 1490,
+  "kind": "scratch"
+ },
+ {
+  "path": "_hdr_2.png",
+  "bytes": 6212,
+  "kind": "scratch"
+ },
+ {
+  "path": "_nums.py",
+  "bytes": 2627,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_bed.py",
+  "bytes": 3628,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_bed2.py",
+  "bytes": 3223,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_bedclosed.py",
+  "bytes": 1732,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_bow.py",
+  "bytes": 1653,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_ch.py",
+  "bytes": 238,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_cost2.py",
+  "bytes": 2835,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_cost3.py",
+  "bytes": 1353,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_ctr.py",
+  "bytes": 1529,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_ctrl1.py",
+  "bytes": 1954,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_ctrl2.py",
+  "bytes": 1686,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_ctrl3.py",
+  "bytes": 2171,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_ctrl4.py",
+  "bytes": 2206,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_ctrl_new.py",
+  "bytes": 7894,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_fastpose.py",
+  "bytes": 4651,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_fold.py",
+  "bytes": 4299,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_fold2.py",
+  "bytes": 823,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_fold3.py",
+  "bytes": 3148,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_fold3d.py",
+  "bytes": 4867,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_fold3d2.py",
+  "bytes": 5185,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_fold4.py",
+  "bytes": 1544,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_fold_clean.py",
+  "bytes": 3291,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_fold_final.py",
+  "bytes": 3160,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_fp2.py",
+  "bytes": 460,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_framing.py",
+  "bytes": 2461,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_hinge.py",
+  "bytes": 3823,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_init2.py",
+  "bytes": 1361,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_jac_one.py",
+  "bytes": 2728,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_jac_one2.py",
+  "bytes": 741,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_jaw.py",
+  "bytes": 1233,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_jaw2.py",
+  "bytes": 1646,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_kappa.py",
+  "bytes": 1127,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_kappa2.py",
+  "bytes": 1027,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_lesion.py",
+  "bytes": 641,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_lift.py",
+  "bytes": 1185,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_lift2.py",
+  "bytes": 356,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_lift3.py",
+  "bytes": 855,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_lims.py",
+  "bytes": 878,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_mech.py",
+  "bytes": 2286,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_mechroll.py",
+  "bytes": 710,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_newton.py",
+  "bytes": 5657,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_occ.py",
+  "bytes": 1203,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_occhit.py",
+  "bytes": 1768,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_occhunk.py",
+  "bytes": 1106,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_peel.py",
+  "bytes": 2721,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_proxy.py",
+  "bytes": 2113,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_proxy2.py",
+  "bytes": 1634,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_proxy3.py",
+  "bytes": 1794,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_proxy4.py",
+  "bytes": 2291,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_proxy5.py",
+  "bytes": 1712,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_proxy6.py",
+  "bytes": 1494,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_qp1.py",
+  "bytes": 1658,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_qp2.py",
+  "bytes": 1037,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_qp_robust.py",
+  "bytes": 3343,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_qp_vec.py",
+  "bytes": 2513,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_ray.py",
+  "bytes": 1510,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_rayflat.py",
+  "bytes": 2122,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_readd_proxy.py",
+  "bytes": 1435,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_rest.py",
+  "bytes": 1547,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_rhocap.py",
+  "bytes": 873,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_rhoeff.py",
+  "bytes": 1167,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_roll.py",
+  "bytes": 1792,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_roll2.py",
+  "bytes": 1939,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_scene.py",
+  "bytes": 590,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_scene_pull.py",
+  "bytes": 830,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_seeds.py",
+  "bytes": 315,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_singleton.py",
+  "bytes": 801,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_slow2.py",
+  "bytes": 926,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_slow_fast.py",
+  "bytes": 3256,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_splitfold.py",
+  "bytes": 3603,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_strain2.py",
+  "bytes": 2098,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_strain3.py",
+  "bytes": 1824,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_strain4.py",
+  "bytes": 1753,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_tissue2.py",
+  "bytes": 7698,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_tissue3.py",
+  "bytes": 1546,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_tissue4.py",
+  "bytes": 1399,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_tissue5.py",
+  "bytes": 435,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_tissue6.py",
+  "bytes": 581,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_tonic.py",
+  "bytes": 1896,
+  "kind": "scratch"
+ },
+ {
+  "path": "_patch_tonic2.py",
+  "bytes": 560,
+  "kind": "scratch"
+ },
+ {
+  "path": "_probe.py",
+  "bytes": 661,
+  "kind": "scratch"
+ },
+ {
+  "path": "_prof_qp.py",
+  "bytes": 451,
+  "kind": "scratch"
+ },
+ {
+  "path": "_prof_slow.py",
+  "bytes": 278,
+  "kind": "scratch"
+ },
+ {
+  "path": "_prof_slow2.py",
+  "bytes": 277,
+  "kind": "scratch"
+ },
+ {
+  "path": "_proto_area.py",
+  "bytes": 2004,
+  "kind": "scratch"
+ },
+ {
+  "path": "_proto_strain.py",
+  "bytes": 745,
+  "kind": "scratch"
+ },
+ {
+  "path": "_proto_strain2.py",
+  "bytes": 1876,
+  "kind": "scratch"
+ },
+ {
+  "path": "_proto_tissue.py",
+  "bytes": 1939,
+  "kind": "scratch"
+ },
+ {
+  "path": "_proto_tissue2.py",
+  "bytes": 2057,
+  "kind": "scratch"
+ },
+ {
+  "path": "_proto_tissue3.py",
+  "bytes": 2060,
+  "kind": "scratch"
+ },
+ {
+  "path": "_proto_tissue4.py",
+  "bytes": 2095,
+  "kind": "scratch"
+ },
+ {
+  "path": "_proto_tissue5.py",
+  "bytes": 1940,
+  "kind": "scratch"
+ },
+ {
+  "path": "_proto_tissue6.py",
+  "bytes": 1967,
+  "kind": "scratch"
+ },
+ {
+  "path": "_rewrite_ctrl.py",
+  "bytes": 14819,
+  "kind": "scratch"
+ },
+ {
+  "path": "_rewrite_scene.py",
+  "bytes": 6351,
+  "kind": "scratch"
+ },
+ {
+  "path": "_rewrite_scene2.py",
+  "bytes": 2930,
+  "kind": "scratch"
+ },
+ {
+  "path": "_run_anim1.py",
+  "bytes": 671,
+  "kind": "scratch"
+ },
+ {
+  "path": "_scan_aniso.py",
+  "bytes": 1254,
+  "kind": "scratch"
+ },
+ {
+  "path": "_scan_bed2.py",
+  "bytes": 709,
+  "kind": "scratch"
+ },
+ {
+  "path": "_scan_cal.py",
+  "bytes": 639,
+  "kind": "scratch"
+ },
+ {
+  "path": "_scan_cal2.py",
+  "bytes": 767,
+  "kind": "scratch"
+ },
+ {
+  "path": "_scan_cal3.py",
+  "bytes": 604,
+  "kind": "scratch"
+ },
+ {
+  "path": "_scan_couple.py",
+  "bytes": 708,
+  "kind": "scratch"
+ },
+ {
+  "path": "_scan_couple2.py",
+  "bytes": 1033,
+  "kind": "scratch"
+ },
+ {
+  "path": "_scan_delta.py",
+  "bytes": 810,
+  "kind": "scratch"
+ },
+ {
+  "path": "_scan_depth.py",
+  "bytes": 744,
+  "kind": "scratch"
+ },
+ {
+  "path": "_scan_dome.py",
+  "bytes": 549,
+  "kind": "scratch"
+ },
+ {
+  "path": "_scan_dome2.py",
+  "bytes": 528,
+  "kind": "scratch"
+ },
+ {
+  "path": "_scan_dome3.py",
+  "bytes": 675,
+  "kind": "scratch"
+ },
+ {
+  "path": "_scan_final.py",
+  "bytes": 660,
+  "kind": "scratch"
+ },
+ {
+  "path": "_scan_final2.py",
+  "bytes": 1053,
+  "kind": "scratch"
+ },
+ {
+  "path": "_scan_final3.py",
+  "bytes": 1028,
+  "kind": "scratch"
+ },
+ {
+  "path": "_scan_force.py",
+  "bytes": 656,
+  "kind": "scratch"
+ },
+ {
+  "path": "_scan_grasp3.py",
+  "bytes": 749,
+  "kind": "scratch"
+ },
+ {
+  "path": "_scan_grid.py",
+  "bytes": 788,
+  "kind": "scratch"
+ },
+ {
+  "path": "_scan_gsweep.py",
+  "bytes": 580,
+  "kind": "scratch"
+ },
+ {
+  "path": "_scan_hard.py",
+  "bytes": 1090,
+  "kind": "scratch"
+ },
+ {
+  "path": "_scan_hv.py",
+  "bytes": 803,
+  "kind": "scratch"
+ },
+ {
+  "path": "_scan_lat.py",
+  "bytes": 459,
+  "kind": "scratch"
+ },
+ {
+  "path": "_scan_lever.py",
+  "bytes": 643,
+  "kind": "scratch"
+ },
+ {
+  "path": "_scan_need.py",
+  "bytes": 746,
+  "kind": "scratch"
+ },
+ {
+  "path": "_scan_norm.py",
+  "bytes": 895,
+  "kind": "scratch"
+ },
+ {
+  "path": "_scan_occ3.py",
+  "bytes": 597,
+  "kind": "scratch"
+ },
+ {
+  "path": "_scan_peel.py",
+  "bytes": 721,
+  "kind": "scratch"
+ },
+ {
+  "path": "_scan_psi.py",
+  "bytes": 656,
+  "kind": "scratch"
+ },
+ {
+  "path": "_scan_pull.py",
+  "bytes": 628,
+  "kind": "scratch"
+ },
+ {
+  "path": "_scan_ratio.py",
+  "bytes": 684,
+  "kind": "scratch"
+ },
+ {
+  "path": "_scan_U.py",
+  "bytes": 856,
+  "kind": "scratch"
+ },
+ {
+  "path": "_scan_v62a.py",
+  "bytes": 779,
+  "kind": "scratch"
+ },
+ {
+  "path": "_scan_v62b.py",
+  "bytes": 617,
+  "kind": "scratch"
+ },
+ {
+  "path": "_scan_v62ports.py",
+  "bytes": 638,
+  "kind": "scratch"
+ },
+ {
+  "path": "_sh.py",
+  "bytes": 139,
+  "kind": "scratch"
+ },
+ {
+  "path": "_sh2.py",
+  "bytes": 573,
+  "kind": "scratch"
+ },
+ {
+  "path": "_sh3.py",
+  "bytes": 674,
+  "kind": "scratch"
+ },
+ {
+  "path": "_sh4.py",
+  "bytes": 321,
+  "kind": "scratch"
+ },
+ {
+  "path": "_show5.py",
+  "bytes": 320,
+  "kind": "scratch"
+ },
+ {
+  "path": "_show6.py",
+  "bytes": 83,
+  "kind": "scratch"
+ },
+ {
+  "path": "_show_mech.py",
+  "bytes": 143,
+  "kind": "scratch"
+ },
+ {
+  "path": "_stats.py",
+  "bytes": 540,
+  "kind": "scratch"
+ },
+ {
+  "path": "_sum1.py",
+  "bytes": 387,
+  "kind": "scratch"
+ },
+ {
+  "path": "_sum2.py",
+  "bytes": 939,
+  "kind": "scratch"
+ },
+ {
+  "path": "_t.py",
+  "bytes": 364,
+  "kind": "scratch"
+ },
+ {
+  "path": "_t.txt",
+  "bytes": 10,
+  "kind": "scratch"
+ },
+ {
+  "path": "_test_anim_frame.py",
+  "bytes": 1213,
+  "kind": "scratch"
+ },
+ {
+  "path": "_test_frames2.py",
+  "bytes": 651,
+  "kind": "scratch"
+ },
+ {
+  "path": "_write_ctrl.py",
+  "bytes": 8046,
+  "kind": "scratch"
+ },
+ {
+  "path": "_write_exp1.py",
+  "bytes": 4367,
+  "kind": "scratch"
+ },
+ {
+  "path": "_write_exp1b.py",
+  "bytes": 3733,
+  "kind": "scratch"
+ },
+ {
+  "path": "_write_exp2.py",
+  "bytes": 4464,
+  "kind": "scratch"
+ },
+ {
+  "path": "_write_exp3.py",
+  "bytes": 4619,
+  "kind": "scratch"
+ },
+ {
+  "path": "_write_protocol.py",
+  "bytes": 8011,
+  "kind": "scratch"
+ },
+ {
+  "path": "qa_out.txt",
+  "bytes": 19274,
+  "kind": "scratch"
+ },
+ {
+  "path": "sim\\__pycache__\\controller_v62.cpython-315.pyc",
+  "bytes": 29736,
+  "kind": "pycache"
+ },
+ {
+  "path": "sim\\__pycache__\\exp_v62_trajectory.cpython-315.pyc",
+  "bytes": 9361,
+  "kind": "pycache"
+ },
+ {
+  "path": "sim\\__pycache__\\figstyle_v4.cpython-315.pyc",
+  "bytes": 12783,
+  "kind": "pycache"
+ },
+ {
+  "path": "sim\\__pycache__\\flap_v6.cpython-315.pyc",
+  "bytes": 7000,
+  "kind": "pycache"
+ },
+ {
+  "path": "sim\\__pycache__\\make_ppt_animations_v62.cpython-315.pyc",
+  "bytes": 53281,
+  "kind": "pycache"
+ },
+ {
+  "path": "sim\\__pycache__\\metrics_v5.cpython-315.pyc",
+  "bytes": 18488,
+  "kind": "pycache"
+ },
+ {
+  "path": "sim\\__pycache__\\protocol_v62.cpython-315.pyc",
+  "bytes": 14139,
+  "kind": "pycache"
+ },
+ {
+  "path": "sim\\__pycache__\\rigid_scope.cpython-315.pyc",
+  "bytes": 28589,
+  "kind": "pycache"
+ },
+ {
+  "path": "sim\\__pycache__\\scene_v5.cpython-315.pyc",
+  "bytes": 52734,
+  "kind": "pycache"
+ },
+ {
+  "path": "sim\\__pycache__\\scene_v6.cpython-315.pyc",
+  "bytes": 31406,
+  "kind": "pycache"
+ },
+ {
+  "path": "sim\\__pycache__\\scene_v62.cpython-315.pyc",
+  "bytes": 37801,
+  "kind": "pycache"
+ },
+ {
+  "path": "sim\\__pycache__\\tissue_3d_v62.cpython-315.pyc",
+  "bytes": 41390,
+  "kind": "pycache"
+ },
+ {
+  "path": "tools\\__pycache__\\docx_writer.cpython-315.pyc",
+  "bytes": 23617,
+  "kind": "pycache"
+ },
+ {
+  "path": "tools\\__pycache__\\math_to_html.cpython-315.pyc",
+  "bytes": 11682,
+  "kind": "pycache"
+ },
+ {
+  "path": "tools\\__pycache__\\math_to_text.cpython-315.pyc",
+  "bytes": 10579,
+  "kind": "pycache"
+ },
+ {
+  "path": "figures\\animations\\anim1_retraction_vs_active.gif",
+  "bytes": 2904593,
+  "kind": "stale-anim"
+ },
+ {
+  "path": "figures\\animations\\anim1_retraction_vs_active.mp4",
+  "bytes": 1001801,
+  "kind": "stale-anim"
+ },
+ {
+  "path": "figures\\animations\\anim2_trap_rescue_e68.gif",
+  "bytes": 1073173,
+  "kind": "stale-anim"
+ },
+ {
+  "path": "figures\\animations\\anim2_trap_rescue_e68.mp4",
+  "bytes": 441563,
+  "kind": "stale-anim"
+ },
+ {
+  "path": "figures\\animations\\anim3_derotation_demo.gif",
+  "bytes": 4763603,
+  "kind": "stale-anim"
+ },
+ {
+  "path": "figures\\animations\\anim3_derotation_demo.mp4",
+  "bytes": 1483135,
+  "kind": "stale-anim"
+ },
+ {
+  "path": "figures\\animations\\preview_anim1_retraction_vs_active.png",
+  "bytes": 544646,
+  "kind": "stale-anim"
+ },
+ {
+  "path": "figures\\animations\\preview_anim2_trap_rescue_e68.png",
+  "bytes": 545888,
+  "kind": "stale-anim"
+ },
+ {
+  "path": "figures\\animations\\preview_anim3_derotation_demo.png",
+  "bytes": 623586,
+  "kind": "stale-anim"
+ }
+]

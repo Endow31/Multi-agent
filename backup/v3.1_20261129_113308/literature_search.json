@@ -1,0 +1,1906 @@
+[
+  {
+    "query": "Cooperative Assistance in Robotic Surgery through Multi-Agent Reinforcement Learning",
+    "title": "Cooperative Assistance in Robotic Surgery through Multi-Agent Reinforcement Learning",
+    "year": 2021,
+    "doi": "https://doi.org/10.1109/iros51168.2021.9636193",
+    "venue": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+    "authors": "Paul Maria Scheikl, Balázs Gyenes, Tornike Davitashvili",
+    "pdf": "https://arxiv.org/pdf/2110.04857",
+    "landing": "http://arxiv.org/abs/2110.04857",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://arxiv.org/pdf/2110.04857",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Cooperative Assistance in Robotic Surgery through Multi-Agent Reinforcement Learning",
+    "title": "A Survey of Progress on Cooperative Multi-agent Reinforcement Learning in Open Environment",
+    "year": 2023,
+    "doi": "https://doi.org/10.48550/arxiv.2312.01058",
+    "venue": "arXiv",
+    "authors": "Lei Yuan, Ziqian Zhang, Lihe Li",
+    "pdf": "https://arxiv.org/pdf/2312.01058",
+    "landing": "http://arxiv.org/abs/2312.01058",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://arxiv.org/pdf/2312.01058",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Cooperative Assistance in Robotic Surgery through Multi-Agent Reinforcement Learning",
+    "title": "Sim-to-Real Transfer for Visual Reinforcement Learning of Deformable Object Manipulation for Robot-Assisted Surgery",
+    "year": 2022,
+    "doi": "https://doi.org/10.1109/lra.2022.3227873",
+    "venue": "IEEE Robotics and Automation Letters",
+    "authors": "Paul Maria Scheikl, Eleonora Tagliabue, Balázs Gyenes",
+    "pdf": "https://arxiv.org/pdf/2406.06092",
+    "landing": "http://arxiv.org/abs/2406.06092",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://arxiv.org/pdf/2406.06092",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Sim-to-Real Transfer for Visual Reinforcement Learning of Deformable Object Manipulation for Robot-Assisted Surgery",
+    "title": "Sim-to-Real Transfer for Visual Reinforcement Learning of Deformable Object Manipulation for Robot-Assisted Surgery",
+    "year": 2022,
+    "doi": "https://doi.org/10.1109/lra.2022.3227873",
+    "venue": "IEEE Robotics and Automation Letters",
+    "authors": "Paul Maria Scheikl, Eleonora Tagliabue, Balázs Gyenes",
+    "pdf": "https://arxiv.org/pdf/2406.06092",
+    "landing": "http://arxiv.org/abs/2406.06092",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://arxiv.org/pdf/2406.06092",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Sim-to-Real Transfer for Visual Reinforcement Learning of Deformable Object Manipulation for Robot-Assisted Surgery",
+    "title": "Real-to-Sim Deformable Object Manipulation: Optimizing Physics Models with Residual Mappings for Robotic Surgery",
+    "year": 2024,
+    "doi": "https://doi.org/10.1109/icra57147.2024.10610263",
+    "venue": "Proceedings - IEEE International Conference on Robotics and Automation/Proceedings",
+    "authors": "Xiao Liang, Fei Liu, Yutong Zhang",
+    "pdf": "https://arxiv.org/pdf/2309.11656",
+    "landing": "http://arxiv.org/abs/2309.11656",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://arxiv.org/pdf/2309.11656",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Sim-to-Real Transfer for Visual Reinforcement Learning of Deformable Object Manipulation for Robot-Assisted Surgery",
+    "title": "Movement Primitive Diffusion: Learning Gentle Robotic Manipulation of Deformable Objects",
+    "year": 2024,
+    "doi": "https://doi.org/10.1109/lra.2024.3382529",
+    "venue": "IEEE Robotics and Automation Letters",
+    "authors": "Paul Maria Scheikl, Nicolas Schreiber, Christoph Haas",
+    "pdf": "https://arxiv.org/pdf/2312.10008",
+    "landing": "http://arxiv.org/abs/2312.10008",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://arxiv.org/pdf/2312.10008",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "LapGym An Open Source Framework for Reinforcement Learning in Robot-Assisted Laparoscopic Surgery",
+    "title": "Reinforcement Learning in Robotic Surgery: Applications, Challenges, and Future Directions",
+    "year": 2026,
+    "doi": "https://doi.org/10.54254/2755-2721/2026.39250",
+    "venue": "Applied and Computational Engineering",
+    "authors": "Jinkai Zhang",
+    "pdf": "https://ace.ewapub.com/article/view/39250.pdf",
+    "landing": "https://doi.org/10.54254/2755-2721/2026.39250",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "hybrid",
+      "oa_url": "https://ace.ewapub.com/article/view/39250.pdf",
+      "any_repository_has_fulltext": false
+    }
+  },
+  {
+    "query": "LapGym An Open Source Framework for Reinforcement Learning in Robot-Assisted Laparoscopic Surgery",
+    "title": "Surgical Gym: A high-performance GPU-based platform for reinforcement learning with surgical robots",
+    "year": 2024,
+    "doi": "https://doi.org/10.1109/icra57147.2024.10610448",
+    "venue": "Proceedings - IEEE International Conference on Robotics and Automation/Proceedings",
+    "authors": "Samuel Schmidgall, Axel Krieger, Jason K. Eshraghian",
+    "pdf": "https://arxiv.org/pdf/2310.04676",
+    "landing": "http://arxiv.org/abs/2310.04676",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://arxiv.org/pdf/2310.04676",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "LapGym An Open Source Framework for Reinforcement Learning in Robot-Assisted Laparoscopic Surgery",
+    "title": "General-purpose foundation models for increased autonomy in robot-assisted surgery",
+    "year": 2024,
+    "doi": "https://doi.org/10.1038/s42256-024-00917-4",
+    "venue": "Nature Machine Intelligence",
+    "authors": "Samuel Schmidgall, Ji Woong Kim, Alan Kuntz",
+    "pdf": "https://arxiv.org/pdf/2401.00678",
+    "landing": "http://arxiv.org/abs/2401.00678",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://arxiv.org/pdf/2401.00678",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Surgical Gym high-performance GPU-based platform reinforcement learning surgical robots",
+    "title": "Surgical Gym: A high-performance GPU-based platform for reinforcement learning with surgical robots",
+    "year": 2024,
+    "doi": "https://doi.org/10.1109/icra57147.2024.10610448",
+    "venue": "Proceedings - IEEE International Conference on Robotics and Automation/Proceedings",
+    "authors": "Samuel Schmidgall, Axel Krieger, Jason K. Eshraghian",
+    "pdf": "https://arxiv.org/pdf/2310.04676",
+    "landing": "http://arxiv.org/abs/2310.04676",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://arxiv.org/pdf/2310.04676",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Surgical Gym high-performance GPU-based platform reinforcement learning surgical robots",
+    "title": "SurRoL: An Open-source Reinforcement Learning Centered and dVRK Compatible Platform for Surgical Robot Learning",
+    "year": 2021,
+    "doi": "https://doi.org/10.1109/iros51168.2021.9635867",
+    "venue": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+    "authors": "Jiaqi Xu, Bin Li, Bo Lu",
+    "pdf": "https://arxiv.org/pdf/2108.13035",
+    "landing": "http://arxiv.org/abs/2108.13035",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://arxiv.org/pdf/2108.13035",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Surgical Gym high-performance GPU-based platform reinforcement learning surgical robots",
+    "title": "FF-SRL: High Performance GPU-Based Surgical Simulation For Robot Learning",
+    "year": 2024,
+    "doi": "https://doi.org/10.1109/iros58592.2024.10801658",
+    "venue": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+    "authors": "Diego Dall’Alba, Michał Naskręt, Sabina Kamińska",
+    "pdf": "https://arxiv.org/pdf/2503.18616",
+    "landing": "http://arxiv.org/abs/2503.18616",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://arxiv.org/pdf/2503.18616",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "ORBIT-Surgical open simulation framework learning surgical augmented dexterity",
+    "title": "Orbit-Surgical: An Open-Simulation Framework for Learning Surgical Augmented Dexterity",
+    "year": 2024,
+    "doi": "https://doi.org/10.1109/icra57147.2024.10611637",
+    "venue": "Proceedings - IEEE International Conference on Robotics and Automation/Proceedings",
+    "authors": "Qinxi Yu, Masoud Moghani, Karthik Dharmarajan",
+    "pdf": "https://arxiv.org/pdf/2404.16027",
+    "landing": "http://arxiv.org/abs/2404.16027",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://arxiv.org/pdf/2404.16027",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "ORBIT-Surgical open simulation framework learning surgical augmented dexterity",
+    "title": "SuFIA: Language-Guided Augmented Dexterity for Robotic Surgical Assistants",
+    "year": 2024,
+    "doi": "https://doi.org/10.48550/arxiv.2405.05226",
+    "venue": "arXiv",
+    "authors": "Masoud Moghani, Lars Doorenbos, William Chung-Ho Panitch",
+    "pdf": "https://arxiv.org/pdf/2405.05226",
+    "landing": "http://arxiv.org/abs/2405.05226",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://arxiv.org/pdf/2405.05226",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "ORBIT-Surgical open simulation framework learning surgical augmented dexterity",
+    "title": "Surgical WAM: A World-Action Model for Data-Efficient Surgical Robot Learning",
+    "year": 2026,
+    "doi": "https://doi.org/10.48550/arxiv.2608.11204",
+    "venue": "arXiv",
+    "authors": "Wenrui Bao, Tianyun Jiang, Zhiben Chen",
+    "pdf": "https://arxiv.org/pdf/2608.11204",
+    "landing": "https://arxiv.org/abs/2608.11204",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://arxiv.org/pdf/2608.11204",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "FF-SRL high performance GPU-based surgical simulation",
+    "title": "FF-SRL: High Performance GPU-Based Surgical Simulation For Robot Learning",
+    "year": 2024,
+    "doi": "https://doi.org/10.1109/iros58592.2024.10801658",
+    "venue": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+    "authors": "Diego Dall’Alba, Michał Naskręt, Sabina Kamińska",
+    "pdf": "https://arxiv.org/pdf/2503.18616",
+    "landing": "http://arxiv.org/abs/2503.18616",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://arxiv.org/pdf/2503.18616",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "FF-SRL high performance GPU-based surgical simulation",
+    "title": "FF-SRL: High Performance GPU-Based Simulation For Surgical Robot Learning",
+    "year": 2024,
+    "doi": "https://doi.org/10.31256/hsmr2024.56",
+    "venue": "Hamlyn Symposium on Medical Robotics (HSMR)",
+    "authors": "Diego Dall’Alba, Michał Naskręt, Sabina Kamińska",
+    "pdf": null,
+    "landing": null,
+    "oa": {
+      "is_oa": false,
+      "oa_status": "closed",
+      "oa_url": null,
+      "any_repository_has_fulltext": false
+    }
+  },
+  {
+    "query": "FF-SRL high performance GPU-based surgical simulation",
+    "title": "CRESSim-Neo: A Batched GPU Simulation Engine for Surgical Robotics and Robot Learning",
+    "year": 2026,
+    "doi": "https://doi.org/10.48550/arxiv.2608.25192",
+    "venue": "arXiv",
+    "authors": "Yafei Ou, Ahnaf Naheen, Tleukhan Mussin",
+    "pdf": "https://arxiv.org/pdf/2608.25192",
+    "landing": "https://arxiv.org/abs/2608.25192",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://arxiv.org/pdf/2608.25192",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Autonomous Deformable Tissue Retraction System Based on 2-D Visual Representation and Asymmetric Reinforcement Learning",
+    "title": "Autonomous Deformable Tissue Retraction System Based on 2-D Visual Representation and Asymmetric Reinforcement Learning for Robotic Surgery",
+    "year": 2025,
+    "doi": "https://doi.org/10.1109/tmrb.2025.3560399",
+    "venue": "IEEE Transactions on Medical Robotics and Bionics",
+    "authors": "Jiaqi Chen, Guochen Ning, Longfei Ma",
+    "pdf": null,
+    "landing": null,
+    "oa": {
+      "is_oa": false,
+      "oa_status": "closed",
+      "oa_url": null,
+      "any_repository_has_fulltext": false
+    }
+  },
+  {
+    "query": "Autonomous Deformable Tissue Retraction System Based on 2-D Visual Representation and Asymmetric Reinforcement Learning",
+    "title": "Learning-Based Adaptive Control for Surgical Robotic Exposure Task on Deformable Tissues",
+    "year": 2026,
+    "doi": "https://doi.org/10.15607/rss.2026.xxii.107",
+    "venue": "Robotics: Science and Systems",
+    "authors": "Jiayi Liu, Kaiqi Wei, Yiwei Wang",
+    "pdf": "https://doi.org/10.15607/rss.2026.xxii.107",
+    "landing": "https://doi.org/10.15607/rss.2026.xxii.107",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "bronze",
+      "oa_url": "https://doi.org/10.15607/rss.2026.xxii.107",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Autonomous Deformable Tissue Retraction System Based on 2-D Visual Representation and Asymmetric Reinforcement Learning",
+    "title": "Embodied Intelligence in Surgical Robotics: From Perception-Action Loops to Cognitive Collaboration",
+    "year": 2026,
+    "doi": "https://doi.org/10.36227/techrxiv.176823151.11578168/v1",
+    "venue": "TechRxiv",
+    "authors": "Fan Mo, Zhihan Lv, Kaiwen Zuo",
+    "pdf": "https://www.techrxiv.org/doi/pdf/10.36227/techrxiv.176823151.11578168",
+    "landing": "https://doi.org/10.36227/techrxiv.176823151.11578168/v1",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://www.techrxiv.org/doi/pdf/10.36227/techrxiv.176823151.11578168",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Contact-Aware Prediction for Reliable Autonomous Deformable Tissue Retraction in Robotic Surgery",
+    "title": "Contact-Aware Prediction for Reliable Autonomous Deformable Tissue Retraction in Robotic Surgery",
+    "year": 2025,
+    "doi": "https://doi.org/10.1109/lra.2025.3598639",
+    "venue": "IEEE Robotics and Automation Letters",
+    "authors": "Jiaqi Chen, Yujie Zhu, Guochen Ning",
+    "pdf": null,
+    "landing": null,
+    "oa": {
+      "is_oa": false,
+      "oa_status": "closed",
+      "oa_url": null,
+      "any_repository_has_fulltext": false
+    }
+  },
+  {
+    "query": "Contact-Aware Prediction for Reliable Autonomous Deformable Tissue Retraction in Robotic Surgery",
+    "title": "Will your next surgeon be a robot? Autonomy and AI in robotic surgery",
+    "year": 2025,
+    "doi": "https://doi.org/10.1126/scirobotics.adt0187",
+    "venue": "Science Robotics",
+    "authors": "Samuel Schmidgall, Justin David Opfermann, Ji Woong Kim",
+    "pdf": "https://www.science.org/doi/pdf/10.1126/scirobotics.adt0187?download=true",
+    "landing": "https://doi.org/10.1126/scirobotics.adt0187",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "bronze",
+      "oa_url": "https://www.science.org/doi/pdf/10.1126/scirobotics.adt0187?download=true",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Contact-Aware Prediction for Reliable Autonomous Deformable Tissue Retraction in Robotic Surgery",
+    "title": "Autonomous Navigation for Robot-Assisted Intraluminal and Endovascular Procedures: A Systematic Review",
+    "year": 2023,
+    "doi": "https://doi.org/10.1109/tro.2023.3269384",
+    "venue": "IEEE Transactions on Robotics",
+    "authors": "Ameya Pore, Zhen Li, Diego Dall’Alba",
+    "pdf": "https://ieeexplore.ieee.org/ielx7/8860/4359257/10124062.pdf",
+    "landing": "https://doi.org/10.1109/tro.2023.3269384",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "hybrid",
+      "oa_url": "https://ieeexplore.ieee.org/ielx7/8860/4359257/10124062.pdf",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Semi-Autonomous Robotic Assistance for Gallbladder Retraction in Surgery",
+    "title": "Semi-Autonomous Robotic Assistance for Gallbladder Retraction in Surgery",
+    "year": 2025,
+    "doi": "https://doi.org/10.1109/lra.2025.3577430",
+    "venue": "IEEE Robotics and Automation Letters",
+    "authors": "Alexander Schüßler, Christian Kunz, Rayan Younis",
+    "pdf": null,
+    "landing": "https://infoscience.epfl.ch/handle/20.500.14299/251231",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://infoscience.epfl.ch/handle/20.500.14299/251231",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Semi-Autonomous Robotic Assistance for Gallbladder Retraction in Surgery",
+    "title": "Toward autonomous robotic-assisted and microrobotic surgery",
+    "year": 2026,
+    "doi": "https://doi.org/10.1126/sciadv.aec4197",
+    "venue": "Science Advances",
+    "authors": "Sungyun Yang, Byung Ha Kang, Hyeongho Min",
+    "pdf": null,
+    "landing": "https://doi.org/10.1126/sciadv.aec4197",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "gold",
+      "oa_url": "https://doi.org/10.1126/sciadv.aec4197",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Semi-Autonomous Robotic Assistance for Gallbladder Retraction in Surgery",
+    "title": "Will your next surgeon be a robot? Autonomy and AI in robotic surgery",
+    "year": 2025,
+    "doi": "https://doi.org/10.1126/scirobotics.adt0187",
+    "venue": "Science Robotics",
+    "authors": "Samuel Schmidgall, Justin David Opfermann, Ji Woong Kim",
+    "pdf": "https://www.science.org/doi/pdf/10.1126/scirobotics.adt0187?download=true",
+    "landing": "https://doi.org/10.1126/scirobotics.adt0187",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "bronze",
+      "oa_url": "https://www.science.org/doi/pdf/10.1126/scirobotics.adt0187?download=true",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Toward autonomous tissue retraction in robotic assisted minimally invasive surgery feasibility study",
+    "title": "Toward Teaching by Demonstration for Robot-Assisted Minimally Invasive Surgery",
+    "year": 2021,
+    "doi": "https://doi.org/10.1109/tase.2020.3045655",
+    "venue": "IEEE Transactions on Automation Science and Engineering",
+    "authors": "Hang Su, Andrea Mariani, Salih Ertug Ovur",
+    "pdf": "https://re.public.polimi.it/bitstream/11311/1167683/1/Ieee_TASE_preprint.pdf",
+    "landing": "http://hdl.handle.net/11311/1167683",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://re.public.polimi.it/bitstream/11311/1167683/1/Ieee_TASE_preprint.pdf",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Toward autonomous tissue retraction in robotic assisted minimally invasive surgery feasibility study",
+    "title": "Safe Reinforcement Learning using Formal Verification for Tissue Retraction in Autonomous Robotic-Assisted Surgery",
+    "year": 2021,
+    "doi": "https://doi.org/10.1109/iros51168.2021.9636175",
+    "venue": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+    "authors": "Ameya Pore, Davide Corsi, Enrico Marchesini",
+    "pdf": null,
+    "landing": "https://hdl.handle.net/2117/387664",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://hdl.handle.net/2117/387664",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Toward autonomous tissue retraction in robotic assisted minimally invasive surgery feasibility study",
+    "title": "Soft Robot-Assisted Minimally Invasive Surgery and Interventions: Advances and Outlook",
+    "year": 2022,
+    "doi": "https://doi.org/10.1109/jproc.2022.3167931",
+    "venue": "Proceedings of the IEEE",
+    "authors": "Ka‐Wai Kwok, Helge Arne Wurdemann, Alberto Arezzo",
+    "pdf": "https://ieeexplore.ieee.org/ielx7/5/9805569/09765966.pdf",
+    "landing": "https://doi.org/10.1109/jproc.2022.3167931",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "hybrid",
+      "oa_url": "https://ieeexplore.ieee.org/ielx7/5/9805569/09765966.pdf",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Autonomous Tissue Retraction in Robotic Assisted Minimally Invasive Surgery A Feasibility Study",
+    "title": "Autonomous Tissue Retraction in Robotic Assisted Minimally Invasive Surgery – A Feasibility Study",
+    "year": 2020,
+    "doi": "https://doi.org/10.1109/lra.2020.3013914",
+    "venue": "IEEE Robotics and Automation Letters",
+    "authors": "Aleks Attanasio, Bruno Scaglioni, Matteo Leonetti",
+    "pdf": "http://eprints.whiterose.ac.uk/163725/1/RAL_Retraction_Deposit.pdf",
+    "landing": "http://eprints.whiterose.ac.uk/163725/1/RAL_Retraction_Deposit.pdf",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "http://eprints.whiterose.ac.uk/163725/1/RAL_Retraction_Deposit.pdf",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Autonomous Tissue Retraction in Robotic Assisted Minimally Invasive Surgery A Feasibility Study",
+    "title": "Safe Reinforcement Learning using Formal Verification for Tissue Retraction in Autonomous Robotic-Assisted Surgery",
+    "year": 2021,
+    "doi": "https://doi.org/10.1109/iros51168.2021.9636175",
+    "venue": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+    "authors": "Ameya Pore, Davide Corsi, Enrico Marchesini",
+    "pdf": null,
+    "landing": "https://hdl.handle.net/2117/387664",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://hdl.handle.net/2117/387664",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Autonomous Tissue Retraction in Robotic Assisted Minimally Invasive Surgery A Feasibility Study",
+    "title": "Toward Teaching by Demonstration for Robot-Assisted Minimally Invasive Surgery",
+    "year": 2021,
+    "doi": "https://doi.org/10.1109/tase.2020.3045655",
+    "venue": "IEEE Transactions on Automation Science and Engineering",
+    "authors": "Hang Su, Andrea Mariani, Salih Ertug Ovur",
+    "pdf": "https://re.public.polimi.it/bitstream/11311/1167683/1/Ieee_TASE_preprint.pdf",
+    "landing": "http://hdl.handle.net/11311/1167683",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://re.public.polimi.it/bitstream/11311/1167683/1/Ieee_TASE_preprint.pdf",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Learning Tissue Retraction in Simulation",
+    "title": "Learning Tissue Retraction in Simulation",
+    "year": 2026,
+    "doi": "https://doi.org/10.1007/978-3-032-04247-7_10",
+    "venue": "Springer tracts in advanced robotics",
+    "authors": "Eleonora Tagliabue",
+    "pdf": null,
+    "landing": null,
+    "oa": {
+      "is_oa": false,
+      "oa_status": "closed",
+      "oa_url": null,
+      "any_repository_has_fulltext": false
+    }
+  },
+  {
+    "query": "Learning Tissue Retraction in Simulation",
+    "title": "Learning from Demonstrations for Autonomous Soft-tissue Retraction",
+    "year": 2021,
+    "doi": "https://doi.org/10.1109/ismr48346.2021.9661514",
+    "venue": "International Symposium on Medical Robotics",
+    "authors": "Ameya Pore, Eleonora Tagliabue, Marco Piccinelli",
+    "pdf": null,
+    "landing": "https://hdl.handle.net/2117/383636",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://hdl.handle.net/2117/383636",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Learning Tissue Retraction in Simulation",
+    "title": "Autonomous Soft Tissue Retraction Using Demonstration-Guided Reinforcement Learning",
+    "year": 2023,
+    "doi": "https://doi.org/10.48550/arxiv.2309.00837",
+    "venue": "arXiv",
+    "authors": "Amritpal Singh, Wenqi Shi, May Dongmei Wang",
+    "pdf": "https://arxiv.org/pdf/2309.00837",
+    "landing": "http://arxiv.org/abs/2309.00837",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://arxiv.org/pdf/2309.00837",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Autonomous Tissue Retraction with DEFRAS",
+    "title": "Autonomous Tissue Retraction with DEFRAS",
+    "year": 2026,
+    "doi": "https://doi.org/10.1007/978-3-032-04247-7_9",
+    "venue": "Springer tracts in advanced robotics",
+    "authors": "Eleonora Tagliabue",
+    "pdf": null,
+    "landing": null,
+    "oa": {
+      "is_oa": false,
+      "oa_status": "closed",
+      "oa_url": null,
+      "any_repository_has_fulltext": false
+    }
+  },
+  {
+    "query": "Autonomous Tissue Retraction with DEFRAS",
+    "title": "Deliberation in autonomous robotic surgery: a framework for handling anatomical uncertainty",
+    "year": 2022,
+    "doi": "https://doi.org/10.1109/icra46639.2022.9811820",
+    "venue": "Proceedings - IEEE International Conference on Robotics and Automation/Proceedings",
+    "authors": "Eleonora Tagliabue, Daniele Meli, Diego Dall’Alba",
+    "pdf": "https://arxiv.org/pdf/2203.05438",
+    "landing": "http://arxiv.org/abs/2203.05438",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://arxiv.org/pdf/2203.05438",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Autonomous Tissue Retraction with DEFRAS",
+    "title": "Learning-Based Adaptive Control for Surgical Robotic Exposure Task on Deformable Tissues",
+    "year": 2026,
+    "doi": "https://doi.org/10.15607/rss.2026.xxii.107",
+    "venue": "Robotics: Science and Systems",
+    "authors": "Jiayi Liu, Kaiqi Wei, Yiwei Wang",
+    "pdf": "https://doi.org/10.15607/rss.2026.xxii.107",
+    "landing": "https://doi.org/10.15607/rss.2026.xxii.107",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "bronze",
+      "oa_url": "https://doi.org/10.15607/rss.2026.xxii.107",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "SRT-H hierarchical framework autonomous surgery language-conditioned imitation learning",
+    "title": "SRT-H: A hierarchical framework for autonomous surgery via language-conditioned imitation learning",
+    "year": 2025,
+    "doi": "https://doi.org/10.1126/scirobotics.adt5254",
+    "venue": "Science Robotics",
+    "authors": "Ji Woong Kim, Juo-Tung Chen, Pascal Hansen",
+    "pdf": "https://arxiv.org/pdf/2505.10251",
+    "landing": "http://arxiv.org/abs/2505.10251",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://arxiv.org/pdf/2505.10251",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "SRT-H hierarchical framework autonomous surgery language-conditioned imitation learning",
+    "title": "Toward Autonomous Soft Robotic Endovascular Navigation via Imitation Learning",
+    "year": 2025,
+    "doi": "https://doi.org/10.48550/arxiv.2510.09497",
+    "venue": "arXiv",
+    "authors": "Barnes, Noah, Ji Woong Kim, Lingyun Di",
+    "pdf": "https://arxiv.org/pdf/2510.09497",
+    "landing": "https://arxiv.org/abs/2510.09497",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://arxiv.org/pdf/2510.09497",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "SRT-H hierarchical framework autonomous surgery language-conditioned imitation learning",
+    "title": "Dexterous Manipulation Through Imitation Learning: A Survey",
+    "year": 2025,
+    "doi": "https://doi.org/10.1109/tase.2025.3646183",
+    "venue": "IEEE Transactions on Automation Science and Engineering",
+    "authors": "Shan An, Ziyu Meng, Chao Tang",
+    "pdf": "https://arxiv.org/pdf/2504.03515",
+    "landing": "http://arxiv.org/abs/2504.03515",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://arxiv.org/pdf/2504.03515",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "LUDO low latency 3D reconstruction deformable tissue",
+    "title": "LUDO: Low-Latency Understanding of Deformable Objects Using Point Cloud Occupancy Functions",
+    "year": 2025,
+    "doi": "https://doi.org/10.1109/tro.2025.3582837",
+    "venue": "IEEE Transactions on Robotics",
+    "authors": "Pit Henrich, Franziska Mathis-Ullrich, Paul Maria Scheikl",
+    "pdf": "https://arxiv.org/pdf/2411.08777",
+    "landing": "http://arxiv.org/abs/2411.08777",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://arxiv.org/pdf/2411.08777",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "LUDO low latency 3D reconstruction deformable tissue",
+    "title": "Predictability in orbital reconstruction",
+    "year": 2016,
+    "doi": null,
+    "venue": "UvA-DARE (University of Amsterdam)",
+    "authors": "L. Dubois",
+    "pdf": "https://pure.uva.nl/ws/files/2728299/173830_Dubois_stellingen_V3.pdf",
+    "landing": "https://handle.uba.uva.nl/personal/pure/en/publications/predictability-in-orbital-reconstruction(5a6f5c91-3111-4533-a3fc-2ea3896239f3).html",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://pure.uva.nl/ws/files/2728299/173830_Dubois_stellingen_V3.pdf",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "LUDO low latency 3D reconstruction deformable tissue",
+    "title": "A Survey of Medical Point Cloud Shape Learning: Registration, Reconstruction and Variation",
+    "year": 2025,
+    "doi": "https://doi.org/10.1109/bibm66473.2025.11357130",
+    "venue": "IEEE International Conference on Bioinformatics and Biomedicine (BIBM)",
+    "authors": "Tongxu Zhang, Zhiming Liang, Bei Wang",
+    "pdf": "https://arxiv.org/pdf/2508.03057",
+    "landing": "http://arxiv.org/abs/2508.03057",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://arxiv.org/pdf/2508.03057",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Supervised autonomous robotic soft tissue surgery",
+    "title": "Supervised autonomous robotic soft tissue surgery",
+    "year": 2016,
+    "doi": "https://doi.org/10.1126/scitranslmed.aad9398",
+    "venue": "Science Translational Medicine",
+    "authors": "Azad Shademan, Ryan Decker, Justin David Opfermann",
+    "pdf": null,
+    "landing": null,
+    "oa": {
+      "is_oa": false,
+      "oa_status": "closed",
+      "oa_url": null,
+      "any_repository_has_fulltext": false
+    }
+  },
+  {
+    "query": "Supervised autonomous robotic soft tissue surgery",
+    "title": "Faculty Opinions recommendation of Supervised autonomous robotic soft tissue surgery.",
+    "year": 2018,
+    "doi": "https://doi.org/10.3410/f.726334903.793554121",
+    "venue": "Faculty Opinions – Post-Publication Peer Review of the Biomedical Literature",
+    "authors": "Mitchell R. Humphreys",
+    "pdf": null,
+    "landing": null,
+    "oa": {
+      "is_oa": false,
+      "oa_status": "closed",
+      "oa_url": null,
+      "any_repository_has_fulltext": false
+    }
+  },
+  {
+    "query": "Supervised autonomous robotic soft tissue surgery",
+    "title": "Autonomous robotic laparoscopic surgery for intestinal anastomosis",
+    "year": 2022,
+    "doi": "https://doi.org/10.1126/scirobotics.abj2908",
+    "venue": "Science Robotics",
+    "authors": "Hamed Saeidi, Justin David Opfermann, Michael Kam",
+    "pdf": null,
+    "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8992572/",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8992572/",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Soft Tissue Simulation Environment to Learn Manipulation Tasks in Autonomous Robotic Surgery",
+    "title": "Soft Tissue Simulation Environment to Learn Manipulation Tasks in Autonomous Robotic Surgery",
+    "year": 2020,
+    "doi": "https://doi.org/10.1109/iros45743.2020.9341710",
+    "venue": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+    "authors": "Eleonora Tagliabue, Ameya Pore, Diego Dall’Alba",
+    "pdf": null,
+    "landing": null,
+    "oa": {
+      "is_oa": false,
+      "oa_status": "closed",
+      "oa_url": null,
+      "any_repository_has_fulltext": false
+    }
+  },
+  {
+    "query": "Soft Tissue Simulation Environment to Learn Manipulation Tasks in Autonomous Robotic Surgery",
+    "title": "Manipulating Soft Tissues by Deep Reinforcement Learning for Autonomous Robotic Surgery",
+    "year": 2019,
+    "doi": "https://doi.org/10.1109/syscon.2019.8836924",
+    "venue": "IEEE International Systems Conference (SysCon)",
+    "authors": "Ngoc Duy Nguyen, Thanh Thi Nguyen, Saeid Nahavandi",
+    "pdf": "https://arxiv.org/pdf/1902.05183",
+    "landing": "http://arxiv.org/abs/1902.05183",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://arxiv.org/pdf/1902.05183",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Soft Tissue Simulation Environment to Learn Manipulation Tasks in Autonomous Robotic Surgery",
+    "title": "Autonomous Soft Tissue Retraction Using Demonstration-Guided Reinforcement Learning",
+    "year": 2023,
+    "doi": "https://doi.org/10.48550/arxiv.2309.00837",
+    "venue": "arXiv",
+    "authors": "Amritpal Singh, Wenqi Shi, May Dongmei Wang",
+    "pdf": "https://arxiv.org/pdf/2309.00837",
+    "landing": "http://arxiv.org/abs/2309.00837",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://arxiv.org/pdf/2309.00837",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Autonomy in Surgical Robotics",
+    "title": "Autonomy in Surgical Robotics",
+    "year": 2020,
+    "doi": "https://doi.org/10.1146/annurev-control-062420-090543",
+    "venue": "Annual Review of Control Robotics and Autonomous Systems",
+    "authors": "Aleks Attanasio, Bruno Scaglioni, Elena De Momi",
+    "pdf": "https://re.public.polimi.it/bitstream/11311/1168387/1/Autonomy%20in%20Surgical%20Robotics.pdf",
+    "landing": "http://hdl.handle.net/11311/1168387",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://re.public.polimi.it/bitstream/11311/1168387/1/Autonomy%20in%20Surgical%20Robotics.pdf",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Autonomy in Surgical Robotics",
+    "title": "Autonomy for Surgical Robots: Concepts and Paradigms",
+    "year": 2019,
+    "doi": "https://doi.org/10.1109/tmrb.2019.2913282",
+    "venue": "IEEE Transactions on Medical Robotics and Bionics",
+    "authors": "Tamás P. Haidegger",
+    "pdf": null,
+    "landing": null,
+    "oa": {
+      "is_oa": false,
+      "oa_status": "closed",
+      "oa_url": null,
+      "any_repository_has_fulltext": false
+    }
+  },
+  {
+    "query": "Autonomy in Surgical Robotics",
+    "title": "Autonomy in surgical robots and its meaningful human control",
+    "year": 2019,
+    "doi": "https://doi.org/10.1515/pjbr-2019-0002",
+    "venue": "Paladyn Journal of Behavioral Robotics",
+    "authors": "Fanny Ficuciello, Guglielmo Tamburrini, Alberto Arezzo",
+    "pdf": "https://www.degruyter.com/downloadpdf/journals/pjbr/10/1/article-p30.pdf",
+    "landing": "https://doi.org/10.1515/pjbr-2019-0002",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "gold",
+      "oa_url": "https://www.degruyter.com/downloadpdf/journals/pjbr/10/1/article-p30.pdf",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Will your next surgeon be a robot Autonomy and AI in robotic surgery",
+    "title": "Will your next surgeon be a robot? Autonomy and AI in robotic surgery",
+    "year": 2025,
+    "doi": "https://doi.org/10.1126/scirobotics.adt0187",
+    "venue": "Science Robotics",
+    "authors": "Samuel Schmidgall, Justin David Opfermann, Ji Woong Kim",
+    "pdf": "https://www.science.org/doi/pdf/10.1126/scirobotics.adt0187?download=true",
+    "landing": "https://doi.org/10.1126/scirobotics.adt0187",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "bronze",
+      "oa_url": "https://www.science.org/doi/pdf/10.1126/scirobotics.adt0187?download=true",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Will your next surgeon be a robot Autonomy and AI in robotic surgery",
+    "title": "General-purpose foundation models for increased autonomy in robot-assisted surgery",
+    "year": 2024,
+    "doi": "https://doi.org/10.1038/s42256-024-00917-4",
+    "venue": "Nature Machine Intelligence",
+    "authors": "Samuel Schmidgall, Ji Woong Kim, Alan Kuntz",
+    "pdf": "https://arxiv.org/pdf/2401.00678",
+    "landing": "http://arxiv.org/abs/2401.00678",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://arxiv.org/pdf/2401.00678",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Will your next surgeon be a robot Autonomy and AI in robotic surgery",
+    "title": "A survey of Behavior Trees in robotics and AI",
+    "year": 2022,
+    "doi": "https://doi.org/10.1016/j.robot.2022.104096",
+    "venue": "Robotics and Autonomous Systems",
+    "authors": "Matteo Iovino, Edvards Scukins, Jonathan Styrud",
+    "pdf": "https://www.sciencedirect.com/science/article/pii/S0921889022000513/pdf",
+    "landing": "https://doi.org/10.1016/j.robot.2022.104096",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "hybrid",
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S0921889022000513/pdf",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Toward autonomous robotic-assisted and microrobotic surgery",
+    "title": "Toward autonomous robotic-assisted and microrobotic surgery",
+    "year": 2026,
+    "doi": "https://doi.org/10.1126/sciadv.aec4197",
+    "venue": "Science Advances",
+    "authors": "Sungyun Yang, Byung Ha Kang, Hyeongho Min",
+    "pdf": null,
+    "landing": "https://doi.org/10.1126/sciadv.aec4197",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "gold",
+      "oa_url": "https://doi.org/10.1126/sciadv.aec4197",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Toward autonomous robotic-assisted and microrobotic surgery",
+    "title": "Robotic and Microrobotic Tools for Dental Therapy",
+    "year": 2022,
+    "doi": "https://doi.org/10.1155/2022/3265462",
+    "venue": "Journal of Healthcare Engineering",
+    "authors": "Cheng Chen, Yinan Xue, Xie Zongxin",
+    "pdf": "https://downloads.hindawi.com/journals/jhe/2022/3265462.pdf",
+    "landing": "https://doi.org/10.1155/2022/3265462",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "hybrid",
+      "oa_url": "https://downloads.hindawi.com/journals/jhe/2022/3265462.pdf",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Toward autonomous robotic-assisted and microrobotic surgery",
+    "title": "Haptic Feedback for Microrobotics Applications: A Review",
+    "year": 2016,
+    "doi": "https://doi.org/10.3389/frobt.2016.00053",
+    "venue": "Frontiers in Robotics and AI",
+    "authors": "Claudio Pacchierotti, Stefano Scheggi, Domenico Prattichizzo",
+    "pdf": "https://www.frontiersin.org/articles/10.3389/frobt.2016.00053/pdf",
+    "landing": "https://doi.org/10.3389/frobt.2016.00053",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "gold",
+      "oa_url": "https://www.frontiersin.org/articles/10.3389/frobt.2016.00053/pdf",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Automated Assessment of Critical View of Safety in Laparoscopic Cholecystectomy",
+    "title": "Automated Assessment of Critical View of Safety in Laparoscopic Cholecystectomy",
+    "year": 2023,
+    "doi": "https://doi.org/10.1109/ichi57859.2023.00051",
+    "venue": "IEEE International Conference on Healthcare Informatics (ICHI)",
+    "authors": "Yunfan Li, Himanshu Gupta, Haibin Ling",
+    "pdf": "https://arxiv.org/pdf/2309.07330",
+    "landing": "http://arxiv.org/abs/2309.07330",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://arxiv.org/pdf/2309.07330",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Automated Assessment of Critical View of Safety in Laparoscopic Cholecystectomy",
+    "title": "Temporal ROI-Based Framework for Automated Multi-Criterion Critical View of Safety Assessment in Laparoscopic Cholecystectomy",
+    "year": 2026,
+    "doi": "https://doi.org/10.1007/s10278-026-02449-2",
+    "venue": "Journal of Imaging Informatics in Medicine",
+    "authors": "Hafsa Gulzar, Deboch Eyob Abera, Muhammad Zubair Nawaz",
+    "pdf": null,
+    "landing": null,
+    "oa": {
+      "is_oa": false,
+      "oa_status": "closed",
+      "oa_url": null,
+      "any_repository_has_fulltext": false
+    }
+  },
+  {
+    "query": "Automated Assessment of Critical View of Safety in Laparoscopic Cholecystectomy",
+    "title": "TempoSafe-CVS: A Temporal Multi-scale Deep Learning Framework for Automated Assessment of the Critical View of Safety in Laparoscopic Cholecystectomy",
+    "year": 2026,
+    "doi": "https://doi.org/10.1007/s10278-026-02185-7",
+    "venue": "Journal of Imaging Informatics in Medicine",
+    "authors": "Hafsa Gulzar, Deboch Eyob Abera, Muhammad Zubair Nawaz",
+    "pdf": null,
+    "landing": null,
+    "oa": {
+      "is_oa": false,
+      "oa_status": "closed",
+      "oa_url": null,
+      "any_repository_has_fulltext": false
+    }
+  },
+  {
+    "query": "Critical View of Safety laparoscopic cholecystectomy Strasberg",
+    "title": "The critical view of safety during laparoscopic cholecystectomy: Strasberg Yes or No? An Italian Multicentre study",
+    "year": 2020,
+    "doi": "https://doi.org/10.1007/s00464-020-07852-6",
+    "venue": "Surgical Endoscopy",
+    "authors": "Lucia Ilaria Sgaramella, Angela Gurrado, Alessandro Pasculli",
+    "pdf": "https://link.springer.com/content/pdf/10.1007/s00464-020-07852-6.pdf",
+    "landing": "https://doi.org/10.1007/s00464-020-07852-6",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "hybrid",
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s00464-020-07852-6.pdf",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Critical View of Safety laparoscopic cholecystectomy Strasberg",
+    "title": "Rationale and Use of the Critical View of Safety in Laparoscopic Cholecystectomy",
+    "year": 2010,
+    "doi": "https://doi.org/10.1016/j.jamcollsurg.2010.02.053",
+    "venue": "Journal of the American College of Surgeons",
+    "authors": "Steven M. Strasberg, Michael L. Brunt",
+    "pdf": null,
+    "landing": null,
+    "oa": {
+      "is_oa": false,
+      "oa_status": "closed",
+      "oa_url": null,
+      "any_repository_has_fulltext": false
+    }
+  },
+  {
+    "query": "Critical View of Safety laparoscopic cholecystectomy Strasberg",
+    "title": "Strasberg\\'s Critical View: Strategy for a Safe Laparoscopic Cholecystectomy",
+    "year": 2022,
+    "doi": "https://doi.org/10.5005/jp-journals-10018-1353",
+    "venue": "Euroasian Journal of Hepato-Gastroenterology",
+    "authors": "Eduardo Esteban Montalvo-Jave, Edwin A. Ayala-Moreno, Ericka Contreras-Flores",
+    "pdf": "https://doi.org/10.5005/jp-journals-10018-1353",
+    "landing": "https://doi.org/10.5005/jp-journals-10018-1353",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "diamond",
+      "oa_url": "https://doi.org/10.5005/jp-journals-10018-1353",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Active Vision Might Be All You Need Exploring Active Vision in Bimanual Robotic Manipulation",
+    "title": "Active Vision Might Be All You Need: Exploring Active Vision in Bimanual Robotic Manipulation",
+    "year": 2025,
+    "doi": "https://doi.org/10.1109/icra55743.2025.11128253",
+    "venue": "Proceedings - IEEE International Conference on Robotics and Automation/Proceedings",
+    "authors": "Ian Chuang, Andrew Lee, Dechen Gao",
+    "pdf": "https://arxiv.org/pdf/2409.17435",
+    "landing": "http://arxiv.org/abs/2409.17435",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://arxiv.org/pdf/2409.17435",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Active Vision Might Be All You Need Exploring Active Vision in Bimanual Robotic Manipulation",
+    "title": "Observe Then Act: Asynchronous Active Vision-Action Model for Robotic Manipulation",
+    "year": 2025,
+    "doi": "https://doi.org/10.1109/lra.2025.3541334",
+    "venue": "IEEE Robotics and Automation Letters",
+    "authors": "Guokang Wang, Hang Li, Shuyuan Zhang",
+    "pdf": "https://arxiv.org/pdf/2409.14891",
+    "landing": "http://arxiv.org/abs/2409.14891",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://arxiv.org/pdf/2409.14891",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Active Vision Might Be All You Need Exploring Active Vision in Bimanual Robotic Manipulation",
+    "title": "Recovering the View: Benchmarking Physical Active Vision for Occlusion Recovery in Robotic Manipulation",
+    "year": 2026,
+    "doi": "https://doi.org/10.48550/arxiv.2609.37292",
+    "venue": "arXiv",
+    "authors": "Kaijun Luo, Yudi Huang, Qijun Zhong",
+    "pdf": "https://arxiv.org/pdf/2609.37292",
+    "landing": "https://arxiv.org/abs/2609.37292",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://arxiv.org/pdf/2609.37292",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Observe Then Act Asynchronous Active Vision-Action Model for Robotic Manipulation",
+    "title": "Observe Then Act: Asynchronous Active Vision-Action Model for Robotic Manipulation",
+    "year": 2025,
+    "doi": "https://doi.org/10.1109/lra.2025.3541334",
+    "venue": "IEEE Robotics and Automation Letters",
+    "authors": "Guokang Wang, Hang Li, Shuyuan Zhang",
+    "pdf": "https://arxiv.org/pdf/2409.14891",
+    "landing": "http://arxiv.org/abs/2409.14891",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://arxiv.org/pdf/2409.14891",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Observe Then Act Asynchronous Active Vision-Action Model for Robotic Manipulation",
+    "title": "ActiveVLA: Injecting Active Perception into Vision-Language-Action Models for Precise 3D Robotic Manipulation",
+    "year": 2026,
+    "doi": "https://doi.org/10.48550/arxiv.2601.08325",
+    "venue": "arXiv",
+    "authors": "Zhenyang Liu, Yongchong Gu, Yikai Wang",
+    "pdf": "https://arxiv.org/pdf/2601.08325",
+    "landing": "http://arxiv.org/abs/2601.08325",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://arxiv.org/pdf/2601.08325",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Observe Then Act Asynchronous Active Vision-Action Model for Robotic Manipulation",
+    "title": "Vision language action models for robotic manipulation: A comparative evaluation of policy and value architectures",
+    "year": 2026,
+    "doi": "https://doi.org/10.52953/elho4991",
+    "venue": "ITU Journal on Future and Evolving Technologies",
+    "authors": "Hongliang Wang, Jin Liu, Xiaolin Zhu",
+    "pdf": "https://www.itu.int/dms_pub/itu-s/opb/jnl/S-JNL-VOL7.ISSUE3-2026-A32-PDF-E.pdf",
+    "landing": "https://doi.org/10.52953/elho4991",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "diamond",
+      "oa_url": "https://www.itu.int/dms_pub/itu-s/opb/jnl/S-JNL-VOL7.ISSUE3-2026-A32-PDF-E.pdf",
+      "any_repository_has_fulltext": false
+    }
+  },
+  {
+    "query": "One model two skills active vision and action learning model for robotic manipulation",
+    "title": "One model, two skills: active vision and action learning model for robotic manipulation",
+    "year": 2025,
+    "doi": "https://doi.org/10.1007/s11432-023-4282-8",
+    "venue": "Science China Information Sciences",
+    "authors": "Guokang Wang, Yanhong Liu, Huaping Liu",
+    "pdf": null,
+    "landing": null,
+    "oa": {
+      "is_oa": false,
+      "oa_status": "closed",
+      "oa_url": null,
+      "any_repository_has_fulltext": false
+    }
+  },
+  {
+    "query": "One model two skills active vision and action learning model for robotic manipulation",
+    "title": "Observe Then Act: Asynchronous Active Vision-Action Model for Robotic Manipulation",
+    "year": 2025,
+    "doi": "https://doi.org/10.1109/lra.2025.3541334",
+    "venue": "IEEE Robotics and Automation Letters",
+    "authors": "Guokang Wang, Hang Li, Shuyuan Zhang",
+    "pdf": "https://arxiv.org/pdf/2409.14891",
+    "landing": "http://arxiv.org/abs/2409.14891",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://arxiv.org/pdf/2409.14891",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "One model two skills active vision and action learning model for robotic manipulation",
+    "title": "ABot-M0: VLA Foundation Model for Robotic Manipulation with Action Manifold Learning",
+    "year": 2026,
+    "doi": "https://doi.org/10.48550/arxiv.2602.11236",
+    "venue": "arXiv",
+    "authors": "Yandan Yang, Shuang Zeng, Tong Lin",
+    "pdf": "https://arxiv.org/pdf/2602.11236",
+    "landing": "https://arxiv.org/abs/2602.11236",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://arxiv.org/pdf/2602.11236",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "A learning robot for cognitive camera control in minimally invasive surgery",
+    "title": "A learning robot for cognitive camera control in minimally invasive surgery",
+    "year": 2021,
+    "doi": "https://doi.org/10.1007/s00464-021-08509-8",
+    "venue": "Surgical Endoscopy",
+    "authors": "Martin Wagner, Andreas Bihlmaier, Hannes Kenngott",
+    "pdf": "https://link.springer.com/content/pdf/10.1007/s00464-021-08509-8.pdf",
+    "landing": "https://doi.org/10.1007/s00464-021-08509-8",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "hybrid",
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s00464-021-08509-8.pdf",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "A learning robot for cognitive camera control in minimally invasive surgery",
+    "title": "Robot-Assisted Minimally Invasive Surgery—Surgical Robotics in the Data Age",
+    "year": 2022,
+    "doi": "https://doi.org/10.1109/jproc.2022.3180350",
+    "venue": "Proceedings of the IEEE",
+    "authors": "Tamás P. Haidegger, Stefanie Speidel, Danail V. Stoyanov",
+    "pdf": "https://ieeexplore.ieee.org/ielx7/5/9805569/09805581.pdf",
+    "landing": "https://doi.org/10.1109/jproc.2022.3180350",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "hybrid",
+      "oa_url": "https://ieeexplore.ieee.org/ielx7/5/9805569/09805581.pdf",
+      "any_repository_has_fulltext": false
+    }
+  },
+  {
+    "query": "A learning robot for cognitive camera control in minimally invasive surgery",
+    "title": "Toward Teaching by Demonstration for Robot-Assisted Minimally Invasive Surgery",
+    "year": 2021,
+    "doi": "https://doi.org/10.1109/tase.2020.3045655",
+    "venue": "IEEE Transactions on Automation Science and Engineering",
+    "authors": "Hang Su, Andrea Mariani, Salih Ertug Ovur",
+    "pdf": "https://re.public.polimi.it/bitstream/11311/1167683/1/Ieee_TASE_preprint.pdf",
+    "landing": "http://hdl.handle.net/11311/1167683",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://re.public.polimi.it/bitstream/11311/1167683/1/Ieee_TASE_preprint.pdf",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Autonomous camera control laparoscopic surgery reinforcement learning",
+    "title": "Autonomous countertraction for secure field of view in laparoscopic surgery using deep reinforcement learning",
+    "year": 2024,
+    "doi": "https://doi.org/10.1007/s11548-024-03264-2",
+    "venue": "International Journal of Computer Assisted Radiology and Surgery",
+    "authors": "Yuriko Iyama, Yudai Takahashi, Jiahe Chen",
+    "pdf": "https://link.springer.com/content/pdf/10.1007/s11548-024-03264-2.pdf",
+    "landing": "https://doi.org/10.1007/s11548-024-03264-2",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "hybrid",
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s11548-024-03264-2.pdf",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Autonomous camera control laparoscopic surgery reinforcement learning",
+    "title": "Autonomous robotic laparoscopic surgery for intestinal anastomosis",
+    "year": 2022,
+    "doi": "https://doi.org/10.1126/scirobotics.abj2908",
+    "venue": "Science Robotics",
+    "authors": "Hamed Saeidi, Justin David Opfermann, Michael Kam",
+    "pdf": null,
+    "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8992572/",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8992572/",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Autonomous camera control laparoscopic surgery reinforcement learning",
+    "title": "Smart camera robotic assistant for laparoscopic surgery",
+    "year": 2017,
+    "doi": null,
+    "venue": "Repositorio Institucional de la Universidad de Málaga (University of Málaga)",
+    "authors": "Irene Rivas-Blanco",
+    "pdf": null,
+    "landing": "https://hdl.handle.net/10630/16250",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://hdl.handle.net/10630/16250",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Vision-based force estimation surgical robot",
+    "title": "Toward Force Estimation in Robot-Assisted Surgery using Deep Learning with Vision and Robot State",
+    "year": 2021,
+    "doi": "https://doi.org/10.1109/icra48506.2021.9560945",
+    "venue": "Proceedings - IEEE International Conference on Robotics and Automation/Proceedings",
+    "authors": "Zonghe Chua, Anthony Jarc, Allison M. Okamura",
+    "pdf": "https://arxiv.org/pdf/2011.02112",
+    "landing": "http://arxiv.org/abs/2011.02112",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://arxiv.org/pdf/2011.02112",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Vision-based force estimation surgical robot",
+    "title": "Real-time vision-based surgical tool segmentation with robot kinematics prior",
+    "year": 2018,
+    "doi": "https://doi.org/10.1109/ismr.2018.8333305",
+    "venue": "International Symposium on Medical Robotics",
+    "authors": "Yun-Hsuan Su, Kevin Huang, Blake Hannaford",
+    "pdf": null,
+    "landing": null,
+    "oa": {
+      "is_oa": false,
+      "oa_status": "closed",
+      "oa_url": null,
+      "any_repository_has_fulltext": false
+    }
+  },
+  {
+    "query": "Vision-based force estimation surgical robot",
+    "title": "Vision-Based Suture Tensile Force Estimation in Robotic Surgery",
+    "year": 2020,
+    "doi": "https://doi.org/10.3390/s21010110",
+    "venue": "Sensors",
+    "authors": "Won-Jo Jung, Kyung-Soo Kwak, Soo‐Chul Lim",
+    "pdf": "https://www.mdpi.com/1424-8220/21/1/110/pdf?version=1609001700",
+    "landing": "https://doi.org/10.3390/s21010110",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "gold",
+      "oa_url": "https://www.mdpi.com/1424-8220/21/1/110/pdf?version=1609001700",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Real-to-Sim Registration of Deformable Soft Tissue with Position-Based Dynamics for Surgical Robot Autonomy",
+    "title": "Real-to-Sim Registration of Deformable Soft Tissue with Position-Based Dynamics for Surgical Robot Autonomy",
+    "year": 2021,
+    "doi": "https://doi.org/10.1109/icra48506.2021.9561177",
+    "venue": "Proceedings - IEEE International Conference on Robotics and Automation/Proceedings",
+    "authors": "Fei Liu, Zihan Li, Yunhai Han",
+    "pdf": "https://arxiv.org/pdf/2011.00800",
+    "landing": "http://arxiv.org/abs/2011.00800",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://arxiv.org/pdf/2011.00800",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Real-to-Sim Registration of Deformable Soft Tissue with Position-Based Dynamics for Surgical Robot Autonomy",
+    "title": "Robotic Manipulation of Deformable Rope-Like Objects Using Differentiable Compliant Position-Based Dynamics",
+    "year": 2023,
+    "doi": "https://doi.org/10.1109/lra.2023.3264766",
+    "venue": "IEEE Robotics and Automation Letters",
+    "authors": "Fei Liu, Entong Su, Jingpei Lu",
+    "pdf": "https://arxiv.org/pdf/2202.09714",
+    "landing": "http://arxiv.org/abs/2202.09714",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://arxiv.org/pdf/2202.09714",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Real-to-Sim Registration of Deformable Soft Tissue with Position-Based Dynamics for Surgical Robot Autonomy",
+    "title": "Real-to-Sim Deformable Object Manipulation: Optimizing Physics Models with Residual Mappings for Robotic Surgery",
+    "year": 2024,
+    "doi": "https://doi.org/10.1109/icra57147.2024.10610263",
+    "venue": "Proceedings - IEEE International Conference on Robotics and Automation/Proceedings",
+    "authors": "Xiao Liang, Fei Liu, Yutong Zhang",
+    "pdf": "https://arxiv.org/pdf/2309.11656",
+    "landing": "http://arxiv.org/abs/2309.11656",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://arxiv.org/pdf/2309.11656",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "A Survey of Progress on Cooperative Multi-agent Reinforcement Learning in Open Environment",
+    "title": "A Survey of Progress on Cooperative Multi-agent Reinforcement Learning in Open Environment",
+    "year": 2023,
+    "doi": "https://doi.org/10.48550/arxiv.2312.01058",
+    "venue": "arXiv",
+    "authors": "Lei Yuan, Ziqian Zhang, Lihe Li",
+    "pdf": "https://arxiv.org/pdf/2312.01058",
+    "landing": "http://arxiv.org/abs/2312.01058",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://arxiv.org/pdf/2312.01058",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "A Survey of Progress on Cooperative Multi-agent Reinforcement Learning in Open Environment",
+    "title": "Multi-agent deep reinforcement learning: a survey",
+    "year": 2021,
+    "doi": "https://doi.org/10.1007/s10462-021-09996-w",
+    "venue": "Artificial Intelligence Review",
+    "authors": "Sven Gronauer, Klaus J. Diepold",
+    "pdf": "https://link.springer.com/content/pdf/10.1007/s10462-021-09996-w.pdf",
+    "landing": "https://doi.org/10.1007/s10462-021-09996-w",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "hybrid",
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s10462-021-09996-w.pdf",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "A Survey of Progress on Cooperative Multi-agent Reinforcement Learning in Open Environment",
+    "title": "A survey of multi-agent deep reinforcement learning with communication",
+    "year": 2024,
+    "doi": "https://doi.org/10.1007/s10458-023-09633-6",
+    "venue": "Autonomous Agents and Multi-Agent Systems",
+    "authors": "Changxi Zhu, Mehdi M. Dastani, Shihan Wang",
+    "pdf": "https://link.springer.com/content/pdf/10.1007/s10458-023-09633-6.pdf",
+    "landing": "https://doi.org/10.1007/s10458-023-09633-6",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "hybrid",
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s10458-023-09633-6.pdf",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Learning-Based Adaptive Control for Surgical Robotic Exposure Task on Deformable Tissues",
+    "title": "Learning-Based Adaptive Control for Surgical Robotic Exposure Task on Deformable Tissues",
+    "year": 2026,
+    "doi": "https://doi.org/10.15607/rss.2026.xxii.107",
+    "venue": "Robotics: Science and Systems",
+    "authors": "Jiayi Liu, Kaiqi Wei, Yiwei Wang",
+    "pdf": "https://doi.org/10.15607/rss.2026.xxii.107",
+    "landing": "https://doi.org/10.15607/rss.2026.xxii.107",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "bronze",
+      "oa_url": "https://doi.org/10.15607/rss.2026.xxii.107",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Learning-Based Adaptive Control for Surgical Robotic Exposure Task on Deformable Tissues",
+    "title": "Sequence-based imitation learning for surgical robot operations",
+    "year": 2025,
+    "doi": "https://doi.org/10.20517/ais.2024.32",
+    "venue": "Artificial Intelligence Surgery",
+    "authors": "Gabriele Furnari, Cristian Secchi, Federica Ferraguti",
+    "pdf": "https://f.oaes.cc/xmlpdf/269492f1-0847-439c-9c11-42903067e65b/ais4032.pdf",
+    "landing": "https://doi.org/10.20517/ais.2024.32",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "hybrid",
+      "oa_url": "https://f.oaes.cc/xmlpdf/269492f1-0847-439c-9c11-42903067e65b/ais4032.pdf",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Learning-Based Adaptive Control for Surgical Robotic Exposure Task on Deformable Tissues",
+    "title": "Advanced Intelligent Systems for Surgical Robotics",
+    "year": 2020,
+    "doi": "https://doi.org/10.1002/aisy.201900138",
+    "venue": "Advanced Intelligent Systems",
+    "authors": "Mai Thanh Thai, Phuoc Thien Phan, Trung Thien Hoang",
+    "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aisy.201900138",
+    "landing": "https://doi.org/10.1002/aisy.201900138",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "gold",
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aisy.201900138",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "SurgVLA-Bench Evaluating Vision-Language-Action Models for Laparoscopic Surgical Robotics",
+    "title": "SurgVLA-Bench: Towards Evaluating Vision-Language-Action Models for Laparoscopic Surgical Robotics",
+    "year": 2026,
+    "doi": "https://doi.org/10.1007/978-3-032-38470-6_30",
+    "venue": "Lecture notes in computer science",
+    "authors": "J F Sun, Y He, Wenxuan Liu",
+    "pdf": "https://arxiv.org/pdf/2606.29247",
+    "landing": "https://arxiv.org/abs/2606.29247",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://arxiv.org/pdf/2606.29247",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "SurgVLA-Bench Evaluating Vision-Language-Action Models for Laparoscopic Surgical Robotics",
+    "title": "HospitalBench: Diagnosing Where and Why Embodied Agents Fail on Long Hospital Task Chains",
+    "year": 2026,
+    "doi": "https://doi.org/10.48550/arxiv.2611.19274",
+    "venue": "arXiv",
+    "authors": "Gaytri Jena, Kapil Wanaskar, Aman Chadha",
+    "pdf": "https://arxiv.org/pdf/2611.19274",
+    "landing": "https://arxiv.org/abs/2611.19274",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://arxiv.org/pdf/2611.19274",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Autonomous robotic surgery review",
+    "title": "A systematic review of robotic surgery: From supervised paradigms to fully autonomous robotic approaches",
+    "year": 2021,
+    "doi": "https://doi.org/10.1002/rcs.2358",
+    "venue": "International Journal of Medical Robotics and Computer Assisted Surgery",
+    "authors": "Jinpei Han, Joseph Davids, Hutan Ashrafian",
+    "pdf": null,
+    "landing": null,
+    "oa": {
+      "is_oa": false,
+      "oa_status": "closed",
+      "oa_url": null,
+      "any_repository_has_fulltext": false
+    }
+  },
+  {
+    "query": "Autonomous robotic surgery review",
+    "title": "Artificial Intelligence for Autonomous Robotic Surgery in Urology: A Narrative Review",
+    "year": 2024,
+    "doi": "https://doi.org/10.14777/uti.2448020010",
+    "venue": "Urogenital Tract Infection",
+    "authors": "Dae Young Lee, Hee Jo Yang",
+    "pdf": null,
+    "landing": "https://doi.org/10.14777/uti.2448020010",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "diamond",
+      "oa_url": "https://doi.org/10.14777/uti.2448020010",
+      "any_repository_has_fulltext": false
+    }
+  },
+  {
+    "query": "Autonomous robotic surgery review",
+    "title": "A Review on the Form and Complexity of Human–Robot Interaction in the Evolution of Autonomous Surgery",
+    "year": 2024,
+    "doi": "https://doi.org/10.1002/aisy.202400197",
+    "venue": "Advanced Intelligent Systems",
+    "authors": "Tangyou Liu, Jiaole Wang, Shing Wai Wong",
+    "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aisy.202400197",
+    "landing": "https://doi.org/10.1002/aisy.202400197",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "gold",
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aisy.202400197",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Robot-assisted laparoscopic surgery camera holder systematic review",
+    "title": "A Review of Camera Viewpoint Automation in Robotic and Laparoscopic Surgery",
+    "year": 2014,
+    "doi": "https://doi.org/10.3390/robotics3030310",
+    "venue": "Robotics",
+    "authors": "Abhilash D. Pandya, Luke A. Reisner, Brady W. King",
+    "pdf": "https://www.mdpi.com/2218-6581/3/3/310/pdf?version=1407997626",
+    "landing": "https://doi.org/10.3390/robotics3030310",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "gold",
+      "oa_url": "https://www.mdpi.com/2218-6581/3/3/310/pdf?version=1407997626",
+      "any_repository_has_fulltext": false
+    }
+  },
+  {
+    "query": "Robot-assisted laparoscopic surgery camera holder systematic review",
+    "title": "Robot-assisted laparoscopic surgery",
+    "year": 2014,
+    "doi": "https://doi.org/10.26481/dis.20140516jh",
+    "venue": "Research Publications (Maastricht University)",
+    "authors": "Jeroen Heemskerk",
+    "pdf": "https://cris.maastrichtuniversity.nl/ws/files/942965/guid-b3bf1f04-d37e-46da-8a37-387d930c63b4-ASSET1.0.pdf",
+    "landing": "https://doi.org/10.26481/dis.20140516jh",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://cris.maastrichtuniversity.nl/ws/files/942965/guid-b3bf1f04-d37e-46da-8a37-387d930c63b4-ASSET1.0.pdf",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Robot-assisted laparoscopic surgery camera holder systematic review",
+    "title": "Comparative Study of Ergonomics in Conventional and Robotic-Assisted Laparoscopic Surgery",
+    "year": 2024,
+    "doi": "https://doi.org/10.3390/s24123840",
+    "venue": "Sensors",
+    "authors": "Manuel J. Pérez-Salazar, Daniel Caballero, Juan A. Sánchez‐Margallo",
+    "pdf": null,
+    "landing": "https://doi.org/10.3390/s24123840",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "gold",
+      "oa_url": "https://doi.org/10.3390/s24123840",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "deformable object manipulation survey robotic",
+    "title": "Robotic manipulation and sensing of deformable objects in domestic and industrial applications: a survey",
+    "year": 2018,
+    "doi": "https://doi.org/10.1177/0278364918779698",
+    "venue": "The International Journal of Robotics Research",
+    "authors": "José Manuel Otón Sánchez, Juan Antonio Corrales Ramón, Belhassen Chedli Bouzgarrou",
+    "pdf": "https://hal.uca.fr/hal-01816189/document",
+    "landing": "https://uca.hal.science/hal-01816189",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://hal.uca.fr/hal-01816189/document",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "deformable object manipulation survey robotic",
+    "title": "Survey on multi-robot manipulation of deformable objects",
+    "year": 2019,
+    "doi": "https://doi.org/10.1109/etfa.2019.8868987",
+    "venue": "IEEE International Conference on Emerging Technologies and Factory Automation (ETFA)",
+    "authors": "Rafael Herguedas, Gonzalo López Nicolás, Rosario Aragüés",
+    "pdf": "https://zaguan.unizar.es/record/129850/files/texto_completo.pdf",
+    "landing": "http://zaguan.unizar.es/record/129850",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://zaguan.unizar.es/record/129850/files/texto_completo.pdf",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "deformable object manipulation survey robotic",
+    "title": "Robotic perception and manipulation of deformable linear objects: A survey",
+    "year": 2026,
+    "doi": "https://doi.org/10.1177/02783649261432253",
+    "venue": "The International Journal of Robotics Research",
+    "authors": "Alessio Caporali, Ignacio Cuiral-Zueco, Gonzalo López Nicolás",
+    "pdf": null,
+    "landing": "https://doi.org/10.1177/02783649261432253",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "hybrid",
+      "oa_url": "https://doi.org/10.1177/02783649261432253",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Differentiable simulation soft tissue robotic surgery",
+    "title": "Differentiable Simulation of Soft Robots with Frictional Contacts",
+    "year": 2025,
+    "doi": "https://doi.org/10.1109/robosoft63089.2025.11020844",
+    "venue": "IEEE International Conference on Soft Robotics (RoboSoft)",
+    "authors": "Etienne Ménager, Louis Montaut, Quentin Le Lidec",
+    "pdf": "https://arxiv.org/pdf/2501.18956",
+    "landing": "http://arxiv.org/abs/2501.18956",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://arxiv.org/pdf/2501.18956",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Differentiable simulation soft tissue robotic surgery",
+    "title": "Neural Rendering for Stereo 3D Reconstruction of Deformable Tissues in Robotic Surgery",
+    "year": 2022,
+    "doi": "https://doi.org/10.1007/978-3-031-16449-1_41",
+    "venue": "Lecture notes in computer science",
+    "authors": "Yuehao Wang, Yonghao Long, Siu Hin Fan",
+    "pdf": "https://arxiv.org/pdf/2206.15255",
+    "landing": "http://arxiv.org/abs/2206.15255",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://arxiv.org/pdf/2206.15255",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Differentiable simulation soft tissue robotic surgery",
+    "title": "DiSECt: A Differentiable Simulation Engine for Autonomous Robotic Cutting",
+    "year": 2021,
+    "doi": "https://doi.org/10.15607/rss.2021.xvii.067",
+    "venue": "Robotics: Science and Systems",
+    "authors": "Eric Heiden, Miles Macklin, Yashraj Narang",
+    "pdf": "https://arxiv.org/pdf/2105.12244",
+    "landing": "http://arxiv.org/abs/2105.12244",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://arxiv.org/pdf/2105.12244",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Gaussian splatting deformable tissue reconstruction surgery",
+    "title": "Advances in Real-Time Reconstruction of Deformable Tissues for Endoscopic Surgery: A Comprehensive Review of Gaussian Splatting Techniques and Applications",
+    "year": 2025,
+    "doi": "https://doi.org/10.1109/access.2025.3565920",
+    "venue": "IEEE Access",
+    "authors": "Di Ding, Haoyu Wang, Tianliang Yao",
+    "pdf": null,
+    "landing": "https://doi.org/10.1109/access.2025.3565920",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "gold",
+      "oa_url": "https://doi.org/10.1109/access.2025.3565920",
+      "any_repository_has_fulltext": false
+    }
+  },
+  {
+    "query": "Gaussian splatting deformable tissue reconstruction surgery",
+    "title": "EndoGS: Deformable Endoscopic Tissues Reconstruction with Gaussian Splatting",
+    "year": 2025,
+    "doi": "https://doi.org/10.1007/978-3-031-77610-6_13",
+    "venue": "Lecture notes in computer science",
+    "authors": "Lingting Zhu, Zhao Wang, Jiahao Cui",
+    "pdf": "https://arxiv.org/pdf/2401.11535",
+    "landing": "http://arxiv.org/abs/2401.11535",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://arxiv.org/pdf/2401.11535",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "Gaussian splatting deformable tissue reconstruction surgery",
+    "title": "Foundation Model-Guided Gaussian Splatting for 4D Reconstruction of Deformable Tissues",
+    "year": 2025,
+    "doi": "https://doi.org/10.1109/tmi.2025.3545183",
+    "venue": "IEEE Transactions on Medical Imaging",
+    "authors": "Yifan Liu, Chenxin Li, Hengyu Liu",
+    "pdf": null,
+    "landing": null,
+    "oa": {
+      "is_oa": false,
+      "oa_status": "closed",
+      "oa_url": null,
+      "any_repository_has_fulltext": false
+    }
+  },
+  {
+    "query": "Neural radiance fields endoscopic scene reconstruction",
+    "title": "Neural radiance fields-based multi-view endoscopic scene reconstruction for surgical simulation",
+    "year": 2024,
+    "doi": "https://doi.org/10.1007/s11548-024-03080-8",
+    "venue": "International Journal of Computer Assisted Radiology and Surgery",
+    "authors": "Zhibao Qin, Kai Qian, Shaojun Liang",
+    "pdf": null,
+    "landing": null,
+    "oa": {
+      "is_oa": false,
+      "oa_status": "closed",
+      "oa_url": null,
+      "any_repository_has_fulltext": false
+    }
+  },
+  {
+    "query": "Neural radiance fields endoscopic scene reconstruction",
+    "title": "EndoSelf: Self-supervised Monocular 3D Scene Reconstruction of Deformable Tissues with Neural Radiance Fields on Endoscopic Videos",
+    "year": 2024,
+    "doi": "https://doi.org/10.1007/978-3-031-72089-5_23",
+    "venue": "Lecture notes in computer science",
+    "authors": "Wenda Li, Yuichiro Hayashi, Masahiro Oda",
+    "pdf": null,
+    "landing": null,
+    "oa": {
+      "is_oa": false,
+      "oa_status": "closed",
+      "oa_url": null,
+      "any_repository_has_fulltext": false
+    }
+  },
+  {
+    "query": "Neural radiance fields endoscopic scene reconstruction",
+    "title": "Enhancing endoscopic scene reconstruction with color-aware inverse rendering through neural SDF and radiance fields",
+    "year": 2024,
+    "doi": "https://doi.org/10.1364/boe.521612",
+    "venue": "Biomedical Optics Express",
+    "authors": "Zhibao Qin, Qi Chen, Kai Qian",
+    "pdf": null,
+    "landing": "https://doi.org/10.1364/boe.521612",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "gold",
+      "oa_url": "https://doi.org/10.1364/boe.521612",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "control barrier functions robotic surgery safety",
+    "title": "The use of robotics in surgery: a review",
+    "year": 2014,
+    "doi": "https://doi.org/10.1111/ijcp.12492",
+    "venue": "International Journal of Clinical Practice",
+    "authors": "Abid Hussain, Akif Malik, Mohammed U Halim",
+    "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/ijcp.12492",
+    "landing": "https://doi.org/10.1111/ijcp.12492",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "bronze",
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/ijcp.12492",
+      "any_repository_has_fulltext": false
+    }
+  },
+  {
+    "query": "control barrier functions robotic surgery safety",
+    "title": "First-in-human study of the safety and viability of intraocular robotic surgery",
+    "year": 2018,
+    "doi": "https://doi.org/10.1038/s41551-018-0248-4",
+    "venue": "Nature Biomedical Engineering",
+    "authors": "Thomas L. Edwards, Kanmin Xue, H.C.M. Meenink",
+    "pdf": null,
+    "landing": "https://www.ncbi.nlm.nih.gov/pmc/articles/6155489",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/6155489",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "control barrier functions robotic surgery safety",
+    "title": "Facilitators and Barriers to Adopting Robotic-Assisted Surgery: Contextualizing the Unified Theory of Acceptance and Use of Technology",
+    "year": 2011,
+    "doi": "https://doi.org/10.1371/journal.pone.0016395",
+    "venue": "PLoS ONE",
+    "authors": "Christine BenMessaoud, Hadi H.K. Kharrazi, Karl Fredric MacDorman",
+    "pdf": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0016395&type=printable",
+    "landing": "https://doi.org/10.1371/journal.pone.0016395",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "gold",
+      "oa_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0016395&type=printable",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "shared autonomy surgical robotics human robot collaboration",
+    "title": "Autonomy in Surgical Robotics",
+    "year": 2020,
+    "doi": "https://doi.org/10.1146/annurev-control-062420-090543",
+    "venue": "Annual Review of Control Robotics and Autonomous Systems",
+    "authors": "Aleks Attanasio, Bruno Scaglioni, Elena De Momi",
+    "pdf": "https://re.public.polimi.it/bitstream/11311/1168387/1/Autonomy%20in%20Surgical%20Robotics.pdf",
+    "landing": "http://hdl.handle.net/11311/1168387",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://re.public.polimi.it/bitstream/11311/1168387/1/Autonomy%20in%20Surgical%20Robotics.pdf",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "shared autonomy surgical robotics human robot collaboration",
+    "title": "Probabilistic Human Intent Recognition for Shared Autonomy in Assistive Robotics",
+    "year": 2019,
+    "doi": "https://doi.org/10.1145/3359614",
+    "venue": "ACM Transactions on Human-Robot Interaction",
+    "authors": "Siddarth Jain, Brenna Argall",
+    "pdf": "https://dl.acm.org/doi/pdf/10.1145/3359614",
+    "landing": "https://doi.org/10.1145/3359614",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "bronze",
+      "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3359614",
+      "any_repository_has_fulltext": true
+    }
+  },
+  {
+    "query": "shared autonomy surgical robotics human robot collaboration",
+    "title": "Autonomy in Physical Human-Robot Interaction: A Brief Survey",
+    "year": 2021,
+    "doi": "https://doi.org/10.1109/lra.2021.3100603",
+    "venue": "IEEE Robotics and Automation Letters",
+    "authors": "Mario Selvaggio, Marco Cognetti, Stefanos Nikolaidis",
+    "pdf": "https://hal.archives-ouvertes.fr/hal-03413654",
+    "landing": "https://hal.science/hal-03413654",
+    "oa": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://hal.archives-ouvertes.fr/hal-03413654",
+      "any_repository_has_fulltext": true
+    }
+  }
+]

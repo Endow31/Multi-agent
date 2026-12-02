@@ -1,0 +1,1085 @@
+{
+ "count": 216,
+ "files": [
+  {
+   "path": "figures/_crop33.png",
+   "bytes": 32374,
+   "sha256": "1c6a3026f7967bac5a93ab746af7194e3739bad455badd7e6dc6d32d5ded85d2"
+  },
+  {
+   "path": "figures/animations/anim1_fixed_vs_pareto.gif",
+   "bytes": 3578736,
+   "sha256": "2b78ee436b52690448118bdd7fcf949e04e5734c6322918be7bb0ea33f194ced"
+  },
+  {
+   "path": "figures/animations/anim1_fixed_vs_pareto.mp4",
+   "bytes": 956333,
+   "sha256": "a51a9124858cdc8c6113363df279f1c00ee21c6791bbf7ec63d8ee204795f4e0"
+  },
+  {
+   "path": "figures/animations/anim2_serial_vs_pareto.gif",
+   "bytes": 3478139,
+   "sha256": "c853aba9d61b03bbd639716d24618f56abc39d6a52afcdfd1b045f0cac5c7fbb"
+  },
+  {
+   "path": "figures/animations/anim2_serial_vs_pareto.mp4",
+   "bytes": 996209,
+   "sha256": "1749b56a180ba4a72ee07b0b8c573ddeaaf8b265faa7fbb6788e74d64dac2a32"
+  },
+  {
+   "path": "figures/animations/anim3_grasp_and_roll.gif",
+   "bytes": 3110639,
+   "sha256": "f147840ba357de7730069184447569acf932841c993a9d1a7be95047901e0f85"
+  },
+  {
+   "path": "figures/animations/anim3_grasp_and_roll.mp4",
+   "bytes": 811369,
+   "sha256": "8085e4aa333ac54b8f1c657864ac47618ba0227926f04dc281bcd618bd3c9f66"
+  },
+  {
+   "path": "figures/animations/animations_manifest.json",
+   "bytes": 2079,
+   "sha256": "c74ead2fb5c96c5a1cd6283dc1b7fc2a24d3bdf4804e410e7d9807ee089778c5"
+  },
+  {
+   "path": "figures/animations/preview_anim1_fixed_vs_pareto.png",
+   "bytes": 567678,
+   "sha256": "7f6fd03d2567d313616ff988a3fcdff18d00395e65fc8c11e7df090823a96380"
+  },
+  {
+   "path": "figures/animations/preview_anim2_serial_vs_pareto.png",
+   "bytes": 563111,
+   "sha256": "bfd39abb2e4f38400ae56a59ff762fd5708b76ee5f3e2bb1411d3f78840d5fb0"
+  },
+  {
+   "path": "figures/animations/preview_anim3_grasp_and_roll.png",
+   "bytes": 552069,
+   "sha256": "56c78a11650098fd87fc5b185433b22ca453c94599bab56221bf83dc18527553"
+  },
+  {
+   "path": "figures/fig31_v62_geometry.png",
+   "bytes": 414850,
+   "sha256": "ad6b1e4ef78d2fe051a0c408c01066c7ddfb537307f2807ab76ba20140ace379"
+  },
+  {
+   "path": "figures/fig31_v62_geometry.png.figdata.json",
+   "bytes": 143,
+   "sha256": "03d766ff4c850fef1dba93e20d5274f4e2a33248afdd89d0fb931c152a0d4e53"
+  },
+  {
+   "path": "figures/fig32_v62_coupling.png",
+   "bytes": 231120,
+   "sha256": "b8668bd135b2280b6885fbe190187717748e4c4b2fc9adcddf49f907b5678d85"
+  },
+  {
+   "path": "figures/fig32_v62_coupling.png.figdata.json",
+   "bytes": 146,
+   "sha256": "2d163b69ed29e3db3d722e08cc7eb7dfe2d04e22ab53200b9c559d2fe1e8963a"
+  },
+  {
+   "path": "figures/fig33_v62_methods.png",
+   "bytes": 167543,
+   "sha256": "38e6a832b21d884947009a77944db3ec9399e0e1765eb7c57a4c31183ae9da1d"
+  },
+  {
+   "path": "figures/fig33_v62_methods.png.figdata.json",
+   "bytes": 451,
+   "sha256": "e3af335838e84f324d12a8cc0d0c59ce1be1fb5947aa7d744f182cc2b61acd4b"
+  },
+  {
+   "path": "figures/fig34_v62_tradeoff.png",
+   "bytes": 134821,
+   "sha256": "8bb56f4ce26a9e919fc361dbb609c0121ca45d37d18483e4f361e78dee2e66f3"
+  },
+  {
+   "path": "figures/fig34_v62_tradeoff.png.figdata.json",
+   "bytes": 86,
+   "sha256": "090b1eb1f90f18ea93acc4f6606dd3b7086e4a977aa927bf015855c8e4504fdb"
+  },
+  {
+   "path": "figures/fig35_v62_grasp.png",
+   "bytes": 215495,
+   "sha256": "ee0a111b6cf97a0f5071fb1d3b0d3787fdc8caf58f13f1f9bfe1b7844c6bdc29"
+  },
+  {
+   "path": "figures/fig35_v62_grasp.png.figdata.json",
+   "bytes": 223,
+   "sha256": "c6c2f9e020f407420e89ac429a2e4de36d522e5a6c9e47a42458cc8bc494b862"
+  },
+  {
+   "path": "figures/fig36_v62_timing.png",
+   "bytes": 109653,
+   "sha256": "56a7de8aee65b3e373257d75e23ae2be83790fb8e30224e3500a03abcb9bc303"
+  },
+  {
+   "path": "figures/fig36_v62_timing.png.figdata.json",
+   "bytes": 198,
+   "sha256": "a80e6d70bb079b7dd156015d1ef3f669cd74bad854601002f6f8511307024593"
+  },
+  {
+   "path": "README.md",
+   "bytes": 5200,
+   "sha256": "1272bcdc20493dbf745780d772fe642a6a77dee74c0cb78864905c74cf7dd71f"
+  },
+  {
+   "path": "reference/ActiveConstraints2020_vector_field_inequalities.pdf",
+   "bytes": 2727796,
+   "sha256": "dc7dd8497eab7e3a7263044d0b4a92420d5b84bf66e3b74e254ba219e864bd28"
+  },
+  {
+   "path": "reference/Attanasio2020_autonomous_tissue_retraction.pdf",
+   "bytes": 3255768,
+   "sha256": "9838c079cd36165053f0860de0c631bf00ecf3a18c5668adba9a88ae8bee5915"
+  },
+  {
+   "path": "reference/AutoFraming2026_anticipatory_camera.pdf",
+   "bytes": 11355349,
+   "sha256": "145ce0e12783101ded40f1e480ca133441f212d9514a34e3fe1ea20f5266f4f0"
+  },
+  {
+   "path": "reference/Banks2026_AutoCam_auxiliary_camera.pdf",
+   "bytes": 31807912,
+   "sha256": "37201a28d11dddd48adf7893df1986761c4616c10aa1140645b52c18a3e88493"
+  },
+  {
+   "path": "reference/catalog.csv",
+   "bytes": 21268,
+   "sha256": "706413c7d45cfe509f7f9ee51a1d665ab1a98c4c08f035f71a07b15303227b79"
+  },
+  {
+   "path": "reference/catalog.json",
+   "bytes": 36295,
+   "sha256": "5e5371b8d0f0e481ed84f7fea7b58570c739dbe5e1f6fd5f353ccfef045352ce"
+  },
+  {
+   "path": "reference/Chuang2025_active_vision_bimanual.pdf",
+   "bytes": 1558293,
+   "sha256": "0f6a29aeffde9758741d8edbe91c7ddd5ca56b80132361af4f2f22afd57fc4eb"
+  },
+  {
+   "path": "reference/CRESSimNeo2026_batched_gpu_sim.pdf",
+   "bytes": 2317508,
+   "sha256": "7dce4877f77f33c8cb0efeca7d044411bab316c913974b756fb50bdcb9aff9c9"
+  },
+  {
+   "path": "reference/download_log.json",
+   "bytes": 4335,
+   "sha256": "ffe958169e44c9e9cea3cdbc8494131fc83def2459584675336d3985658789e2"
+  },
+  {
+   "path": "reference/FFSRL2024_gpu_surgical_simulation.pdf",
+   "bytes": 2702446,
+   "sha256": "da6f7926411db6de7745000cd336be662c4afc1369af7713d9a83b6ae2f62d01"
+  },
+  {
+   "path": "reference/ForceAware2025_autonomous_surgery.pdf",
+   "bytes": 1309902,
+   "sha256": "da4ed4a85eece0d8ea9bbeb1f7711e32c12cab74e592041d4d558c642406bd0d"
+  },
+  {
+   "path": "reference/FOV2024_adaptive_kinematic_constrained.pdf",
+   "bytes": 4921780,
+   "sha256": "3d7b6c79c70b239b3cc8d3ad468c31041dac2019618a3b42ed94ec5748afde2f"
+  },
+  {
+   "path": "reference/Gruijthuijsen2022_robotic_endoscope_tracking.pdf",
+   "bytes": 3046921,
+   "sha256": "027fa8658a609d36e4ed7462ad7c7a9d9948377c6f0b74ea94ed8d1e59f0d382"
+  },
+  {
+   "path": "reference/Henrich2025_LUDO_deformable_reconstruction.pdf",
+   "bytes": 20514937,
+   "sha256": "ec47647fd647d23f3b8b29ebe805dd7557eb7f10dcb5513e2dca4ae493741b9d"
+  },
+  {
+   "path": "reference/Ho2026_bayesian_retraction_optimization.pdf",
+   "bytes": 15029016,
+   "sha256": "706c1509edc14dbcaee59a5008d301294ac389c16c58fe5699d473ef73ea84f7"
+  },
+  {
+   "path": "reference/HomographyRCM2021_endoscope_servoing.pdf",
+   "bytes": 4977445,
+   "sha256": "56c2ac5c1040fe0639a2a42146dfab20c0389f83636319acade57ff4b4aeb082"
+  },
+  {
+   "path": "reference/Iyama2025_autonomous_countertraction.pdf",
+   "bytes": 1442274,
+   "sha256": "a69f4fb9021b179c222a5215c98e79beafdee6e15ac6e06d8a22ca026e3d91de"
+  },
+  {
+   "path": "reference/JIGGLE2024_active_sensing_boundary.pdf",
+   "bytes": 40149751,
+   "sha256": "f5bae1ef8928310a48280b6b76a038a8ada2d325017a24446db03ad130687471"
+  },
+  {
+   "path": "reference/Kilmer2026_occupancy_nephrectomy.pdf",
+   "bytes": 3471726,
+   "sha256": "6ed0045bb282e2cebc6da861c987ba47dbd33c50b40dea600398ebaa2afedad0"
+  },
+  {
+   "path": "reference/Kim2025_SRT-H_hierarchical_autonomous_surgery.pdf",
+   "bytes": 18021236,
+   "sha256": "756da7167d3f210f36ee166d40234c4ab3064c7ad006a6de07e5c19b0b933178"
+  },
+  {
+   "path": "reference/Li2020_SuPer_surgical_perception.pdf",
+   "bytes": 3464102,
+   "sha256": "77fe4a01d2d226290f8dbf95646697bef7cb8ef38ed0a421aefcd8b2dc134d34"
+  },
+  {
+   "path": "reference/Li2023_automated_CVS_assessment.pdf",
+   "bytes": 13718978,
+   "sha256": "1b9db6ce0359c41624102a783a7423806164cab27e4ed5d9bced85c747b1cf23"
+  },
+  {
+   "path": "reference/Liang2023_real2sim_deformable_surgery.pdf",
+   "bytes": 24416764,
+   "sha256": "b6646a9f4d1ce02411642b9d2e5d537cd200c80b7268c1aab30b5d42fe1399d0"
+  },
+  {
+   "path": "reference/Liu2026_learning_based_adaptive_control_exposure.pdf",
+   "bytes": 4729011,
+   "sha256": "40197f8fa8b683141218eb2c6a4a9476110aa2f0cd65561601bb7207716c7b0a"
+  },
+  {
+   "path": "reference/Mazza2026_MoE_grasping_retraction.pdf",
+   "bytes": 25650025,
+   "sha256": "b82d20966cb2000bc8cbd20efdd7fe67718584d8b8715719894cbd9a2980814b"
+  },
+  {
+   "path": "reference/MEDiC2024_exposure_dissection_cautery.pdf",
+   "bytes": 14868821,
+   "sha256": "204140525aa408476c454b2af11ca2488a616eada0b9b9c7b26d2dcdc3d6509b"
+  },
+  {
+   "path": "reference/Meli2021_biomechanical_logic_retraction.pdf",
+   "bytes": 2956610,
+   "sha256": "3dd43ecdfa2585c988d496b4d9f086ba0f12220c84d35cee8d9d7647143bd403"
+  },
+  {
+   "path": "reference/oa_audit.json",
+   "bytes": 1620,
+   "sha256": "21097479f180009e578705906bed28efb266a4afef890fb1478c38ca7578e47a"
+  },
+  {
+   "path": "reference/Pandya2014_camera_viewpoint_automation_review.pdf",
+   "bytes": 349773,
+   "sha256": "d8e7225d296aa878509c8a0459257da87973ee6d04498f034852ddaaf36f8ecc"
+  },
+  {
+   "path": "reference/Pore2021_learning_from_demonstrations_retraction.pdf",
+   "bytes": 4903512,
+   "sha256": "771f22cd08e3fa0a40759c4525da2f690069b33a42c79942fe9e56ad2fc26b94"
+  },
+  {
+   "path": "reference/Pore2021_safe_RL_formal_verification_retraction.pdf",
+   "bytes": 4198838,
+   "sha256": "f529583de93df773742b56077467e0d2e035f3a1c20ab65979ad3a4d51a4631c"
+  },
+  {
+   "path": "reference/README.md",
+   "bytes": 15958,
+   "sha256": "5ecfa608f6fd5e3e68f436a9bbfc18dae77411d3e80ee0703cf6954d558f0585"
+  },
+  {
+   "path": "reference/references.bib",
+   "bytes": 28748,
+   "sha256": "daa4023b981c504cc985841b1042b54d6fb93f57c38dfd86a3c00f8475c8689a"
+  },
+  {
+   "path": "reference/Richter2020_open_source_RL_surgical_envs.pdf",
+   "bytes": 5220422,
+   "sha256": "bd85e9479b8d3dac04ef7ee51950dc1f5bbbdd4cf0874ee6044015b562858c03"
+  },
+  {
+   "path": "reference/Saeidi2022_autonomous_intestinal_anastomosis.pdf",
+   "bytes": 1227713,
+   "sha256": "ab32255e9f87f933cc8794835f2a1d24d1720ea48b7cc5f09f11481e4e6b61e4"
+  },
+  {
+   "path": "reference/Scheikl2021_MARL_surgical_assistance.pdf",
+   "bytes": 2282647,
+   "sha256": "7c5e2d6145200e1b1303f97b60328e3512fab9836752472a77c07fb29ebfb671"
+  },
+  {
+   "path": "reference/Scheikl2023_LapGym_framework.pdf",
+   "bytes": 20408773,
+   "sha256": "98902ce4d45eedf73f8896f8fbed1e347a23a8a83e4cdcde0077f21d64b144e9"
+  },
+  {
+   "path": "reference/Scheikl2023_SimToReal_deformable_surgery.pdf",
+   "bytes": 10800250,
+   "sha256": "a311a9d46574bcbfc99c6845aae92382056cb68469d5534464f5a4b2391e9c09"
+  },
+  {
+   "path": "reference/Scheikl2024_movement_primitive_diffusion.pdf",
+   "bytes": 424158,
+   "sha256": "0d73a35cd77d9dfaa1e4b6c57949eebb4d1c29d76bfae457020ec82725c0fc92"
+  },
+  {
+   "path": "reference/Schmidgall2024_SurgicalGym.pdf",
+   "bytes": 5104151,
+   "sha256": "9f7c860bd38d37dd9d9266a481793bea7f47ec7a7759cd7ec890c3f8caa467ba"
+  },
+  {
+   "path": "reference/SemanticCoupled2026_laparoscope_control.pdf",
+   "bytes": 3932881,
+   "sha256": "64ba5458e5f5731e3f0629cc671dbde8440b52c2b1d34bcc02864b27dad29012"
+  },
+  {
+   "path": "reference/Singh2023_demonstration_guided_retraction.pdf",
+   "bytes": 1238656,
+   "sha256": "2b7a399f6d83f1a17c83a26d6c9eb05a8197eb700df0bcbd79fc576336523e68"
+  },
+  {
+   "path": "reference/Strasberg2020_CVS_multicentre.pdf",
+   "bytes": 1243838,
+   "sha256": "0c156337a8da7a35209f793a725d8acc358450f2c9d10588e06aceabcf5186a7"
+  },
+  {
+   "path": "reference/StrategySupervised2026_laparoscopic_camera.pdf",
+   "bytes": 4283439,
+   "sha256": "3045c848d7fb19bd3f5a0af3b1b85e443c596c880c3c419b5c90075d76ce60f8"
+  },
+  {
+   "path": "reference/SupervisedResectionRetraction2025_transurethral.pdf",
+   "bytes": 1375876,
+   "sha256": "88772b79bde67594c7a1022de9a1f0532676d846f0485f302651e8715898fbd7"
+  },
+  {
+   "path": "reference/SurgLAT2026_depth_aware_laparoscope.pdf",
+   "bytes": 4749901,
+   "sha256": "7b2484c495acde003cae9787e0aef4e5724e6f2bbf54b6a720e1534f9d0a1480"
+  },
+  {
+   "path": "reference/UnifiedMechanics2026_laparoscope.pdf",
+   "bytes": 1472396,
+   "sha256": "14bbd81692fe26f31ccfd3670c942427adc98189ef91c58ef3afc235fbafd99d"
+  },
+  {
+   "path": "reference/VisionSafeEnhanced2025_visibility_constrained_MPC.pdf",
+   "bytes": 8793265,
+   "sha256": "255d6745a5e9b7860738b3f640bb9069b8631e27a19af1a0c6e448aea1407d60"
+  },
+  {
+   "path": "reference/VisualShapeControl2021_deformable_pointcloud.pdf",
+   "bytes": 24195306,
+   "sha256": "25756438354d05f3d0cab3eaf528cd569d7587d3d07bf7d8f21e87e0f2d77404"
+  },
+  {
+   "path": "reference/VisuomotorWorldModel2025_surgical_grasping.pdf",
+   "bytes": 12453436,
+   "sha256": "14de39acbc6f4bd07dbd57dedc1342b615c0f6dd00fa9042002ca62762a00f7b"
+  },
+  {
+   "path": "reference/Wagner2021_cognitive_camera_control.pdf",
+   "bytes": 2566710,
+   "sha256": "08b171033c08d7b3bc28f1a1a8796ef1947676dab4815f1a1e5b002b7ca269e2"
+  },
+  {
+   "path": "reference/Xu2021_SurRoL.pdf",
+   "bytes": 4561034,
+   "sha256": "6a0e677aa5a5bc647202372dd0b390ffabd1c2db9f4d27b4111b13ff3217ed74"
+  },
+  {
+   "path": "reference/Yu2024_ORBITSurgical.pdf",
+   "bytes": 3547506,
+   "sha256": "d5a6fca593153fcf9cce4b7ff9c2dc195a77491e97d9704a8eb094248dc9b34b"
+  },
+  {
+   "path": "reference/Zhu2025_EndoGS_deformable_tissue.pdf",
+   "bytes": 2539567,
+   "sha256": "1019aa12f16e0a66db04c040862aa7a73053684c8277e9cb2d7b0ad20b30e23b"
+  },
+  {
+   "path": "report/_docx_input.md",
+   "bytes": 101438,
+   "sha256": "dcfaff2a0fcebf3871a0b3379d9e24814fbe4dcedb69debddee174c07c97b87c"
+  },
+  {
+   "path": "report/_v4sections/appA.md",
+   "bytes": 4074,
+   "sha256": "dd7139fbba25f3b13eaf566dbf0c31236f1d5c32abd484dd7b27151486f81d3e"
+  },
+  {
+   "path": "report/_v4sections/appB.md",
+   "bytes": 753,
+   "sha256": "edb188b4905f4d802f8102e5662882e7542c459d3e79726e91c24dbed87d0131"
+  },
+  {
+   "path": "report/_v4sections/appC.md",
+   "bytes": 897,
+   "sha256": "c89b38d5adb3877573bdbff6d89067c4246f24c33ef3b10ef4368350364bcf34"
+  },
+  {
+   "path": "report/_v4sections/refs.md",
+   "bytes": 13590,
+   "sha256": "f2cc8a3a5b75a82a0cd2dab8cc7f1a697201de5a2bca34ef245f9355ce93de63"
+  },
+  {
+   "path": "report/_v4sections/sec0.md",
+   "bytes": 4924,
+   "sha256": "85f106caf9ac51f314991d71e9054e648c96cd51a3d513e4fab158e6ae52c52e"
+  },
+  {
+   "path": "report/_v4sections/sec1.md",
+   "bytes": 12635,
+   "sha256": "6a0a6258e28733ae2ae7813adac89cdf6a61afea5f4d896c86598b197de56df5"
+  },
+  {
+   "path": "report/_v4sections/sec10.md",
+   "bytes": 1150,
+   "sha256": "a5287f17439ba081b02a79c9e28f7cf6bc19038bb872c02f1cdc184c12117500"
+  },
+  {
+   "path": "report/_v4sections/sec11.md",
+   "bytes": 4192,
+   "sha256": "8d17d3e465a21206ba7983e949b167ba0ca86918917202113886157ffd993c6f"
+  },
+  {
+   "path": "report/_v4sections/sec12.md",
+   "bytes": 1116,
+   "sha256": "70eaf03bb10857306df20256b7113d7d1d922b738904362a22fdc62128785608"
+  },
+  {
+   "path": "report/_v4sections/sec13.md",
+   "bytes": 2209,
+   "sha256": "b41f2bedaa8c46bba5ebfe7b5bbe3f81434ef7b65130a93b110f84f27e8c355d"
+  },
+  {
+   "path": "report/_v4sections/sec2.md",
+   "bytes": 2256,
+   "sha256": "a161a3162da88d33f0fea73c80b7a82a6e2f78c058a3bb234da60c7e0c2d510b"
+  },
+  {
+   "path": "report/_v4sections/sec3.md",
+   "bytes": 13068,
+   "sha256": "a2e9e0ad38d0f2ad89bc0ebf8ab79a0db56acd861d7696916a8e7cf44fab036a"
+  },
+  {
+   "path": "report/_v4sections/sec4.md",
+   "bytes": 11575,
+   "sha256": "340da916273d3cda1169c00d163ce15b7da1df871ef9c2bf3e1576eb23d7f0e3"
+  },
+  {
+   "path": "report/_v4sections/sec5.md",
+   "bytes": 8962,
+   "sha256": "6b04adf094dd541522b08220c7c1cf22683211b65c578560038bc8f7c456a913"
+  },
+  {
+   "path": "report/_v4sections/sec6.md",
+   "bytes": 16828,
+   "sha256": "0bfe742b6e44c779c65a837ec4bcb587ff4040b9e16e70d1cbdea58503c8a119"
+  },
+  {
+   "path": "report/_v4sections/sec7.md",
+   "bytes": 13059,
+   "sha256": "323fcc47ef88843a8a23aa5034b6480dae050759ad618a5d786e668cc91c98ba"
+  },
+  {
+   "path": "report/_v4sections/sec8.md",
+   "bytes": 7885,
+   "sha256": "ae967febab9cd41e08e23336120189fef3cfbc97dc86cb163e4bb7396c022523"
+  },
+  {
+   "path": "report/_v4sections/sec9.md",
+   "bytes": 4196,
+   "sha256": "f40ea9d3f559001416c4205cbad7ee74a6f3be783ff3c6270446fb44a949ec11"
+  },
+  {
+   "path": "report/_v61_frozen/TRO_report.docx",
+   "bytes": 2229014,
+   "sha256": "60d728a97e3d07705aa006028c43dc1f2a21f4d99fefd1e4c3b0a09dffbf33d8"
+  },
+  {
+   "path": "report/_v61_frozen/TRO_report.html",
+   "bytes": 3317867,
+   "sha256": "59e34236ad538f366450e1db3c84ecc2999e7c17c93a66f1980a7e6a54920624"
+  },
+  {
+   "path": "report/_v61_frozen/TRO_report.md",
+   "bytes": 140771,
+   "sha256": "b03ef84aae8a787b976e1da369a1dcfdeddb05a5f585feed9fe43dd54c7e54da"
+  },
+  {
+   "path": "report/_v62sections/appA.md",
+   "bytes": 3492,
+   "sha256": "3ee094059e9f6e1910f438218599808e94c22d9ffc140ba12ec073472f6af537"
+  },
+  {
+   "path": "report/_v62sections/appC.md",
+   "bytes": 2702,
+   "sha256": "121f91f430f575f2b6819691a4c7d061daa7c3db946129c96dd6bdaf0f91a0b7"
+  },
+  {
+   "path": "report/_v62sections/header.md",
+   "bytes": 1609,
+   "sha256": "ee3657f69543c649f302db5f94c57bbb698ca0cd2213bfb94351432f2020519e"
+  },
+  {
+   "path": "report/_v62sections/sec0.md",
+   "bytes": 3363,
+   "sha256": "691140921c6cde87a8782990ce7c5d06b43fed58e2e00c7d4db0a2b6430f6375"
+  },
+  {
+   "path": "report/_v62sections/sec1.md",
+   "bytes": 7302,
+   "sha256": "a0aaefb300f11728a5f5faf2a0b6512d23ddf8a284ad1734948af52eb13624fd"
+  },
+  {
+   "path": "report/_v62sections/sec10.md",
+   "bytes": 2985,
+   "sha256": "aebf3a584a992499078448dcdfe5fdc2a6c267e30c893d73271ff5aed4657924"
+  },
+  {
+   "path": "report/_v62sections/sec11.md",
+   "bytes": 2520,
+   "sha256": "89b96c2291979511dad439599179c8eaf791c3e36f83e7f86a834fba93024c37"
+  },
+  {
+   "path": "report/_v62sections/sec12.md",
+   "bytes": 2038,
+   "sha256": "f2b1573e3791dbce93fa3dd3b950f20318c5c727ae38ae25f760de67bd71133d"
+  },
+  {
+   "path": "report/_v62sections/sec13.md",
+   "bytes": 2841,
+   "sha256": "c28fe629b39c9e9b207d3df5a0491d3fba7ee1cb11718ded17b1882782ce2fa7"
+  },
+  {
+   "path": "report/_v62sections/sec2.md",
+   "bytes": 2263,
+   "sha256": "ded450737858cfb903296ea9eef0bf30f4740d2b35099588961dc498d515637d"
+  },
+  {
+   "path": "report/_v62sections/sec4.md",
+   "bytes": 2299,
+   "sha256": "89bba104dcd4c2cafcb87582d05b2e57a549d3b14a376eed6f8b0e7d7059e139"
+  },
+  {
+   "path": "report/_v62sections/sec5.md",
+   "bytes": 5330,
+   "sha256": "f9c87548f3d49a322f04e526ae5b2d232a413e8e1811d782bb23995b4dacafef"
+  },
+  {
+   "path": "report/_v62sections/sec6.md",
+   "bytes": 6685,
+   "sha256": "f259e1e3c24cf4924d0ca282c24061f64c1bdf7ef6679421322758fba10fbd9d"
+  },
+  {
+   "path": "report/_v62sections/sec7.md",
+   "bytes": 17361,
+   "sha256": "78c4c477c12c2cf2e06e95d3be0da7f2b364b250b5f1dec25efc45af983fb129"
+  },
+  {
+   "path": "report/_v62sections/sec8.md",
+   "bytes": 4500,
+   "sha256": "6576fceae940ee3149b035b0af0f2021cf82751c2cadd757f1ffbf4d094fc9ae"
+  },
+  {
+   "path": "report/_v62sections/sec9.md",
+   "bytes": 6614,
+   "sha256": "72ec8abe1a642dc408cd583c41c0d95289e7c7624bf778cf3dec8fae4d9b7b59"
+  },
+  {
+   "path": "report/_v6sections/appA.md",
+   "bytes": 3552,
+   "sha256": "14a148499aed7d2656b4657400ac1c943d4276d0c8f7c56aecd2b392a3c34db5"
+  },
+  {
+   "path": "report/_v6sections/appC.md",
+   "bytes": 3072,
+   "sha256": "2d13fdbb8dab9e5c49ae4de00e754877111f7ce963aacddc07ec9682960054b3"
+  },
+  {
+   "path": "report/_v6sections/header.md",
+   "bytes": 2181,
+   "sha256": "c8ac7d0075b5a705a2cfdd8e1d59a458ff096c59125e2ab3e799855a2d14f209"
+  },
+  {
+   "path": "report/_v6sections/sec0.md",
+   "bytes": 6179,
+   "sha256": "e5bf87b81fa96cffea80a56bcfa2ce6c29a1dc58bb00cf40e8e03c2a5876ffd0"
+  },
+  {
+   "path": "report/_v6sections/sec1.md",
+   "bytes": 14666,
+   "sha256": "ef1c8533297baeb8e1c7634309837608fb601e8e4ba69f2f289851afa3bc0804"
+  },
+  {
+   "path": "report/_v6sections/sec10.md",
+   "bytes": 1350,
+   "sha256": "e17255d063bcd319920e301ce5644a764095d70387b6488cf36a3795c4314717"
+  },
+  {
+   "path": "report/_v6sections/sec11.md",
+   "bytes": 4299,
+   "sha256": "85167677cf53f2f127f2bfd461925371e42d41e3fe4c0696ecb374a0e8a26ab8"
+  },
+  {
+   "path": "report/_v6sections/sec12.md",
+   "bytes": 1260,
+   "sha256": "e6e0636338f5d568477df307dc69c6a118081595d4321b91a9dfae5b81164d2a"
+  },
+  {
+   "path": "report/_v6sections/sec13.md",
+   "bytes": 3790,
+   "sha256": "1f8388e9aa2388f818c096b9e03c5b9dbf02bac915475b8eaec7ef3b64c42e4e"
+  },
+  {
+   "path": "report/_v6sections/sec2.md",
+   "bytes": 2267,
+   "sha256": "7769761116c6806ef185bdb90195004c3095fba882053d9180e6c9fbec352469"
+  },
+  {
+   "path": "report/_v6sections/sec4.md",
+   "bytes": 10952,
+   "sha256": "09c90d02291c6c0786b3b1ce3dbe17c69be41c0c581930939b572777f7cfb269"
+  },
+  {
+   "path": "report/_v6sections/sec5.md",
+   "bytes": 8952,
+   "sha256": "60b828b2046e87a90d30fd250d65bfab8dd6220d1e7c8aa7fedec7664a19a276"
+  },
+  {
+   "path": "report/_v6sections/sec6.md",
+   "bytes": 14937,
+   "sha256": "f009d477a4cfeea36a3e83145b982235bc2be112e56bdc0db589b98d3f2f3c98"
+  },
+  {
+   "path": "report/_v6sections/sec7.md",
+   "bytes": 23071,
+   "sha256": "c9e5ebf68678057c8c57ba46c2e97a6696252a3a4c28c077b8db50f94f23e877"
+  },
+  {
+   "path": "report/_v6sections/sec8.md",
+   "bytes": 6855,
+   "sha256": "4dd07ebce7a06998f2f91f0d887b610b4b0561bcd359e67628fd62220939558b"
+  },
+  {
+   "path": "report/_v6sections/sec9.md",
+   "bytes": 6136,
+   "sha256": "27df785dbaad5d30e6ed951051d1e2f9472cabebd468520611863eafd64c12b8"
+  },
+  {
+   "path": "report/TRO_report.docx",
+   "bytes": 1557073,
+   "sha256": "ff26b39f32cb7cf13d2c1650cc3337d8e657a86480bfdd062818a5dcb5af3b27"
+  },
+  {
+   "path": "report/TRO_report.html",
+   "bytes": 2396611,
+   "sha256": "be156621e5d146cb1ed0c462a13019d0d5dd34c59f50c584eb3e31c10a82b3ec"
+  },
+  {
+   "path": "report/TRO_report.md",
+   "bytes": 101167,
+   "sha256": "a8a7940a50a7d7a4ace34f7366368519c1e352ccc9f372c8d5b10523e277b126"
+  },
+  {
+   "path": "sim/__pycache__/controller_v62.cpython-315.pyc",
+   "bytes": 29701,
+   "sha256": "edf1a0f8b2149b04975fdca485290b8c0003d0ad55cf6f38263b404b0083fb7c"
+  },
+  {
+   "path": "sim/__pycache__/exp_v62_compare.cpython-315.pyc",
+   "bytes": 6557,
+   "sha256": "337fe9dce88a271dc962417cc26c1ccdf4c8f8f48b70f92b89a4afa4e9d80755"
+  },
+  {
+   "path": "sim/__pycache__/exp_v62_grasp.cpython-315.pyc",
+   "bytes": 8377,
+   "sha256": "f69fa935f1d29191367d22abbca786c8f402c1466ffe97b5fa3d311a27fcbd73"
+  },
+  {
+   "path": "sim/__pycache__/exp_v62_timing.cpython-315.pyc",
+   "bytes": 8034,
+   "sha256": "731c3820e4b89425368462357657a8eb7f37edc9fdb40cafcdb5e573bb18c080"
+  },
+  {
+   "path": "sim/__pycache__/exp_v62_tradeoff.cpython-315.pyc",
+   "bytes": 8858,
+   "sha256": "c7865a1d0d95f0bf4132bb338f8079d589cfd6e239a4452d10ac1b98022c57dd"
+  },
+  {
+   "path": "sim/__pycache__/exp_v62_trajectory.cpython-315.pyc",
+   "bytes": 9349,
+   "sha256": "8e855667be442e655a01d42da9c5e2fe750aa3d4efae9763cd388710855eb30b"
+  },
+  {
+   "path": "sim/__pycache__/figstyle_v4.cpython-315.pyc",
+   "bytes": 12748,
+   "sha256": "3bce18c8147dca7a4e5d844338945f2bfeda32054021cbbb4f21fe4374ed2094"
+  },
+  {
+   "path": "sim/__pycache__/flap_v5.cpython-315.pyc",
+   "bytes": 3711,
+   "sha256": "ba9a9d66f2933e7901a3595618a84bedcf1f2adf36eab3b179d9f1320d1c57a1"
+  },
+  {
+   "path": "sim/__pycache__/flap_v6.cpython-315.pyc",
+   "bytes": 6965,
+   "sha256": "e35fe59f3f985d82b3eb6de6177f932d1825cb66f7d3e2b7325eebed54463316"
+  },
+  {
+   "path": "sim/__pycache__/make_fig_v62.cpython-315.pyc",
+   "bytes": 41964,
+   "sha256": "3fd742dc9d62638fd89eb1a290a558e3da48dc6edffdbd2d423c2746fa14f918"
+  },
+  {
+   "path": "sim/__pycache__/make_ppt_animations_v62.cpython-315.pyc",
+   "bytes": 54408,
+   "sha256": "1f3cf22d587abbea368e215201fd758b3a89a7671a3f6ddddf372ed17a728f14"
+  },
+  {
+   "path": "sim/__pycache__/metrics_v5.cpython-315.pyc",
+   "bytes": 18453,
+   "sha256": "70f7c92c0bee5e2f9e7646ea2bb8edeeb474d15d079f8b6167db9d30d0d9398d"
+  },
+  {
+   "path": "sim/__pycache__/protocol_v62.cpython-315.pyc",
+   "bytes": 14104,
+   "sha256": "ee1fbbe3f1e1dc2d4952446cda7c6577d9c1bce6eaa96a703b2e950252dd1fc0"
+  },
+  {
+   "path": "sim/__pycache__/qa_report_v62.cpython-315.pyc",
+   "bytes": 28755,
+   "sha256": "c1dbbfa50deacb920dcb04f61dfd5061bbabf18c0dec1d02ab0f3003879db2e2"
+  },
+  {
+   "path": "sim/__pycache__/rigid_scope.cpython-315.pyc",
+   "bytes": 28554,
+   "sha256": "dedff4d5c06b19c2606a4a204ba3d07212bb6fe4ed3f1c17d708cbe35ad1e93b"
+  },
+  {
+   "path": "sim/__pycache__/scene_v5.cpython-315.pyc",
+   "bytes": 52699,
+   "sha256": "9a28f9b45817accaa6c107414175dc6caa4184eaec400a564a16abf8477465e4"
+  },
+  {
+   "path": "sim/__pycache__/scene_v6.cpython-315.pyc",
+   "bytes": 31371,
+   "sha256": "864f864f02e6ecb5dd8167f8212a41dbe97242fd4fde10a4c773f9ff7f3d27ee"
+  },
+  {
+   "path": "sim/__pycache__/scene_v62.cpython-315.pyc",
+   "bytes": 37766,
+   "sha256": "b949b3ef90ea73eeeb1383ffcb592c362406f4285b0ff21e24f433bd2f46f71a"
+  },
+  {
+   "path": "sim/__pycache__/tissue_3d_v62.cpython-315.pyc",
+   "bytes": 41355,
+   "sha256": "7ef396b62e6d372519315677c0e4a9c1c10ed249c571004ac8c3c7f1629c9a1a"
+  },
+  {
+   "path": "sim/controller_v62.py",
+   "bytes": 17444,
+   "sha256": "c0f3ca3619ff8e57cf51b1075c300b5ef937a7b2d5337567aeadfc4e7b5a540b"
+  },
+  {
+   "path": "sim/exp_v62_compare.py",
+   "bytes": 4610,
+   "sha256": "57fecfa1fa29add8f2c0678c278a25fef23e455d8654bc30a420d9ad79e7dd6f"
+  },
+  {
+   "path": "sim/exp_v62_grasp.py",
+   "bytes": 5602,
+   "sha256": "69728019b66b638da059615ee53b69da47905f278be7e28924d5993aec208cc0"
+  },
+  {
+   "path": "sim/exp_v62_timing.py",
+   "bytes": 4695,
+   "sha256": "470e06bf1a200cef405ad6785a321c17bb5d523e65d8bce344417a3163555ce8"
+  },
+  {
+   "path": "sim/exp_v62_tradeoff.py",
+   "bytes": 5141,
+   "sha256": "a0320af24c8da0b0559e98de97e6c7947f22c90f696a7156460b6b1b52ed97ec"
+  },
+  {
+   "path": "sim/exp_v62_trajectory.py",
+   "bytes": 5312,
+   "sha256": "83aa2616f351c69527f6e82c34988249538562647136376b76400d36d68202a9"
+  },
+  {
+   "path": "sim/figstyle_v4.py",
+   "bytes": 5907,
+   "sha256": "85f139d2c59771acc155156e0bace3931257f1f3a6cb4a70b9e3730a86bbca60"
+  },
+  {
+   "path": "sim/flap_v5.py",
+   "bytes": 2281,
+   "sha256": "bbbb7d547be9e782836a02b7b5f7879e7185fad3b13c3c5d432fb3774076568a"
+  },
+  {
+   "path": "sim/flap_v6.py",
+   "bytes": 3508,
+   "sha256": "934089d63d57f2a4d27ea9c8baa91c017b3458b1a0c89a03b56d317c1a1a865f"
+  },
+  {
+   "path": "sim/make_fig_v62.py",
+   "bytes": 20872,
+   "sha256": "a7c4eaea64dd4d4f8bd242152400f4914745f3b7d479d773084a1a542299f34f"
+  },
+  {
+   "path": "sim/make_ppt_animations_v62.py",
+   "bytes": 30999,
+   "sha256": "ff2b67b7e9995d47111a10fbde58bbc5f560919020462b5f3dc96ba40cbdb1ee"
+  },
+  {
+   "path": "sim/metrics_v5.py",
+   "bytes": 13093,
+   "sha256": "53089561dc4185c6904efd524b15e7e36f8276792b1e12c2f1114dd443a1a5b2"
+  },
+  {
+   "path": "sim/protocol_v62.py",
+   "bytes": 8183,
+   "sha256": "0a34a9a8ac2c1a55e3daa976cf22d85a8c090eb9d11b2d289858d35771c1e700"
+  },
+  {
+   "path": "sim/qa_report_v62.py",
+   "bytes": 15907,
+   "sha256": "5bce3ff5d386e59784b1191564cc30fe2ed12dcfbe15e2dfc4989940a531dce9"
+  },
+  {
+   "path": "sim/results/_mesh_L_cache.npz",
+   "bytes": 123654,
+   "sha256": "dbe7522d27ee35c75082ff4c78f2353fab8284f0e6f7358b397d49e2c6bc21cd"
+  },
+  {
+   "path": "sim/results/e60_v6_grid.json",
+   "bytes": 1825314,
+   "sha256": "e73f19368fbd643ae48321faa0157108809c8b087db2129a6395e1c89205d4ad"
+  },
+  {
+   "path": "sim/results/e61_v6_pure_retraction.json",
+   "bytes": 223348,
+   "sha256": "72aed2472395f890b576b717e26852b0d15d55ecaac97bea8fe259e8559087c6"
+  },
+  {
+   "path": "sim/results/e62_v62_compare.json",
+   "bytes": 194216,
+   "sha256": "bc26704c2bc226bb4c0e127d5cbed0ff2677ad794e26a9eb8606a83434ba82e1"
+  },
+  {
+   "path": "sim/results/e62_v62_grasp.json",
+   "bytes": 40978,
+   "sha256": "d33070dc0916a393475c463feaf591622ecb02949c58c77b311d96059c89be86"
+  },
+  {
+   "path": "sim/results/e62_v62_timing.json",
+   "bytes": 2100,
+   "sha256": "c9d2fc67b68c62462ea596ebf45dbaa15869cb453e94572eb7bbc8c5a49a75fe"
+  },
+  {
+   "path": "sim/results/e62_v62_tradeoff.json",
+   "bytes": 42009,
+   "sha256": "27b27babf1b5c96f9be87666bdd5a7076eecd493d71e3bd417e94b919208bfe1"
+  },
+  {
+   "path": "sim/results/e62_v62_trajectory.json",
+   "bytes": 64249,
+   "sha256": "374b56a20661f572a93af4f83fc272f71e0b5789d16e9cf76a6f1c74193f0be9"
+  },
+  {
+   "path": "sim/results/e62_v6_active_switch.json",
+   "bytes": 18126,
+   "sha256": "a30ea06fef4a4debe2afee9fabf452ed18e55bc2618da4bc55ab5a6f2fb80e0b"
+  },
+  {
+   "path": "sim/results/e63_v6_insertion_roll.json",
+   "bytes": 52682,
+   "sha256": "ae4421e91a653d6faa1a25af42cf4125765bda6fe62439eab335f4073f15e4f2"
+  },
+  {
+   "path": "sim/results/e64_v6_closed_loop.json",
+   "bytes": 188934,
+   "sha256": "08b54f1092a33c3bb6b077f66b25daeb752e1b1ffe82d2401c8fbc25f443fc6c"
+  },
+  {
+   "path": "sim/results/e65_v6_timing.json",
+   "bytes": 2823,
+   "sha256": "4076b6647b7d81c989ef3b8fa62df8ff8f50e7cdfd2a3303636ef1d096200e9f"
+  },
+  {
+   "path": "sim/results/e66_v6_nopose_diag.json",
+   "bytes": 387276,
+   "sha256": "589fb705733d464033a0b480bbc9aacf67dcd4e4b62d622169e2b4aa810cc049"
+  },
+  {
+   "path": "sim/results/e67_v6_summary.json",
+   "bytes": 31865,
+   "sha256": "c2a152f788180fac8afeb6509cef7ef086a938335aa0651b521cde705cd36f8f"
+  },
+  {
+   "path": "sim/results/e68_v6_nonconvex.json",
+   "bytes": 14439,
+   "sha256": "86f6040152db7cdbbb36edccaa3be32785029bd0566531070a4b65952b44b753"
+  },
+  {
+   "path": "sim/rigid_scope.py",
+   "bytes": 15154,
+   "sha256": "a8c26a0128a71219c3016815d4325a4d7f3507d2ae2abbd91858be50a62a3e6c"
+  },
+  {
+   "path": "sim/scene_v5.py",
+   "bytes": 34247,
+   "sha256": "95437204d9f38b47b95115b4ea5f2e1998166e01992ae13a0821ac1fc982e7d0"
+  },
+  {
+   "path": "sim/scene_v6.py",
+   "bytes": 19674,
+   "sha256": "89cffb2feba5e8fd6b1b2ddb67475a2b9dbe26cdfc148931d9ed1c39489702cd"
+  },
+  {
+   "path": "sim/scene_v62.py",
+   "bytes": 22838,
+   "sha256": "befa5ee7527e4d3cafd6bdd8baaaec97137b6cb6c08e2fb7a0608ba53999a901"
+  },
+  {
+   "path": "sim/tissue_3d_v62.py",
+   "bytes": 24518,
+   "sha256": "e36c0f32b580f6247ac012c1363c90d209a064921e54a72ff19bd47bf7349342"
+  },
+  {
+   "path": "SPEC_v62.md",
+   "bytes": 12930,
+   "sha256": "525a1fa4ff7691bfc50737dde98eefdbac042759427dc36d0373a4e2e3689411"
+  },
+  {
+   "path": "tools/__pycache__/_build_docx.cpython-315.pyc",
+   "bytes": 2289,
+   "sha256": "22ed243bdfe0be6488c5236b6a5c917391fd64663933d37fea50a6764f27b65d"
+  },
+  {
+   "path": "tools/__pycache__/_build_html.cpython-315.pyc",
+   "bytes": 7434,
+   "sha256": "10874fb0af3d21bce4de83d77548682283d9f1a6f0252596a956cbed4d0af0d5"
+  },
+  {
+   "path": "tools/__pycache__/_importcheck.cpython-315.pyc",
+   "bytes": 1861,
+   "sha256": "55fe4ee3503a6db6e169e583526057d0fbae05dbab3f6ecb18c195369b615459"
+  },
+  {
+   "path": "tools/__pycache__/assemble_v62.cpython-315.pyc",
+   "bytes": 3440,
+   "sha256": "2fe145fccae5aab74e5a18a16e2c222d7d4a2d8d93d2060f1ddcaad4bc2aafa4"
+  },
+  {
+   "path": "tools/__pycache__/build_report.cpython-315.pyc",
+   "bytes": 1344,
+   "sha256": "1b4431a5b2066537e115fb7b344de4edcd514d8fe1282b86fec6b742b30ce92c"
+  },
+  {
+   "path": "tools/__pycache__/docx_writer.cpython-315.pyc",
+   "bytes": 23582,
+   "sha256": "8866ef3af6496242b15b71e2648fc6b95285d27c5bd4e66fc33afd933c268fb4"
+  },
+  {
+   "path": "tools/__pycache__/math_to_html.cpython-315.pyc",
+   "bytes": 11647,
+   "sha256": "667e19eef7683c8fa8f55e5880467915313cecde76e51868a73c06f1f3a4d560"
+  },
+  {
+   "path": "tools/__pycache__/math_to_text.cpython-315.pyc",
+   "bytes": 10544,
+   "sha256": "4a42c2e0d9cea5f809b7bc4e24e32a4000c80ae6100d3c30935989ffc332555b"
+  },
+  {
+   "path": "tools/_archive_tools.py",
+   "bytes": 904,
+   "sha256": "09089a6fdcc454d1737cbbf4b9c7dbf7ddafcd51e159fed96f7668766dfa6901"
+  },
+  {
+   "path": "tools/_build_docx.py",
+   "bytes": 950,
+   "sha256": "6db8afee9cf329aba806108a8581a3d4047a7adbd7a9b539141dd569cb16352c"
+  },
+  {
+   "path": "tools/_build_html.py",
+   "bytes": 5279,
+   "sha256": "d6ff267fbf41e34b9e6433a147d4e3ce24ec930d3fa00d1d88c835aab62a61e8"
+  },
+  {
+   "path": "tools/_importcheck.py",
+   "bytes": 625,
+   "sha256": "6edf37e88a896e1293ca27b8c3fee23d60e4446c97417ffcad27a1a74b3c97e7"
+  },
+  {
+   "path": "tools/_probe_clear.py",
+   "bytes": 887,
+   "sha256": "7f690db0f10f0558e2615e5e45f953fde6e45ef8dce999e7a8bc10686ae31544"
+  },
+  {
+   "path": "tools/_probe_clear2.py",
+   "bytes": 533,
+   "sha256": "c577804f69c7182ce9848189f07054b670591169576244c486f5b535df337ac7"
+  },
+  {
+   "path": "tools/_probe_clear3.py",
+   "bytes": 611,
+   "sha256": "7595a9177edcce48a2bb652beffce7f7aa3e76c0778998667491a07298f7b8f0"
+  },
+  {
+   "path": "tools/_probe_clear4.py",
+   "bytes": 675,
+   "sha256": "27da0bbd373bde9a13c5cd6222236601e257d2d9d3f190e7e2a45e4578719292"
+  },
+  {
+   "path": "tools/_probe_clear5.py",
+   "bytes": 315,
+   "sha256": "a483a3dad40c050a9e85a0ac036ec38f33a745b2de25aa2779990c3ea0cc7459"
+  },
+  {
+   "path": "tools/_probe_clear_all.py",
+   "bytes": 1093,
+   "sha256": "c829484ee55f4a2eb254882859a2f2847974e8627aaee0ac9dd6641929b432cf"
+  },
+  {
+   "path": "tools/_probe_hist.py",
+   "bytes": 577,
+   "sha256": "e28a1e5f03fb7343413f8671ea53f7926bb36232ce669ebde67254323093f426"
+  },
+  {
+   "path": "tools/_probe_roll.py",
+   "bytes": 701,
+   "sha256": "e17ccbbc5eb766564649a3ba9f7958c30f799b2e03cade72a31e113a6b550ce6"
+  },
+  {
+   "path": "tools/_probe_roll2.py",
+   "bytes": 607,
+   "sha256": "684fbd6bf282dea3d3c2e4ca0320fa0e2098c5c787e40c7eefaafcc44d17be6f"
+  },
+  {
+   "path": "tools/_sum_arc.py",
+   "bytes": 243,
+   "sha256": "4e87b3c15c507ab23138a230695b321baf50d084d42a91ae0aff2e2a1f38111f"
+  },
+  {
+   "path": "tools/assemble_v62.py",
+   "bytes": 1694,
+   "sha256": "303dc709448dbabfec762dd4f8f08cbd105d90bc53c8f12f223078e9f7a35e50"
+  },
+  {
+   "path": "tools/build_report.py",
+   "bytes": 590,
+   "sha256": "b823af97d3bc75939b3c8629470338edb8ebcd8251428fc11aa1864bf041bd1b"
+  },
+  {
+   "path": "tools/docx_writer.py",
+   "bytes": 16816,
+   "sha256": "7765f6437912ee7424bd03b7c8865989f043d8d0cc2eaf069a0c28e3eacf9a1e"
+  },
+  {
+   "path": "tools/math_to_html.py",
+   "bytes": 6828,
+   "sha256": "4c76dd5a29e0ac0e529356cdb5aefded0c787a88aac69bd8100bc6b644073110"
+  },
+  {
+   "path": "tools/math_to_text.py",
+   "bytes": 5265,
+   "sha256": "8d4f55437313e147bcaef08ffad51354c48108bbdcedbfa05a4162c7ba875dbe"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+*** Begin Patch
+*** Update File: sim/scene_v62.py
+@@
+ def sight_rod_clearance(C, target, gidx, psi, rho, lateral=0.0, yaw=0.0,
+                         r_clear=6.0):
+     st = tissue_state(gidx, psi, rho, lateral, yaw)
+     G = st.P[int(gidx)]
+     return rs.segment_segment_distance(np.asarray(C, float), np.asarray(target, float),
+                                        P_R, G) - r_clear
++
++
++def clearance_terms(C, port, target, gidx, psi, rho, lateral=0.0, yaw=0.0):
++    """Three physical clearances (mm), all positive when safe."""
++    return dict(
++        rod_tissue=rod_clearance(gidx, psi, rho, lateral, yaw),
++        sight_rod=sight_rod_clearance(C, target, gidx, psi, rho, lateral, yaw,
++                                      r_clear=0.0),
++        scope_tissue=clearance_along_shaft(C, port, gidx, psi, rho, lateral,
++                                           yaw, r_tissue=0.0))
++
++
++def clearance_violation(clear):
++    """Hard violation (mm) of the three clearance limits; 0 means safe."""
++    return (max(0.0, MIN_ROD_TISSUE - float(clear["rod_tissue"]))
++            + max(0.0, MIN_SIGHT_ROD - float(clear["sight_rod"]))
++            + max(0.0, MIN_SCOPE_TISSUE - float(clear["scope_tissue"])))
+*** End Patch

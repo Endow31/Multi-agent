@@ -1,0 +1,61 @@
+{
+ "checked_on": "2026-11-29",
+ "sources": [
+  "OpenAlex",
+  "Unpaywall",
+  "Semantic Scholar",
+  "arXiv API",
+  "Europe PMC",
+  "NCBI BioC",
+  "EPFL DSpace API"
+ ],
+ "resolved": [
+  {
+   "key": "attanasio2020autonomy",
+   "status": "open-access landing page",
+   "url": "https://re.public.polimi.it/handle/11311/1168387",
+   "download": "HTTP 403 to scripted client; open manually"
+  },
+  {
+   "key": "astr2023",
+   "status": "PMC full text available",
+   "pmcid": "PMC10824540",
+   "download": "BioC JSON/XML works; PDF blocked by PMC interstitial"
+  },
+  {
+   "key": "haidegger2025nextsurgeon",
+   "status": "PMC full text indexed",
+   "pmcid": "PMC12836364",
+   "download": "Europe PMC fullTextXML returns HTTP 500; publisher PDF 403"
+  },
+  {
+   "key": "schussler2025gallbladder",
+   "status": "EPFL metadata.only",
+   "handle": "20.500.14299/251231",
+   "download": "no bitstream; repository explicitly metadata.only"
+  }
+ ],
+ "closed": [
+  {
+   "key": "chen2025tmr",
+   "doi": "10.1109/TMRB.2025.3560399",
+   "evidence": "OpenAlex oa_status=closed; Unpaywall is_oa=false"
+  },
+  {
+   "key": "ning2025contact",
+   "doi": "10.1109/LRA.2025.3598639",
+   "evidence": "OpenAlex oa_status=closed; Unpaywall is_oa=false"
+  },
+  {
+   "key": "shademan2016star",
+   "doi": "10.1126/scitranslmed.aad9398",
+   "evidence": "OpenAlex oa_status=closed; Unpaywall is_oa=false"
+  }
+ ],
+ "result": {
+  "records": 55,
+  "fulltext": 48,
+  "metadata_only": 7,
+  "note": "No paywalled PDF was downloaded. The 3 most relevant retraction papers need institutional access."
+ }
+}

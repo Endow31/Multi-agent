@@ -1,0 +1,109 @@
+# ---------------------------------------------------------------- e66 diagnosis
+g66 = load("e66_v6_nopose_diag.json")
+check("e66: 840 rows", len(g66["rows"]) == 840, str(len(g66["rows"])))
+diag = {}
+for r in g66["rows"]:
+    diag.setdefault((str(int(r["kappa"])), str(int(r["delta"]))), Counter())[r["first_failure"]] += 1
+check("e66 k0/d0 exposure 40 centring 25 hard_V 25 none 50",
+      diag[("0", "0")]["exposure"] == 40 and diag[("0", "0")]["centring"] == 25
+      and diag[("0", "0")]["hard_V"] == 25 and diag[("0", "0")][None] == 50, str(diag[("0", "0")]))
+check("e66 k1/d30 exposure 64 centring 38 hard_V 19 none 19",
+      diag[("1", "30")]["exposure"] == 64 and diag[("1", "30")]["centring"] == 38
+      and diag[("1", "30")]["hard_V"] == 19 and diag[("1", "30")][None] == 19, str(diag[("1", "30")]))
+check("e66 k1/d70 exposure 64 centring 52 hard_V 5 none 19",
+      diag[("1", "70")]["exposure"] == 64 and diag[("1", "70")]["centring"] == 52
+      and diag[("1", "70")]["hard_V"] == 5 and diag[("1", "70")][None] == 19, str(diag[("1", "70")]))
+check("e66 first-failure never clearance/sight-line",
+      all(k not in (r["first_failure"] or "") for r in g66["rows"]))
+rows = table_rows(md, "| κ | 镜型 | 暴露不足 | 居中不足 | 硬 V 不足 | 无可行姿态 |")
+check("report diagnosis table found", rows is not None)
+if rows:
+    ok = True
+    for r in rows[2:]:
+        if len(r) < 6 or r[0] not in ("0", "1"):
+            continue
+        k, d = r[0], r[1].rstrip("°")
+        c = diag[(k, d)]
+        if [int(r[2]), int(r[3]), int(r[4]), int(r[5])] != [c["exposure"], c["centring"], c["hard_V"], c[None]]:
+            ok = False
+            print("     diag mismatch", k, d, r[2:], c)
+    check("report diagnosis table matches e66", ok)
+
+# ---------------------------------------------------------------- fig sidecars
+fd = figdata("fig24_v6_scene_definition")
+if fd:
+    check("fig24 theta 57.652 / alpha 25.592 / delta 30 / beta 20.003",
+          abs(fd["theta"] - 57.652) < 1e-3 and abs(fd["alpha"] - 25.592) < 1e-3
+          and fd["delta"] == 30.0 and abs(fd["beta"] - 20.003) < 1e-3, str(fd["theta"]))
+    check("fig24 target normal is upward (nz=0.9733)",
+          abs(fd["normal"][2] - 0.9733) < 1e-3, str(fd["normal"]))
+    check("fig24 P_r=(120,70,120)",
+          [round(x) for x in fd["pivot"]] == [120, 70, 120], str(fd["pivot"]))
+fd = figdata("fig26_v6_grid_port_scope_kappa")
+if fd:
+    check("fig26 sidecar has grid_total/grid_counts/grid_first_exposed",
+          all(k in fd for k in ("grid_total", "grid_counts", "grid_first_exposed")))
+    check("fig26 grid_total == 80", all(v == 80 for k in ("0", "1") for p in fd["grid_total"][k] for d in fd["grid_total"][k][p] for v in [fd["grid_total"][k][p][d]]) )
+fd = figdata("fig25_v6_retraction_coupling")
+if fd:
+    check("fig25 pure kappa1 rho16 active 17 / fixed 6",
+          fd["pure"]["1"]["16"]["active_hard"] == 17 and fd["pure"]["1"]["16"]["fixed_hard"] == 6)
+fd = figdata("fig28_v6_insertion")
+if fd:
+    check("fig28 insertion sidecar present", "insertion" in fd)
+fd = figdata("fig27_v6_success_failure")
+if fd:
+    check("fig27 four ports present",
+          set(fd.get("cases", [])) == {"U_mid", "U_right", "U_left", "L_low"})
+
+# ---------------------------------------------------------------- HTML / DOCX
+check("HTML exists", os.path.exists(HTML))
+check("DOCX exists", os.path.exists(DOCX))
+if os.path.exists(HTML):
+    html = io.open(HTML, encoding="utf-8").read()
+    check("HTML has 8 embedded images", html.count("data:image/png;base64") == 8,
+          str(html.count("data:image/png;base64")))
+    check("HTML has no leftover $$", "$$" not in html)
+    check("HTML has no leftover \\frac", "\\frac" not in html)
+    check("HTML has no U+FFFD", "\ufffd" not in html)
+if os.path.exists(DOCX):
+    with zipfile.ZipFile(DOCX) as z:
+        names = z.namelist()
+        media = [n for n in names if n.startswith("word/media/")]
+        check("DOCX has 8 images", len(media) == 8, str(len(media)))
+        xml = z.read("word/document.xml").decode("utf-8", "replace")
+        check("DOCX has no leftover $$", "$$" not in xml)
+        check("DOCX has no leftover \\frac", "\\frac" not in xml)
+        check("DOCX has no U+FFFD", "\ufffd" not in xml)
+
+# Every embedded raster must equal the exact PNG currently in figures/.
+fig_paths = [os.path.normpath(os.path.join(os.path.dirname(MD), p)) for p in all_imgs]
+source_sha = {os.path.basename(p): hashlib.sha256(open(p, "rb").read()).hexdigest()
+              for p in fig_paths}
+if os.path.exists(HTML):
+    html = io.open(HTML, encoding="utf-8").read()
+    embedded = [base64.b64decode(x) for x in
+                re.findall(r"data:image/png;base64,([A-Za-z0-9+/=]+)", html)]
+    embedded_sha = [hashlib.sha256(b).hexdigest() for b in embedded]
+    check("HTML embedded images equal current figures",
+          sorted(embedded_sha) == sorted(source_sha.values()),
+          "%d embedded vs %d source" % (len(embedded_sha), len(source_sha)))
+    doc_pngs = set()
+    with zipfile.ZipFile(DOCX) as z:
+        for n in z.namelist():
+            if n.startswith("word/media/"):
+                try:
+                    doc_pngs.add(hashlib.sha256(z.read(n)).hexdigest())
+                except Exception:
+                    pass
+    check("DOCX embedded images equal current figures",
+          sorted(doc_pngs) == sorted(source_sha.values()),
+          "%d embedded vs %d source" % (len(doc_pngs), len(source_sha)))
+
+print("")
+if problems:
+    print("FAILED:", len(problems))
+    for p in problems:
+        print(" -", p)
+    raise SystemExit(1)
+print("ALL CHECKS PASSED")

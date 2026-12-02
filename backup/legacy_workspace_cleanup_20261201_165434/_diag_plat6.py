@@ -1,0 +1,15 @@
+﻿import sys, numpy as np
+sys.path.insert(0, 'sim')
+import exp_v6_closed_loop as cl
+p = np.asarray(cl.s6.PORTS['U_mid'][0], float)
+x = np.array([20., 180., 190., 0., 59.0, 11.8])
+tacc = dict(grad=0., qp=0., verify=0., step=0., n=0, qp_iters=0)
+g = cl.geometry(x, p, 1.0)
+print('g', {k: round(v, 3) for k, v in g.items() if isinstance(v, float)})
+print('res', np.round(cl.residual(g), 3))
+print('e', cl.true_eval(x, p, 1.0)['geom_exposed'])
+xt, rn, J = cl.qp_step(x, p, 1.0, tacc)
+print('d', np.round(xt - x, 3))
+print('J col psi rho', np.round(J[:, 4], 3), np.round(J[:, 5], 3))
+e = cl.true_eval(xt, p, 1.0)
+print('xt', np.round(xt, 2), None if e is None else (round(e['V'], 3), round(e['geom_exposed'], 2)))

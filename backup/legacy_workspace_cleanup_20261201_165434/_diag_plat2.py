@@ -1,0 +1,16 @@
+﻿import sys,numpy as np
+sys.path.insert(0,"sim")
+import exp_v6_closed_loop as cl
+p=np.asarray(cl.s6.PORTS["U_mid"][0],float)
+x=np.array([22.,180.,190.,0.,20.,16.])
+tacc=dict(grad=0.,qp=0.,verify=0.,step=0.,n=0,qp_iters=0)
+g=cl.geometry(x,p,1.0)
+print("g",{k:round(v,3) if isinstance(v,float) else v for k,v in g.items() if k in ("progress","exposed","theta","depth","shaft_clear","sight_clear","rod_clear","bevel_ok","xr","xu","z")})
+print("res",np.round(cl.residual(g),3))
+xt,rn,J=cl.qp_step(x,p,1.0,tacc)
+print("d",np.round(xt-x,3),rn)
+print("xt",np.round(xt,2))
+g2=cl.geometry(xt,p,1.0)
+print("g2",None if g2 is None else {k:round(v,3) if isinstance(v,float) else v for k,v in g2.items() if k in ("progress","exposed","theta","depth","shaft_clear","sight_clear","rod_clear","bevel_ok")})
+print("e",cl.true_eval(xt,p,1.0))
+print("J");print(np.round(J,4))

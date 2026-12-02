@@ -1,0 +1,56 @@
+﻿*** Begin Patch
+*** Update File: sim/scene_v62.py
+@@
+ ROLL_DEAD = 12.0               # deg dead zone for target-axis roll
+ MARGIN = m.MARGIN
++
++# Clearance of the two instruments and of the line of sight to the retraction
++# rod.  These are physical hard limits, not soft penalties: a rod that grazes
++# the sheet can still "see" the ROI numerically, so leaving them out of the
++# safety projection would make the reported exposure unreachable in theatre.
++MIN_ROD_TISSUE = 2.0           # mm, retraction rod surface to flap
++MIN_SIGHT_ROD = 3.0            # mm, line of sight to retraction rod
++MIN_SCOPE_TISSUE = 3.0         # mm, laparoscope shaft to flap
++GRASPER_LENGTH = 8.0           # mm of jaws/tissue that the rod must not count
+@@
+ def rod_clearance(gidx, psi, rho, lateral=0.0, yaw=0.0):
+     st = tissue_state(gidx, psi, rho, lateral, yaw)
+     G = st.P[int(gidx)]
++    # The rod ends at the jaws, which grip the tissue; the last few mm of the
++    # segment lie inside the grasped sheet.  Trim the grasper length so the
++    # clearance measures the shaft against the sheet, not the grasp itself.
++    u = G - P_R
++    u = u / max(np.linalg.norm(u), 1e-9)
++    B = G - GRASPER_LENGTH * u
+     tri = st.P[model().tris]
+-    return float(rs.segment_triangle_distance(P_R, G, tri)) - ROD_R
++    return float(rs.segment_triangle_distance(P_R, B, tri)) - ROD_R
+@@
+ def sight_rod_clearance(C, target, gidx, psi, rho, lateral=0.0, yaw=0.0,
+                         r_clear=6.0):
+@@
+     return rs.segment_segment_distance(np.asarray(C, float), np.asarray(target, float),
+                                        P_R, G) - r_clear
++
++
++def clearance_terms(C, port, target, gidx, psi, rho, lateral=0.0, yaw=0.0):
++    """Three physical clearances (mm), all positive when safe.
++
++    rod_tissue  : retraction rod shaft against the flap surface
++    sight_rod   : camera-to-target line of sight against the retraction rod
++    scope_tissue: laparoscope shaft (port -> tip) against the flap
++    """
++    return dict(
++        rod_tissue=rod_clearance(gidx, psi, rho, lateral, yaw),
++        sight_rod=sight_rod_clearance(C, target, gidx, psi, rho, lateral, yaw,
++                                      r_clear=0.0),
++        scope_tissue=clearance_along_shaft(C, port, gidx, psi, rho, lateral,
++                                           yaw, r_tissue=0.0))
++
++
++def clearance_violation(clear):
++    """Hard violation (mm-equivalent) of the three clearance limits."""
++    return (max(0.0, MIN_ROD_TISSUE - float(clear["rod_tissue"]))
++            + max(0.0, MIN_SIGHT_ROD - float(clear["sight_rod"]))
++            + max(0.0, MIN_SCOPE_TISSUE - float(clear["scope_tissue"])))
+*** End Patch

@@ -1,0 +1,1 @@
+{"fast_jacobian": 35.444, "fast_other": 0.004, "fast_preprocess": 1.793, "fast_qp": 0.12, "fast_total": 42.633, "fast_verify": 5.272, "fig": "fig36_v62_timing", "slow_mean": 0.411, "slow_met": true}

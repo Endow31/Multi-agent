@@ -1,0 +1,447 @@
+{
+ "e1": {
+  "rows": 143
+ },
+ "exposure_vs_retraction": [
+  {
+   "lift": 0,
+   "strain_pct": 0.0,
+   "force_n": 0.0,
+   "exposed": 0.0,
+   "best_usable": 0
+  },
+  {
+   "lift": 2,
+   "strain_pct": 0.45,
+   "force_n": 0.177,
+   "exposed": 0.0,
+   "best_usable": 0
+  },
+  {
+   "lift": 4,
+   "strain_pct": 0.9,
+   "force_n": 0.151,
+   "exposed": 0.027,
+   "best_usable": 0
+  },
+  {
+   "lift": 6,
+   "strain_pct": 1.06,
+   "force_n": 0.133,
+   "exposed": 0.11,
+   "best_usable": 0
+  },
+  {
+   "lift": 8,
+   "strain_pct": 1.05,
+   "force_n": 0.121,
+   "exposed": 0.192,
+   "best_usable": 0.29
+  },
+  {
+   "lift": 10,
+   "strain_pct": 1.07,
+   "force_n": 0.111,
+   "exposed": 0.251,
+   "best_usable": 0.43
+  },
+  {
+   "lift": 12,
+   "strain_pct": 1.03,
+   "force_n": 0.101,
+   "exposed": 0.31,
+   "best_usable": 0.57
+  },
+  {
+   "lift": 14,
+   "strain_pct": 0.95,
+   "force_n": 0.091,
+   "exposed": 0.361,
+   "best_usable": 0.84
+  },
+  {
+   "lift": 16,
+   "strain_pct": 0.81,
+   "force_n": 0.076,
+   "exposed": 0.412,
+   "best_usable": 1.0
+  },
+  {
+   "lift": 18,
+   "strain_pct": 0.78,
+   "force_n": 0.073,
+   "exposed": 0.471,
+   "best_usable": 1.0
+  },
+  {
+   "lift": 20,
+   "strain_pct": 0.85,
+   "force_n": 0.077,
+   "exposed": 0.588,
+   "best_usable": 1.0
+  },
+  {
+   "lift": 22,
+   "strain_pct": 0.87,
+   "force_n": 0.078,
+   "exposed": 0.647,
+   "best_usable": 1.0
+  },
+  {
+   "lift": 24,
+   "strain_pct": 0.87,
+   "force_n": 0.077,
+   "exposed": 0.757,
+   "best_usable": 1.0
+  },
+  {
+   "lift": 26,
+   "strain_pct": 0.84,
+   "force_n": 0.074,
+   "exposed": 0.824,
+   "best_usable": 1.0
+  },
+  {
+   "lift": 28,
+   "strain_pct": 0.78,
+   "force_n": 0.069,
+   "exposed": 0.835,
+   "best_usable": 1.0
+  },
+  {
+   "lift": 30,
+   "strain_pct": 0.69,
+   "force_n": 0.063,
+   "exposed": 0.882,
+   "best_usable": 1.0
+  },
+  {
+   "lift": 32,
+   "strain_pct": 0.57,
+   "force_n": 0.055,
+   "exposed": 0.882,
+   "best_usable": 1.0
+  },
+  {
+   "lift": 34,
+   "strain_pct": 0.42,
+   "force_n": 0.045,
+   "exposed": 0.882,
+   "best_usable": 1.0
+  },
+  {
+   "lift": 36,
+   "strain_pct": 0.26,
+   "force_n": 0.032,
+   "exposed": 0.941,
+   "best_usable": 1.0
+  },
+  {
+   "lift": 38,
+   "strain_pct": 0.07,
+   "force_n": 0.023,
+   "exposed": 0.941,
+   "best_usable": 1.0
+  },
+  {
+   "lift": 40,
+   "strain_pct": 3.59,
+   "force_n": 0.253,
+   "exposed": 0.941,
+   "best_usable": 1.0
+  },
+  {
+   "lift": 42,
+   "strain_pct": 9.02,
+   "force_n": 0.708,
+   "exposed": 0.941,
+   "best_usable": 1.0
+  }
+ ],
+ "moving_roi": [
+  {
+   "lift": 0,
+   "dx": -12,
+   "usable": 0.0
+  },
+  {
+   "lift": 0,
+   "dx": -6,
+   "usable": 0.0
+  },
+  {
+   "lift": 0,
+   "dx": 0,
+   "usable": 0.0
+  },
+  {
+   "lift": 0,
+   "dx": 6,
+   "usable": 0.0
+  },
+  {
+   "lift": 0,
+   "dx": 12,
+   "usable": 0.14
+  },
+  {
+   "lift": 4,
+   "dx": -12,
+   "usable": 0.0
+  },
+  {
+   "lift": 4,
+   "dx": -6,
+   "usable": 0.0
+  },
+  {
+   "lift": 4,
+   "dx": 0,
+   "usable": 0.0
+  },
+  {
+   "lift": 4,
+   "dx": 6,
+   "usable": 0.27
+  },
+  {
+   "lift": 4,
+   "dx": 12,
+   "usable": 0.57
+  },
+  {
+   "lift": 8,
+   "dx": -12,
+   "usable": 0.0
+  },
+  {
+   "lift": 8,
+   "dx": -6,
+   "usable": 0.0
+  },
+  {
+   "lift": 8,
+   "dx": 0,
+   "usable": 0.29
+  },
+  {
+   "lift": 8,
+   "dx": 6,
+   "usable": 0.57
+  },
+  {
+   "lift": 8,
+   "dx": 12,
+   "usable": 1.0
+  },
+  {
+   "lift": 12,
+   "dx": -12,
+   "usable": 0.0
+  },
+  {
+   "lift": 12,
+   "dx": -6,
+   "usable": 0.29
+  },
+  {
+   "lift": 12,
+   "dx": 0,
+   "usable": 0.57
+  },
+  {
+   "lift": 12,
+   "dx": 6,
+   "usable": 1.0
+  },
+  {
+   "lift": 12,
+   "dx": 12,
+   "usable": 1.0
+  },
+  {
+   "lift": 16,
+   "dx": -12,
+   "usable": 0.29
+  },
+  {
+   "lift": 16,
+   "dx": -6,
+   "usable": 0.57
+  },
+  {
+   "lift": 16,
+   "dx": 0,
+   "usable": 1.0
+  },
+  {
+   "lift": 16,
+   "dx": 6,
+   "usable": 1.0
+  },
+  {
+   "lift": 16,
+   "dx": 12,
+   "usable": 1.0
+  },
+  {
+   "lift": 20,
+   "dx": -12,
+   "usable": 0.57
+  },
+  {
+   "lift": 20,
+   "dx": -6,
+   "usable": 1.0
+  },
+  {
+   "lift": 20,
+   "dx": 0,
+   "usable": 1.0
+  },
+  {
+   "lift": 20,
+   "dx": 6,
+   "usable": 1.0
+  },
+  {
+   "lift": 20,
+   "dx": 12,
+   "usable": 1.0
+  },
+  {
+   "lift": 24,
+   "dx": -12,
+   "usable": 1.0
+  },
+  {
+   "lift": 24,
+   "dx": -6,
+   "usable": 1.0
+  },
+  {
+   "lift": 24,
+   "dx": 0,
+   "usable": 1.0
+  },
+  {
+   "lift": 24,
+   "dx": 6,
+   "usable": 1.0
+  },
+  {
+   "lift": 24,
+   "dx": 12,
+   "usable": 1.0
+  },
+  {
+   "lift": 28,
+   "dx": -12,
+   "usable": 1.0
+  },
+  {
+   "lift": 28,
+   "dx": -6,
+   "usable": 1.0
+  },
+  {
+   "lift": 28,
+   "dx": 0,
+   "usable": 1.0
+  },
+  {
+   "lift": 28,
+   "dx": 6,
+   "usable": 1.0
+  },
+  {
+   "lift": 28,
+   "dx": 12,
+   "usable": 1.0
+  },
+  {
+   "lift": 32,
+   "dx": -12,
+   "usable": 1.0
+  },
+  {
+   "lift": 32,
+   "dx": -6,
+   "usable": 1.0
+  },
+  {
+   "lift": 32,
+   "dx": 0,
+   "usable": 1.0
+  },
+  {
+   "lift": 32,
+   "dx": 6,
+   "usable": 1.0
+  },
+  {
+   "lift": 32,
+   "dx": 12,
+   "usable": 1.0
+  }
+ ],
+ "static_vs_active": {
+  "n": 45,
+  "static_mean": 0.585,
+  "active_mean": 0.648,
+  "static_succ": 0.533,
+  "active_succ": 0.533,
+  "active_better_frac": 0.756
+ },
+ "azimuth_window": [
+  {
+   "lift": 0,
+   "halfwidth_deg": 0
+  },
+  {
+   "lift": 4,
+   "halfwidth_deg": 0
+  },
+  {
+   "lift": 8,
+   "halfwidth_deg": 0
+  },
+  {
+   "lift": 12,
+   "halfwidth_deg": 0
+  },
+  {
+   "lift": 16,
+   "halfwidth_deg": 30
+  },
+  {
+   "lift": 20,
+   "halfwidth_deg": 45
+  },
+  {
+   "lift": 24,
+   "halfwidth_deg": 60
+  },
+  {
+   "lift": 28,
+   "halfwidth_deg": 75
+  },
+  {
+   "lift": 32,
+   "halfwidth_deg": 90
+  },
+  {
+   "lift": 36,
+   "halfwidth_deg": 105
+  },
+  {
+   "lift": 40,
+   "halfwidth_deg": 120
+  }
+ ],
+ "rcm_filter": {
+  "total": 143,
+  "rejected": 44,
+  "reject_pct": 30.77
+ }
+}

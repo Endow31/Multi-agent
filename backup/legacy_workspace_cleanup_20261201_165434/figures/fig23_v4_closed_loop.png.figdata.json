@@ -1,0 +1,1 @@
+{"Vstar": 0.9, "figure": "fig23_v4_closed_loop", "modes": {"B1": {"meanV": 0.0261, "succ": 0.0}, "B2": {"meanV": 0.4024, "succ": 0.2}, "C": {"meanV": 0.5159, "succ": 0.4}, "C-o": {"meanV": 0.3959, "succ": 0.2}, "C-r": {"meanV": 0.9967, "succ": 1.0}}}

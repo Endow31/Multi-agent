@@ -1,0 +1,44 @@
+running B0
+B0 offline best meanV 0.883 x=[ 23. 165. 120. 120.  40.]
+  B0 step  0 V=0.81 L=40.0 (1794451832.1s)
+  B0 step  5 V=0.87 L=40.0 (1794451832.1s)
+  B0 step 10 V=0.92 L=40.0 (1794451832.1s)
+  B0 step 15 V=0.95 L=40.0 (1794451832.1s)
+B0  succ  45.0% meanV 0.883 Lend 40.0 churn 0.0
+running B1
+  B1 step  0 V=0.99 L=24.0 (1794451832.1s)
+  B1 step  5 V=0.99 L=24.0 (1794451832.1s)
+  B1 step 10 V=0.84 L=24.0 (1794451832.1s)
+  B1 step 15 V=0.41 L=24.0 (1794451832.1s)
+B1  succ  45.0% meanV 0.701 Lend 24.0 churn 0.0
+running B2
+  B2 step  0 V=0.99 L=25.5 (1794451832.1s)
+  B2 step  5 V=0.99 L=33.0 (1794451832.1s)
+  B2 step 10 V=0.97 L=40.5 (1794451832.1s)
+  B2 step 15 V=0.95 L=44.0 (1794451832.1s)
+B2  succ 100.0% meanV 0.967 Lend 44.0 churn 18.5
+running B2o
+  B2o step  0 V=0.99 L=25.5 (1794451833.5s)
+  B2o step  5 V=0.99 L=33.0 (1794451834.2s)
+  B2o step 10 V=0.99 L=40.5 (1794451833.9s)
+  B2o step 15 V=0.99 L=44.0 (1794451834.1s)
+B2o succ 100.0% meanV 0.990 Lend 44.0 churn 18.5
+running B3
+  B3 step  0 V=0.99 L=29.0 (1794451832.1s)
+  B3 step  5 V=0.99 L=44.0 (1794451832.1s)
+  B3 step 10 V=0.97 L=44.0 (1794451832.1s)
+  B3 step 15 V=0.99 L=44.0 (1794451832.1s)
+B3  succ 100.0% meanV 0.985 Lend 44.0 churn 15.0
+running C
+  C step  0 V=0.99 L=24.0 (1794451832.1s)
+  C step  5 V=0.99 L=24.0 (1794451832.1s)
+  C step 10 V=0.99 L=28.0 (1794451832.1s)
+  C step 15 V=0.99 L=32.0 (1794451832.2s)
+C   succ 100.0% meanV 0.989 Lend 36.0 churn 12.0
+running C-local
+  C-local step  0 V=0.99 L=24.0 (1794451832.1s)
+  C-local step  5 V=0.99 L=24.0 (1794451832.1s)
+  C-local step 10 V=0.85 L=24.0 (1794451832.1s)
+  C-local step 15 V=0.42 L=24.0 (1794451832.1s)
+C-local succ  45.0% meanV 0.707 Lend 24.0 churn 0.0
+wrote e55_v5_closed_loop_k0.json

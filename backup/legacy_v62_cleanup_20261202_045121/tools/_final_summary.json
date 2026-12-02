@@ -1,0 +1,14 @@
+{
+ "root_files": [
+  "README.md",
+  "SPEC_v62.md",
+  "_aa.txt",
+  "_copy.txt",
+  "_write_test.py"
+ ],
+ "locked_leftovers": [
+  "_aa.txt",
+  "_copy.txt",
+  "_write_test.py"
+ ]
+}

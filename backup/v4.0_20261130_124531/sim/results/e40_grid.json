@@ -1,0 +1,8048 @@
+{
+ "Vstar": 0.9,
+ "deltas": [
+  0.0,
+  30.0,
+  70.0
+ ],
+ "ports": {
+  "P_inplane": [
+   70.0,
+   0.0,
+   65.0
+  ],
+  "P_off30": [
+   80.0,
+   -30.0,
+   70.0
+  ],
+  "P_off58": [
+   92.0,
+   -58.0,
+   70.0
+  ],
+  "P_high": [
+   85.0,
+   -20.0,
+   90.0
+  ]
+ },
+ "L": [
+  0,
+  4,
+  8,
+  12,
+  16,
+  20,
+  24,
+  28,
+  32,
+  36,
+  40,
+  44
+ ],
+ "dx": [
+  0,
+  -8,
+  -16,
+  -24
+ ],
+ "results": {
+  "P_inplane_d00": {
+   "port": "P_inplane",
+   "port_xyz": [
+    70.0,
+    0.0,
+    65.0
+   ],
+   "delta": 0.0,
+   "rows": [
+    {
+     "L": 0,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 0,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 0,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 0,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 4,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 4,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 4,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 4,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 8,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 8,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 8,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 8,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 12,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 12,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 12,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 12,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 16,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 16,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 16,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 16,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 20,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 20,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 20,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 20,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 24,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 24,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 24,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 24,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 28,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 28,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 28,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 28,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 32,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 32,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 32,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 32,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 36,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 36,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 36,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 36,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 40,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 40,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 40,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 40,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 44,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 44,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 44,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 44,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    }
+   ],
+   "n_ok": 0,
+   "meanV": 0.0
+  },
+  "P_inplane_d30": {
+   "port": "P_inplane",
+   "port_xyz": [
+    70.0,
+    0.0,
+    65.0
+   ],
+   "delta": 30.0,
+   "rows": [
+    {
+     "L": 0,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 0,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 0,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 0,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 4,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 4,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 4,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 4,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 8,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 8,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 8,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 8,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 12,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 12,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 12,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 12,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 16,
+     "dx": 0,
+     "usable": 0.42857142857142855,
+     "theta": 51.823742979753256,
+     "alpha": 30.000000000000053,
+     "fov": 1.0,
+     "occluded": 0.5714285714285714,
+     "tip": [
+      56.92282406893413,
+      -6.03997487555215,
+      22.162182180836368
+     ],
+     "shaft": 45.1948278272769,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 16,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 16,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 16,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 20,
+     "dx": 0,
+     "usable": 1.0,
+     "theta": 52.115835722965514,
+     "alpha": 30.000000000000004,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      55.78121429207695,
+      -7.205556546805456,
+      22.659943961104272
+     ],
+     "shaft": 45.241289300083814,
+     "phase": "A_usable"
+    },
+    {
+     "L": 20,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": 45.121365407965854,
+     "alpha": 30.000000000000004,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      40.0641784655904,
+      -8.511739596756096,
+      19.34919538953382
+     ],
+     "shaft": 55.25033107127927,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 20,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 20,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 24,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": 33.952954365945125,
+     "alpha": 30.000000000000018,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      43.0040464741644,
+      6.248708544979762,
+      20.828055459527732
+     ],
+     "shaft": 52.143921503236946,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 24,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": 45.34607921031928,
+     "alpha": 30.00000000000003,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      36.17157499552618,
+      -6.11670410124766,
+      13.075960208976047
+     ],
+     "shaft": 62.27264500216261,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 24,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": 45.07118280475161,
+     "alpha": 30.000000000000004,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      32.727692543055184,
+      -7.861816677347423,
+      21.221431865257
+     ],
+     "shaft": 58.03099251746068,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 24,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 28,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": 35.280865007113164,
+     "alpha": 29.999999999999964,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      45.28631341685161,
+      -7.181050624493363,
+      27.979237771679962
+     ],
+     "shaft": 45.087366618238335,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 28,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": 45.57149836094366,
+     "alpha": 29.999999999999964,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      42.985363569427534,
+      9.272260649822236,
+      27.097268488423076
+     ],
+     "shaft": 47.4592715396364,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 28,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": 44.12431835472148,
+     "alpha": 30.00000000000003,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      35.61385770551596,
+      -7.996520603488017,
+      29.30077301453244
+     ],
+     "shaft": 50.207429042109375,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 28,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": 45.55299744799108,
+     "alpha": 29.99999999999998,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      29.738651049895182,
+      7.119648918906363,
+      30.84717527943857
+     ],
+     "shaft": 53.273643168118156,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 32,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 32,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": 42.98202946336664,
+     "alpha": 29.999999999999993,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      40.70970460958827,
+      7.5369309704486955,
+      28.604533850411944
+     ],
+     "shaft": 47.32184156134135,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 32,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": 44.882786661305424,
+     "alpha": 29.999999999999993,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      34.834499440461215,
+      6.689013129909476,
+      30.017429754293214
+     ],
+     "shaft": 50.05132912571687,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 32,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": 44.75674892698301,
+     "alpha": 29.999999999999993,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      24.34914593099086,
+      4.816803213292998,
+      23.94897631243394
+     ],
+     "shaft": 61.582372609559854,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 36,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 36,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 36,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": 44.83508391423698,
+     "alpha": 30.00000000000003,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      33.96992579303594,
+      5.204487682367287,
+      30.631538223063544
+     ],
+     "shaft": 50.064399570033714,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 36,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": 44.941219267287906,
+     "alpha": 29.99999999999998,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      23.781782823932588,
+      3.295781039901458,
+      24.41109635513483
+     ],
+     "shaft": 61.599065501752996,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 40,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 40,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 40,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 40,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": 44.38564889683829,
+     "alpha": 29.99999999999994,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      29.027275014664717,
+      -5.529056289817084,
+      31.541378273828364
+     ],
+     "shaft": 53.186596281346375,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 44,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 44,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 44,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 44,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    }
+   ],
+   "n_ok": 1,
+   "meanV": 0.029761904761904764
+  },
+  "P_inplane_d70": {
+   "port": "P_inplane",
+   "port_xyz": [
+    70.0,
+    0.0,
+    65.0
+   ],
+   "delta": 70.0,
+   "rows": [
+    {
+     "L": 0,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 0,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 0,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 0,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 4,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 4,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 4,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 4,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 8,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 8,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 8,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 8,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 12,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 12,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 12,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 12,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 16,
+     "dx": 0,
+     "usable": 0.30612244897959184,
+     "theta": 62.68705028494356,
+     "alpha": 70.0,
+     "fov": 1.0,
+     "occluded": 0.673469387755102,
+     "tip": [
+      57.18420476394233,
+      -22.971881100202555,
+      20.06108311283693
+     ],
+     "shaft": 52.07166388551217,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 16,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 16,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 16,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 20,
+     "dx": 0,
+     "usable": 0.5306122448979592,
+     "theta": 64.1646338185525,
+     "alpha": 70.00000000000003,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      57.07745911754083,
+      -22.995492138423206,
+      20.041672355251418
+     ],
+     "shaft": 52.125194926826666,
+     "phase": "B_partial"
+    },
+    {
+     "L": 20,
+     "dx": -8,
+     "usable": 0.14285714285714285,
+     "theta": 67.20170449674177,
+     "alpha": 69.99999999999997,
+     "fov": 1.0,
+     "occluded": 0.5714285714285714,
+     "tip": [
+      61.24174822228042,
+      -23.37238849825871,
+      25.11332259546084
+     ],
+     "shaft": 47.05233844017998,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 20,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 20,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 24,
+     "dx": 0,
+     "usable": 0.14285714285714285,
+     "theta": 56.50859360827186,
+     "alpha": 70.0,
+     "fov": 1.0,
+     "occluded": 0.8571428571428571,
+     "tip": [
+      50.222822427692336,
+      -24.320856228952913,
+      23.75570739238607
+     ],
+     "shaft": 51.80475338362749,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 24,
+     "dx": -8,
+     "usable": 0.3469387755102041,
+     "theta": 65.8124592739853,
+     "alpha": 70.0,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      58.12707899578206,
+      -25.18468949038332,
+      27.475431255853415
+     ],
+     "shaft": 46.726096534309455,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 24,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": 44.23456500046758,
+     "alpha": 70.0,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      29.19825167426978,
+      23.440447617423523,
+      31.687952314585417
+     ],
+     "shaft": 57.65353217225064,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 24,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 28,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": 46.10643074253819,
+     "alpha": 69.99999999999999,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      42.431834854389706,
+      22.917255819770666,
+      27.40512107626947
+     ],
+     "shaft": 51.94785140017259,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 28,
+     "dx": -8,
+     "usable": 0.8571428571428571,
+     "theta": 62.44679121529449,
+     "alpha": 70.0,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      54.029096352544386,
+      26.47627721137575,
+      29.773184514411696
+     ],
+     "shaft": 46.8720764159815,
+     "phase": "B_partial"
+    },
+    {
+     "L": 28,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": 45.05899062766111,
+     "alpha": 69.99999999999999,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      28.907757906303818,
+      23.519091584781542,
+      31.765180300374553
+     ],
+     "shaft": 57.84698150921006,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 28,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": 42.501046121989326,
+     "alpha": 70.0,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      13.132207984006623,
+      -14.093463640771873,
+      16.515530271811667
+     ],
+     "shaft": 76.04811168590348,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 32,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": 41.673471114937634,
+     "alpha": 69.99999999999999,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      39.23735457617342,
+      21.06656056197997,
+      29.019009162545913
+     ],
+     "shaft": 51.81478581475179,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 32,
+     "dx": -8,
+     "usable": 1.0,
+     "theta": 60.08728195128738,
+     "alpha": 70.00000000000001,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      50.25568446679068,
+      -26.806866971726187,
+      32.2
+     ],
+     "shaft": 46.73634680540141,
+     "phase": "A_usable"
+    },
+    {
+     "L": 32,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": 47.011667522350656,
+     "alpha": 70.0,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      34.772280929777544,
+      -24.554475724162995,
+      40.51297423133173
+     ],
+     "shaft": 49.4320634808466,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 32,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": 44.65002246729445,
+     "alpha": 70.00000000000001,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      27.492905936435914,
+      23.043477564771493,
+      44.68729259016832
+     ],
+     "shaft": 52.4448375564673,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 36,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": 36.39441653942274,
+     "alpha": 69.99999999999999,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      36.08335576306942,
+      18.63846463519514,
+      30.529825289884055
+     ],
+     "shaft": 51.8259014856264,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 36,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": 45.11507331993618,
+     "alpha": 70.0,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      38.754252427915034,
+      -23.221067303786462,
+      39.1188709116827
+     ],
+     "shaft": 46.74770102316881,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 36,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": 43.027879241107904,
+     "alpha": 70.0,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      31.47487788287418,
+      21.725381928344962,
+      42.895067909181755
+     ],
+     "shaft": 49.44497220963524,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 36,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": 44.66146576629508,
+     "alpha": 70.0,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      20.993981281482938,
+      22.009152444293672,
+      35.68701474577014
+     ],
+     "shaft": 61.19839676388998,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 40,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": 22.26878562607095,
+     "alpha": 70.00000000000003,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      31.07707346740993,
+      -12.178166839511972,
+      32.9334168732073
+     ],
+     "shaft": 51.88032103659247,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 40,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": 41.90771872579739,
+     "alpha": 70.0,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      38.66623061425226,
+      -23.24865763072728,
+      39.149687510542556
+     ],
+     "shaft": 46.803246055723484,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 40,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": 45.170779803198066,
+     "alpha": 70.0,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      34.666232546885304,
+      24.59224227553696,
+      40.55010258696198
+     ],
+     "shaft": 49.508090107350924,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 40,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": 42.67989834189956,
+     "alpha": 70.00000000000001,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      27.386855404962017,
+      -23.080253045344975,
+      44.73502388410264
+     ],
+     "shaft": 52.52853919435283,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 44,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 44,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": 32.994841157005254,
+     "alpha": 70.0,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      32.25843751018439,
+      -17.325513854988063,
+      43.00716919521666
+     ],
+     "shaft": 46.992377853433496,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 44,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": 41.82914624531111,
+     "alpha": 70.0,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      31.089253355421597,
+      -21.847371653143654,
+      43.068630604858015
+     ],
+     "shaft": 49.722618757818104,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 44,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": 45.04096936110256,
+     "alpha": 69.99999999999999,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      27.089256859380093,
+      23.1838972162262,
+      44.86896952393926
+     ],
+     "shaft": 52.76441371834701,
+     "phase": "C_blocked"
+    }
+   ],
+   "n_ok": 1,
+   "meanV": 0.06930272108843538
+  },
+  "P_off30_d00": {
+   "port": "P_off30",
+   "port_xyz": [
+    80.0,
+    -30.0,
+    70.0
+   ],
+   "delta": 0.0,
+   "rows": [
+    {
+     "L": 0,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 0,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 0,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 0,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 4,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 4,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 4,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 4,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 8,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 8,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 8,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 8,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 12,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 12,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 12,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 12,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 16,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 16,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 16,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 16,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 20,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 20,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 20,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 20,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 24,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 24,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 24,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": 57.54099500599704,
+     "alpha": 8.537736462515939e-07,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      52.51851685523374,
+      -15.650867587061793,
+      36.23171250914331
+     ],
+     "shaft": 45.84132150042421,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 24,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 28,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 28,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 28,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": 58.88639910965494,
+     "alpha": 0.0,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      52.21023165822016,
+      -15.605655801711748,
+      36.12530417515643
+     ],
+     "shaft": 46.11901328751796,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 28,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": 62.1437425481903,
+     "alpha": 0.0,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      46.66905207630441,
+      -14.830745512464066,
+      34.30168164826643
+     ],
+     "shaft": 51.14125833748573,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 32,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 32,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 32,
+     "dx": -16,
+     "usable": 0.7142857142857143,
+     "theta": 62.223646686660366,
+     "alpha": 8.537736462515939e-07,
+     "fov": 1.0,
+     "occluded": 0.2857142857142857,
+     "tip": [
+      52.49682779790664,
+      -15.647680649414227,
+      36.224209085308466
+     ],
+     "shaft": 45.860850448199926,
+     "phase": "B_partial"
+    },
+    {
+     "L": 32,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": 65.54229092983387,
+     "alpha": 0.0,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      46.97587669760002,
+      -14.871821068612581,
+      34.39835290553728
+     ],
+     "shaft": 50.86188940170093,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 36,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 36,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 36,
+     "dx": -16,
+     "usable": 0.5918367346938775,
+     "theta": 64.24715068307026,
+     "alpha": 0.0,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      52.47281003502198,
+      -15.644150881491049,
+      36.21590278115526
+     ],
+     "shaft": 45.88247831333584,
+     "phase": "B_partial"
+    },
+    {
+     "L": 36,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 40,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 40,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 40,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 40,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 44,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 44,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 44,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 44,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    }
+   ],
+   "n_ok": 0,
+   "meanV": 0.0272108843537415
+  },
+  "P_off30_d30": {
+   "port": "P_off30",
+   "port_xyz": [
+    80.0,
+    -30.0,
+    70.0
+   ],
+   "delta": 30.0,
+   "rows": [
+    {
+     "L": 0,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 0,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 0,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 0,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 4,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 4,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 4,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 4,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 8,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 8,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 8,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 8,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 12,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 12,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 12,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 12,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 16,
+     "dx": 0,
+     "usable": 0.42857142857142855,
+     "theta": 50.598317627943864,
+     "alpha": 30.000000000000018,
+     "fov": 1.0,
+     "occluded": 0.5714285714285714,
+     "tip": [
+      60.93107252129103,
+      -2.680974945776647,
+      27.32029049330368
+     ],
+     "shaft": 54.14342738207039,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 16,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 16,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 16,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 20,
+     "dx": 0,
+     "usable": 1.0,
+     "theta": 52.58479409991911,
+     "alpha": 30.00000000000003,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      60.817182690219425,
+      -2.660072737484517,
+      27.320290493303723
+     ],
+     "shaft": 54.19418516996113,
+     "phase": "A_usable"
+    },
+    {
+     "L": 20,
+     "dx": -8,
+     "usable": 0.2857142857142857,
+     "theta": 60.84753186350559,
+     "alpha": 30.000000000000004,
+     "fov": 1.0,
+     "occluded": 0.7142857142857143,
+     "tip": [
+      57.813326677906815,
+      -3.9169791674931553,
+      24.739444445317385
+     ],
+     "shaft": 56.754650364254545,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 20,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 20,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 24,
+     "dx": 0,
+     "usable": 1.0,
+     "theta": 44.22252255692682,
+     "alpha": 30.000000000000043,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      55.24635700314656,
+      -1.4922517348525361,
+      31.546915959428993
+     ],
+     "shaft": 53.88946302382226,
+     "phase": "A_usable"
+    },
+    {
+     "L": 24,
+     "dx": -8,
+     "usable": 0.8571428571428571,
+     "theta": 60.30342316531151,
+     "alpha": 30.000000000000004,
+     "fov": 1.0,
+     "occluded": 0.14285714285714285,
+     "tip": [
+      62.921782443002975,
+      -5.5559028176514795,
+      33.35429677586167
+     ],
+     "shaft": 47.244967634403594,
+     "phase": "B_partial"
+    },
+    {
+     "L": 24,
+     "dx": -16,
+     "usable": 0.10204081632653061,
+     "theta": 67.56310702216786,
+     "alpha": 29.999999999999993,
+     "fov": 1.0,
+     "occluded": 0.8979591836734694,
+     "tip": [
+      60.61105170572615,
+      -7.331693464127149,
+      30.35810733601617
+     ],
+     "shaft": 49.611118624206966,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 24,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 28,
+     "dx": 0,
+     "usable": 1.0,
+     "theta": 45.593191694540934,
+     "alpha": 29.999999999999954,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      54.92517762703666,
+      -1.4731242200012706,
+      31.57789023292029
+     ],
+     "shaft": 54.02580751600723,
+     "phase": "A_usable"
+    },
+    {
+     "L": 28,
+     "dx": -8,
+     "usable": 1.0,
+     "theta": 54.50036758201241,
+     "alpha": 30.000000000000043,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      52.856184960870195,
+      -0.7938668595612854,
+      29.879813582603465
+     ],
+     "shaft": 56.56336505249818,
+     "phase": "A_usable"
+    },
+    {
+     "L": 28,
+     "dx": -16,
+     "usable": 0.5306122448979592,
+     "theta": 64.79567335939113,
+     "alpha": 29.999999999999993,
+     "fov": 1.0,
+     "occluded": 0.42857142857142855,
+     "tip": [
+      58.332228374989015,
+      -4.494536526860147,
+      33.18254021134229
+     ],
+     "shaft": 49.75486247054382,
+     "phase": "B_partial"
+    },
+    {
+     "L": 28,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": 44.81971272758214,
+     "alpha": 30.00000000000003,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      30.55039598199427,
+      -12.378663848256258,
+      36.06525135376817
+     ],
+     "shaft": 62.50873531749985,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 32,
+     "dx": 0,
+     "usable": 1.0,
+     "theta": 45.09442618121106,
+     "alpha": 30.000000000000043,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      56.04095694512998,
+      -5.466199592381118,
+      40.64034938399523
+     ],
+     "shaft": 45.14346232667434,
+     "phase": "A_usable"
+    },
+    {
+     "L": 32,
+     "dx": -8,
+     "usable": 1.0,
+     "theta": 49.21122379077037,
+     "alpha": 29.999999999999993,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      48.04859165379771,
+      -1.8138282135999213,
+      33.01682702493857
+     ],
+     "shaft": 56.41903808628374,
+     "phase": "A_usable"
+    },
+    {
+     "L": 32,
+     "dx": -16,
+     "usable": 0.7142857142857143,
+     "theta": 60.9397060307561,
+     "alpha": 30.000000000000018,
+     "fov": 1.0,
+     "occluded": 0.2857142857142857,
+     "tip": [
+      53.97097172804537,
+      -2.804146212017205,
+      37.67135252331201
+     ],
+     "shaft": 49.621227551437265,
+     "phase": "B_partial"
+    },
+    {
+     "L": 32,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": 44.892657871385715,
+     "alpha": 29.999999999999993,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      25.734657349761072,
+      -7.301334518166514,
+      27.975238544706727
+     ],
+     "shaft": 72.29133698430485,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 36,
+     "dx": 0,
+     "usable": 1.0,
+     "theta": 44.78191634765646,
+     "alpha": 30.000000000000004,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      49.06680880701315,
+      -18.696063521717644,
+      39.11160546905846
+     ],
+     "shaft": 45.152344501543006,
+     "phase": "A_usable"
+    },
+    {
+     "L": 36,
+     "dx": -8,
+     "usable": 1.0,
+     "theta": 47.22381959212095,
+     "alpha": 30.000000000000043,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      48.37108421372512,
+      -8.35695700524904,
+      42.33960522439359
+     ],
+     "shaft": 47.26422603862568,
+     "phase": "A_usable"
+    },
+    {
+     "L": 36,
+     "dx": -16,
+     "usable": 1.0,
+     "theta": 58.04846029301741,
+     "alpha": 30.000000000000053,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      50.39716620213249,
+      -3.463395541350548,
+      40.287069083532295
+     ],
+     "shaft": 49.63242295824135,
+     "phase": "A_usable"
+    },
+    {
+     "L": 36,
+     "dx": -24,
+     "usable": 0.3469387755102041,
+     "theta": 65.91515200025431,
+     "alpha": 30.000000000000053,
+     "fov": 1.0,
+     "occluded": 0.2857142857142857,
+     "tip": [
+      49.583482506640635,
+      -2.105168863350774,
+      38.00220147500135
+     ],
+     "shaft": 52.22207628017501,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 40,
+     "dx": 0,
+     "usable": 1.0,
+     "theta": 44.762274711014506,
+     "alpha": 30.000000000000043,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      57.658890631137226,
+      -4.664921163504242,
+      39.972202489169426
+     ],
+     "shaft": 45.19579638455756,
+     "phase": "A_usable"
+    },
+    {
+     "L": 40,
+     "dx": -8,
+     "usable": 1.0,
+     "theta": 45.8427513287476,
+     "alpha": 29.999999999999993,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      51.300868209081855,
+      -5.525024018016748,
+      41.43563456311832
+     ],
+     "shaft": 47.31371458343623,
+     "phase": "A_usable"
+    },
+    {
+     "L": 40,
+     "dx": -16,
+     "usable": 1.0,
+     "theta": 47.281459968835904,
+     "alpha": 29.999999999999993,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      45.2926133734248,
+      -6.9974517047863785,
+      42.88740612478558
+     ],
+     "shaft": 49.68714784692839,
+     "phase": "A_usable"
+    },
+    {
+     "L": 40,
+     "dx": -24,
+     "usable": 1.0,
+     "theta": 56.15175680515194,
+     "alpha": 30.000000000000018,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      45.924554140587844,
+      -3.045468208312721,
+      40.9198962063999
+     ],
+     "shaft": 52.28130862242609,
+     "phase": "A_usable"
+    },
+    {
+     "L": 44,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 44,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 44,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 44,
+     "dx": -24,
+     "usable": 0.3877551020408163,
+     "theta": 53.25058484063604,
+     "alpha": 29.999999999999954,
+     "fov": 1.0,
+     "occluded": 0.6122448979591837,
+     "tip": [
+      40.669678080110614,
+      -7.103055110950422,
+      43.86109607819855
+     ],
+     "shaft": 52.48225038817859,
+     "phase": "C_blocked"
+    }
+   ],
+   "n_ok": 13,
+   "meanV": 0.3469387755102041
+  },
+  "P_off30_d70": {
+   "port": "P_off30",
+   "port_xyz": [
+    80.0,
+    -30.0,
+    70.0
+   ],
+   "delta": 70.0,
+   "rows": [
+    {
+     "L": 0,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 0,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 0,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 0,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 4,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 4,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 4,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 4,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 8,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 8,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 8,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 8,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 12,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 12,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 12,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 12,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 16,
+     "dx": 0,
+     "usable": 0.42857142857142855,
+     "theta": 54.13967921098084,
+     "alpha": 70.00000000000001,
+     "fov": 1.0,
+     "occluded": 0.42857142857142855,
+     "tip": [
+      72.81180170574488,
+      12.122964461152558,
+      37.8533940672925
+     ],
+     "shaft": 53.473531795700936,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 16,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 16,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 16,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 20,
+     "dx": 0,
+     "usable": 1.0,
+     "theta": 56.05748588282273,
+     "alpha": 70.0,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      72.69202408815408,
+      12.172422322607147,
+      37.861819713198734
+     ],
+     "shaft": 53.5236615772071,
+     "phase": "A_usable"
+    },
+    {
+     "L": 20,
+     "dx": -8,
+     "usable": 0.2857142857142857,
+     "theta": 59.676842353203625,
+     "alpha": 70.0,
+     "fov": 1.0,
+     "occluded": 0.7142857142857143,
+     "tip": [
+      76.93963848616508,
+      7.529053837472552,
+      43.787911010225876
+     ],
+     "shaft": 45.87885464720227,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 20,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 20,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 24,
+     "dx": 0,
+     "usable": 1.0,
+     "theta": 48.919887426529456,
+     "alpha": 70.00000000000001,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      64.75894131762703,
+      13.662981063054419,
+      43.657808816909196
+     ],
+     "shaft": 53.2227096397646,
+     "phase": "A_usable"
+    },
+    {
+     "L": 24,
+     "dx": -8,
+     "usable": 0.8571428571428571,
+     "theta": 61.42015768836887,
+     "alpha": 69.99999999999999,
+     "fov": 1.0,
+     "occluded": 0.14285714285714285,
+     "tip": [
+      67.92306770302098,
+      14.1315226870684,
+      38.21660526828036
+     ],
+     "shaft": 55.710212430553085,
+     "phase": "B_partial"
+    },
+    {
+     "L": 24,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": 43.79140383577298,
+     "alpha": 70.0,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      35.364714941239924,
+      -37.9959597304543,
+      54.62196501105154
+     ],
+     "shaft": 47.88243941581444,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 24,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 28,
+     "dx": 0,
+     "usable": 1.0,
+     "theta": 44.568133176884345,
+     "alpha": 70.0,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      59.7653100590497,
+      13.31156430438291,
+      46.300330077550285
+     ],
+     "shaft": 53.357367194532365,
+     "phase": "A_usable"
+    },
+    {
+     "L": 28,
+     "dx": -8,
+     "usable": 1.0,
+     "theta": 57.30847911884313,
+     "alpha": 69.99999999999999,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      63.30496663295762,
+      15.162280686994025,
+      41.673720991363446
+     ],
+     "shaft": 55.863528517742374,
+     "phase": "A_usable"
+    },
+    {
+     "L": 28,
+     "dx": -16,
+     "usable": 0.42857142857142855,
+     "theta": 64.62052207756182,
+     "alpha": 69.99999999999997,
+     "fov": 1.0,
+     "occluded": 0.5714285714285714,
+     "tip": [
+      62.47218874812334,
+      16.401180623779993,
+      38.66544125887355
+     ],
+     "shaft": 58.66982445911334,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 28,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": 44.8881945179713,
+     "alpha": 70.00000000000001,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      8.970280843762099,
+      -18.213569410130347,
+      17.29263148989728
+     ],
+     "shaft": 89.23120331321108,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 32,
+     "dx": 0,
+     "usable": 1.0,
+     "theta": 42.388058182524205,
+     "alpha": 69.99999999999999,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      50.24501229898971,
+      14.64151326766532,
+      38.72343373346468
+     ],
+     "shaft": 62.100302715360314,
+     "phase": "A_usable"
+    },
+    {
+     "L": 32,
+     "dx": -8,
+     "usable": 1.0,
+     "theta": 54.69145426355189,
+     "alpha": 70.0,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      65.23513803799386,
+      9.856153672941584,
+      53.46110782691913
+     ],
+     "shaft": 45.60755517094757,
+     "phase": "A_usable"
+    },
+    {
+     "L": 32,
+     "dx": -16,
+     "usable": 0.7142857142857143,
+     "theta": 61.58045118560378,
+     "alpha": 70.00000000000001,
+     "fov": 1.0,
+     "occluded": 0.2857142857142857,
+     "tip": [
+      65.43113456852537,
+      11.569834369710989,
+      51.20214166592214
+     ],
+     "shaft": 47.89219610159553,
+     "phase": "B_partial"
+    },
+    {
+     "L": 32,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": 45.00530589674926,
+     "alpha": 70.0,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      9.325148372061967,
+      -18.130514373934,
+      17.250941485415293
+     ],
+     "shaft": 88.98473192539001,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 36,
+     "dx": 0,
+     "usable": 1.0,
+     "theta": 44.35931020648287,
+     "alpha": 69.99999999999999,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      55.38517312982958,
+      12.000181688349842,
+      48.439074095437235
+     ],
+     "shaft": 53.24263789074417,
+     "phase": "A_usable"
+    },
+    {
+     "L": 36,
+     "dx": -8,
+     "usable": 1.0,
+     "theta": 51.51836222713145,
+     "alpha": 70.0,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      54.336116421098495,
+      14.176840786059541,
+      47.73050611241489
+     ],
+     "shaft": 55.73292151141419,
+     "phase": "A_usable"
+    },
+    {
+     "L": 36,
+     "dx": -16,
+     "usable": 1.0,
+     "theta": 59.018037807499375,
+     "alpha": 70.00000000000003,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      61.01519878114487,
+      11.208052350551545,
+      54.63213456114947
+     ],
+     "shaft": 47.90300140901253,
+     "phase": "A_usable"
+    },
+    {
+     "L": 36,
+     "dx": -24,
+     "usable": 0.30612244897959184,
+     "theta": 65.87806340922937,
+     "alpha": 70.0,
+     "fov": 1.0,
+     "occluded": 0.42857142857142855,
+     "tip": [
+      61.52564633996646,
+      13.313948635212574,
+      52.02768842308898
+     ],
+     "shaft": 50.402419316411766,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 40,
+     "dx": 0,
+     "usable": 1.0,
+     "theta": 45.53333627743266,
+     "alpha": 70.00000000000001,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      59.927416417853756,
+      13.287052125218382,
+      46.26058846733286
+     ],
+     "shaft": 53.29387538236406,
+     "phase": "A_usable"
+    },
+    {
+     "L": 40,
+     "dx": -8,
+     "usable": 1.0,
+     "theta": 47.024844062799524,
+     "alpha": 70.00000000000003,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      54.21550574496139,
+      14.197340368377734,
+      47.76440729051492
+     ],
+     "shaft": 55.79127730002655,
+     "phase": "A_usable"
+    },
+    {
+     "L": 40,
+     "dx": -16,
+     "usable": 1.0,
+     "theta": 48.71493468958099,
+     "alpha": 70.0,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      48.92860257676938,
+      15.169954858948142,
+      49.335324063409246
+     ],
+     "shaft": 58.58997688475451,
+     "phase": "A_usable"
+    },
+    {
+     "L": 40,
+     "dx": -24,
+     "usable": 1.0,
+     "theta": 56.50441315974519,
+     "alpha": 70.0,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      57.01772936569985,
+      12.638685769149088,
+      55.860420570658874
+     ],
+     "shaft": 50.459587731838425,
+     "phase": "A_usable"
+    },
+    {
+     "L": 44,
+     "dx": 0,
+     "usable": 1.0,
+     "theta": 42.5821767623949,
+     "alpha": 70.0,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      54.81267133019177,
+      12.03347974226392,
+      48.60726715328135
+     ],
+     "shaft": 53.468345433680014,
+     "phase": "A_usable"
+    },
+    {
+     "L": 44,
+     "dx": -8,
+     "usable": 1.0,
+     "theta": 45.815134549552376,
+     "alpha": 70.00000000000003,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      55.89606086336415,
+      7.328090491483395,
+      58.785284151709426
+     ],
+     "shaft": 45.82745981615082,
+     "phase": "A_usable"
+    },
+    {
+     "L": 44,
+     "dx": -16,
+     "usable": 1.0,
+     "theta": 48.13521028848179,
+     "alpha": 70.00000000000001,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      51.75359552131742,
+      7.82000034464985,
+      60.5775961184008
+     ],
+     "shaft": 48.135158532517885,
+     "phase": "A_usable"
+    },
+    {
+     "L": 44,
+     "dx": -24,
+     "usable": 1.0,
+     "theta": 58.91182842686642,
+     "alpha": 70.0,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      48.266009033722256,
+      18.101775044433968,
+      47.4381381668875
+     ],
+     "shaft": 61.885899480007446,
+     "phase": "A_usable"
+    }
+   ],
+   "n_ok": 17,
+   "meanV": 0.4170918367346939
+  },
+  "P_off58_d00": {
+   "port": "P_off58",
+   "port_xyz": [
+    92.0,
+    -58.0,
+    70.0
+   ],
+   "delta": 0.0,
+   "rows": [
+    {
+     "L": 0,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 0,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 0,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 0,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 4,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 4,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 4,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 4,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 8,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 8,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 8,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 8,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 12,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 12,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 12,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 12,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 16,
+     "dx": 0,
+     "usable": 0.1836734693877551,
+     "theta": 56.01926072912795,
+     "alpha": 0.0,
+     "fov": 1.0,
+     "occluded": 0.8163265306122449,
+     "tip": [
+      63.23530620809943,
+      -27.282933849829725,
+      32.60991627904646
+     ],
+     "shaft": 56.29355311645957,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 16,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 16,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 16,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 20,
+     "dx": 0,
+     "usable": 0.673469387755102,
+     "theta": 57.55432009184393,
+     "alpha": 8.537736462515939e-07,
+     "fov": 1.0,
+     "occluded": 0.32653061224489793,
+     "tip": [
+      63.12447167250566,
+      -27.26065253905631,
+      32.58280210262819
+     ],
+     "shaft": 56.380407208600744,
+     "phase": "B_partial"
+    },
+    {
+     "L": 20,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": 59.99474415304463,
+     "alpha": 8.537736462515939e-07,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      57.74087213724874,
+      -26.199023882323615,
+      31.290544041751684
+     ],
+     "shaft": 60.6911188275264,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 20,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 20,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 24,
+     "dx": 0,
+     "usable": 1.0,
+     "theta": 60.205850207875834,
+     "alpha": 0.0,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      63.79289358193638,
+      -27.395194600608612,
+      32.746566813621264
+     ],
+     "shaft": 55.857973917665205,
+     "phase": "A_usable"
+    },
+    {
+     "L": 24,
+     "dx": -8,
+     "usable": 0.5102040816326531,
+     "theta": 62.78967118631265,
+     "alpha": 0.0,
+     "fov": 1.0,
+     "occluded": 0.4897959183673469,
+     "tip": [
+      58.449461147705755,
+      -26.336215894932575,
+      31.45753419462985
+     ],
+     "shaft": 60.11452030491264,
+     "phase": "B_partial"
+    },
+    {
+     "L": 24,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": 65.22382232706074,
+     "alpha": 8.537736462515939e-07,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      52.80234140869192,
+      -25.267587843893853,
+      30.15675599392112
+     ],
+     "shaft": 64.77153184483052,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 24,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 28,
+     "dx": 0,
+     "usable": 0.9591836734693877,
+     "theta": 61.323510991987376,
+     "alpha": 0.0,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      63.492908869824106,
+      -27.334759967557183,
+      32.672997613707956
+     ],
+     "shaft": 56.092034176857396,
+     "phase": "A_usable"
+    },
+    {
+     "L": 28,
+     "dx": -8,
+     "usable": 0.6326530612244898,
+     "theta": 63.93683180133204,
+     "alpha": 0.0,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      58.13137221732882,
+      -26.274533802066152,
+      31.382446339123977
+     ],
+     "shaft": 60.37304534399444,
+     "phase": "B_partial"
+    },
+    {
+     "L": 28,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": 66.3933140862156,
+     "alpha": 0.0,
+     "fov": 1.0,
+     "occluded": 0.9591836734693877,
+     "tip": [
+      52.46741429699719,
+      -25.206057792521054,
+      30.08185301209341
+     ],
+     "shaft": 65.0517212441058,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 28,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": 68.68529082788527,
+     "alpha": 0.0,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      46.525722682250304,
+      -24.15024974390459,
+      28.796679652665002
+     ],
+     "shaft": 70.08158886338656,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 32,
+     "dx": 0,
+     "usable": 0.6122448979591837,
+     "theta": 64.15310644015322,
+     "alpha": 0.0,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      63.77178119095083,
+      -27.390939776511853,
+      32.741385670029466
+     ],
+     "shaft": 55.8744239047363,
+     "phase": "B_partial"
+    },
+    {
+     "L": 32,
+     "dx": -8,
+     "usable": 0.1836734693877551,
+     "theta": 66.88330267119736,
+     "alpha": 0.0,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      58.427070484886926,
+      -26.331870127509767,
+      31.45224228200521
+     ],
+     "shaft": 60.13270051255711,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 32,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 32,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 36,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 36,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 36,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 36,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 40,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 40,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 40,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 40,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 44,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 44,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 44,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 44,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    }
+   ],
+   "n_ok": 2,
+   "meanV": 0.09906462585034015
+  },
+  "P_off58_d30": {
+   "port": "P_off58",
+   "port_xyz": [
+    92.0,
+    -58.0,
+    70.0
+   ],
+   "delta": 30.0,
+   "rows": [
+    {
+     "L": 0,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 0,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 0,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 0,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 4,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 4,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 4,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 4,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 8,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 8,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 8,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 8,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 12,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 12,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 12,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 12,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 16,
+     "dx": 0,
+     "usable": 0.42857142857142855,
+     "theta": 54.5863705591633,
+     "alpha": 30.000000000000053,
+     "fov": 1.0,
+     "occluded": 0.4897959183673469,
+     "tip": [
+      72.39969499664699,
+      -17.49180769996228,
+      38.34103652106672
+     ],
+     "shaft": 55.02159183631215,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 16,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 16,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 16,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 20,
+     "dx": 0,
+     "usable": 1.0,
+     "theta": 53.179448177088126,
+     "alpha": 30.000000000000004,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      58.249609007177284,
+      -6.984034943212218,
+      24.482584747253746
+     ],
+     "shaft": 76.24665680628061,
+     "phase": "A_usable"
+    },
+    {
+     "L": 20,
+     "dx": -8,
+     "usable": 0.2857142857142857,
+     "theta": 61.07984461397971,
+     "alpha": 29.99999999999998,
+     "fov": 1.0,
+     "occluded": 0.7142857142857143,
+     "tip": [
+      69.49035692798114,
+      -17.17877532755378,
+      36.68337593543818
+     ],
+     "shaft": 57.297939352540055,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 20,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 20,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 24,
+     "dx": 0,
+     "usable": 1.0,
+     "theta": 46.76803322192723,
+     "alpha": 30.000000000000004,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      53.87567128878172,
+      -7.878333626630799,
+      27.680425480366527
+     ],
+     "shaft": 75.87221011178706,
+     "phase": "A_usable"
+    },
+    {
+     "L": 24,
+     "dx": -8,
+     "usable": 0.8775510204081632,
+     "theta": 61.95356559208884,
+     "alpha": 29.999999999999964,
+     "fov": 1.0,
+     "occluded": 0.08163265306122448,
+     "tip": [
+      61.71743344741587,
+      -11.13806678353551,
+      31.034084716604333
+     ],
+     "shaft": 68.05451620332653,
+     "phase": "B_partial"
+    },
+    {
+     "L": 24,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": 45.031447828726044,
+     "alpha": 29.999999999999993,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      36.75530108062772,
+      -11.8673400540851,
+      30.167189109688366
+     ],
+     "shaft": 82.2608770668101,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 24,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 28,
+     "dx": 0,
+     "usable": 1.0,
+     "theta": 45.34221861441812,
+     "alpha": 29.999999999999964,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      51.745935118737464,
+      -8.723093902941574,
+      28.364993720221644
+     ],
+     "shaft": 76.0399695021006,
+     "phase": "A_usable"
+    },
+    {
+     "L": 28,
+     "dx": -8,
+     "usable": 1.0,
+     "theta": 57.18991463012785,
+     "alpha": 29.99999999999998,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      57.74033460402818,
+      -11.02175812021155,
+      34.32774257647238
+     ],
+     "shaft": 68.21429346442196,
+     "phase": "A_usable"
+    },
+    {
+     "L": 28,
+     "dx": -16,
+     "usable": 0.4489795918367347,
+     "theta": 65.21758654355658,
+     "alpha": 30.000000000000043,
+     "fov": 1.0,
+     "occluded": 0.4489795918367347,
+     "tip": [
+      56.21408217597705,
+      -10.264191365482592,
+      31.31271521214207
+     ],
+     "shaft": 71.10587419303566,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 28,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": 45.21819948316003,
+     "alpha": 30.000000000000018,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      23.16185628433322,
+      -8.969213431736113,
+      21.017425507723782
+     ],
+     "shaft": 97.68316469900445,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 32,
+     "dx": 0,
+     "usable": 1.0,
+     "theta": 46.339785950392766,
+     "alpha": 30.000000000000004,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      50.4648257777736,
+      -19.825105582319782,
+      36.84711001064164
+     ],
+     "shaft": 65.43399251244135,
+     "phase": "A_usable"
+    },
+    {
+     "L": 32,
+     "dx": -8,
+     "usable": 1.0,
+     "theta": 52.93324825233396,
+     "alpha": 30.000000000000043,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      51.94827837027996,
+      -13.566993324027736,
+      37.52671662180116
+     ],
+     "shaft": 68.06575218957317,
+     "phase": "A_usable"
+    },
+    {
+     "L": 32,
+     "dx": -16,
+     "usable": 0.7959183673469388,
+     "theta": 62.71727239735992,
+     "alpha": 30.00000000000003,
+     "fov": 1.0,
+     "occluded": 0.04081632653061224,
+     "tip": [
+      52.75588999782454,
+      -10.526019242326887,
+      34.79632836274319
+     ],
+     "shaft": 70.94489069402084,
+     "phase": "B_partial"
+    },
+    {
+     "L": 32,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": 48.22066798776384,
+     "alpha": 30.000000000000004,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      23.51736199773255,
+      -8.950558091096845,
+      20.988606437506814
+     ],
+     "shaft": 97.4568425420302,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 36,
+     "dx": 0,
+     "usable": 1.0,
+     "theta": 48.018459545180235,
+     "alpha": 30.000000000000043,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      50.44139542659756,
+      -19.828738251786756,
+      36.85006213787925
+     ],
+     "shaft": 65.44525359261358,
+     "phase": "A_usable"
+    },
+    {
+     "L": 36,
+     "dx": -8,
+     "usable": 1.0,
+     "theta": 51.692031030473224,
+     "alpha": 29.99999999999998,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      48.205510606188014,
+      -16.714451756426044,
+      38.18511314736916
+     ],
+     "shaft": 68.07819636625875,
+     "phase": "A_usable"
+    },
+    {
+     "L": 36,
+     "dx": -16,
+     "usable": 1.0,
+     "theta": 59.37621920775423,
+     "alpha": 30.000000000000004,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      48.662893571732425,
+      -12.240257195857524,
+      37.39580981640547
+     ],
+     "shaft": 70.95838268030256,
+     "phase": "A_usable"
+    },
+    {
+     "L": 36,
+     "dx": -24,
+     "usable": 0.30612244897959184,
+     "theta": 65.45695413720067,
+     "alpha": 30.00000000000003,
+     "fov": 1.0,
+     "occluded": 0.6530612244897959,
+     "tip": [
+      53.61762582199924,
+      -16.396799667533,
+      44.63666584968058
+     ],
+     "shaft": 62.026862282919005,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 40,
+     "dx": 0,
+     "usable": 1.0,
+     "theta": 47.25668234465835,
+     "alpha": 30.000000000000018,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      55.54766233907297,
+      -25.77734160741609,
+      44.65109195649083
+     ],
+     "shaft": 54.86018386616728,
+     "phase": "A_usable"
+    },
+    {
+     "L": 40,
+     "dx": -8,
+     "usable": 1.0,
+     "theta": 49.87441886595254,
+     "alpha": 29.99999999999994,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      52.605836737080324,
+      -24.488910068667007,
+      45.87282967164436
+     ],
+     "shaft": 57.07025140670875,
+     "phase": "A_usable"
+    },
+    {
+     "L": 40,
+     "dx": -16,
+     "usable": 1.0,
+     "theta": 52.32221523886119,
+     "alpha": 29.99999999999994,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      48.27938460651096,
+      -25.09692048061346,
+      46.66376076127715
+     ],
+     "shaft": 59.48684656334854,
+     "phase": "A_usable"
+    },
+    {
+     "L": 40,
+     "dx": -24,
+     "usable": 1.0,
+     "theta": 58.54061492820918,
+     "alpha": 30.00000000000003,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      55.713063610355896,
+      -27.57384325811439,
+      54.349554514066746
+     ],
+     "shaft": 49.87413368206045,
+     "phase": "A_usable"
+    },
+    {
+     "L": 44,
+     "dx": 0,
+     "usable": 1.0,
+     "theta": 49.62227048582289,
+     "alpha": 30.000000000000004,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      55.22236075502765,
+      -25.83965643747556,
+      44.702151798461614
+     ],
+     "shaft": 55.01693893812174,
+     "phase": "A_usable"
+    },
+    {
+     "L": 44,
+     "dx": -8,
+     "usable": 1.0,
+     "theta": 52.34523840969698,
+     "alpha": 30.000000000000043,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      50.89391719428991,
+      -26.6520844441357,
+      45.41571069930092
+     ],
+     "shaft": 57.243245311110385,
+     "phase": "A_usable"
+    },
+    {
+     "L": 44,
+     "dx": -16,
+     "usable": 1.0,
+     "theta": 54.87508655414334,
+     "alpha": 29.99999999999998,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      47.96019672190802,
+      -25.140504106244745,
+      46.72423039207206
+     ],
+     "shaft": 59.674217162909656,
+     "phase": "A_usable"
+    },
+    {
+     "L": 44,
+     "dx": -24,
+     "usable": 1.0,
+     "theta": 57.20117429370221,
+     "alpha": 30.000000000000018,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      43.70080790372946,
+      -25.70471224226319,
+      47.55595441129318
+     ],
+     "shaft": 62.2858952805161,
+     "phase": "A_usable"
+    }
+   ],
+   "n_ok": 17,
+   "meanV": 0.41964285714285715
+  },
+  "P_off58_d70": {
+   "port": "P_off58",
+   "port_xyz": [
+    92.0,
+    -58.0,
+    70.0
+   ],
+   "delta": 70.0,
+   "rows": [
+    {
+     "L": 0,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 0,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 0,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 0,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 4,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 4,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 4,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 4,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 8,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 8,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 8,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 8,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 12,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 12,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 12,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 12,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 16,
+     "dx": 0,
+     "usable": 0.42857142857142855,
+     "theta": 50.90321607097633,
+     "alpha": 69.99999999999999,
+     "fov": 1.0,
+     "occluded": 0.5714285714285714,
+     "tip": [
+      86.23057082731668,
+      -6.818011943595714,
+      57.06965998115847
+     ],
+     "shaft": 53.104386893997514,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 16,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 16,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 16,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 20,
+     "dx": 0,
+     "usable": 1.0,
+     "theta": 54.28036040910448,
+     "alpha": 70.00000000000001,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      72.11307394651844,
+      8.153570077218513,
+      38.91325177191636
+     ],
+     "shaft": 75.75071337759378,
+     "phase": "A_usable"
+    },
+    {
+     "L": 20,
+     "dx": -8,
+     "usable": 0.2857142857142857,
+     "theta": 59.137349526012535,
+     "alpha": 69.99999999999999,
+     "fov": 1.0,
+     "occluded": 0.7142857142857143,
+     "tip": [
+      86.5416575690274,
+      -5.489294082789392,
+      53.53552689696949
+     ],
+     "shaft": 55.30141600879627,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 20,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 20,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 24,
+     "dx": 0,
+     "usable": 1.0,
+     "theta": 47.311956149645134,
+     "alpha": 70.00000000000001,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      76.62656018229552,
+      -7.755447939995556,
+      63.98727320113499
+     ],
+     "shaft": 52.886771002745746,
+     "phase": "A_usable"
+    },
+    {
+     "L": 24,
+     "dx": -8,
+     "usable": 0.9795918367346939,
+     "theta": 62.808574415356176,
+     "alpha": 69.99999999999999,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      87.05429689368285,
+      -5.768798599239365,
+      53.44977536475019
+     ],
+     "shaft": 55.01334669386952,
+     "phase": "A_usable"
+    },
+    {
+     "L": 24,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": 45.34919769399353,
+     "alpha": 70.0,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      35.72904827329427,
+      -49.30209935085859,
+      63.2323141255679
+     ],
+     "shaft": 57.33999525659703,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 24,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 28,
+     "dx": 0,
+     "usable": 1.0,
+     "theta": 44.32493566309276,
+     "alpha": 70.0,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      71.05296434141984,
+      -9.422020952798773,
+      66.7144729115323
+     ],
+     "shaft": 53.00370778956133,
+     "phase": "A_usable"
+    },
+    {
+     "L": 28,
+     "dx": -8,
+     "usable": 1.0,
+     "theta": 59.460131923012526,
+     "alpha": 69.99999999999997,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      82.24400461056769,
+      -5.077712089171524,
+      57.968874666481625
+     ],
+     "shaft": 55.14250611412283,
+     "phase": "A_usable"
+    },
+    {
+     "L": 28,
+     "dx": -16,
+     "usable": 0.2857142857142857,
+     "theta": 65.71240712916249,
+     "alpha": 70.00000000000001,
+     "fov": 1.0,
+     "occluded": 0.42857142857142855,
+     "tip": [
+      82.90360702794658,
+      -3.4953002454750415,
+      54.17466476115993
+     ],
+     "shaft": 57.47997821724195,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 28,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": 44.91412412924889,
+     "alpha": 70.00000000000001,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      6.002321360021497,
+      -21.655750297134542,
+      19.929756627020968
+     ],
+     "shaft": 105.94118410400462,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 32,
+     "dx": 0,
+     "usable": 1.0,
+     "theta": 45.15597348603179,
+     "alpha": 69.99999999999999,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      64.36816111686659,
+      -0.6995893534545717,
+      58.62204313861736
+     ],
+     "shaft": 64.62440315133026,
+     "phase": "A_usable"
+    },
+    {
+     "L": 32,
+     "dx": -8,
+     "usable": 1.0,
+     "theta": 51.911134499786584,
+     "alpha": 70.0,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      64.48827146263594,
+      2.0216207270751414,
+      57.369782998120364
+     ],
+     "shaft": 67.22360108870275,
+     "phase": "A_usable"
+    },
+    {
+     "L": 32,
+     "dx": -16,
+     "usable": 0.5714285714285714,
+     "theta": 60.08819566535094,
+     "alpha": 70.0,
+     "fov": 1.0,
+     "occluded": 0.42857142857142855,
+     "tip": [
+      73.39073732132783,
+      -4.17648253915035,
+      63.2376864852959
+     ],
+     "shaft": 57.34984370836034,
+     "phase": "B_partial"
+    },
+    {
+     "L": 32,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": 44.894827836569526,
+     "alpha": 69.99999999999999,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      44.335527313981565,
+      -22.323289352510987,
+      76.14497588151004
+     ],
+     "shaft": 59.85390854109023,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 36,
+     "dx": 0,
+     "usable": 1.0,
+     "theta": 45.24652333307232,
+     "alpha": 70.0,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      57.49345352637649,
+      5.490567244838352,
+      48.46125794301608
+     ],
+     "shaft": 75.40339042778493,
+     "phase": "A_usable"
+    },
+    {
+     "L": 36,
+     "dx": -8,
+     "usable": 1.0,
+     "theta": 48.68369291856288,
+     "alpha": 70.0,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      58.888795273611265,
+      -0.2857900304268273,
+      60.336503332180904
+     ],
+     "shaft": 67.23589129842601,
+     "phase": "A_usable"
+    },
+    {
+     "L": 36,
+     "dx": -16,
+     "usable": 1.0,
+     "theta": 60.07658190250825,
+     "alpha": 69.99999999999999,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      55.473706870957656,
+      10.761622862321031,
+      45.067813360051446
+     ],
+     "shaft": 81.75539614641976,
+     "phase": "A_usable"
+    },
+    {
+     "L": 36,
+     "dx": -24,
+     "usable": 0.2857142857142857,
+     "theta": 63.79217855223812,
+     "alpha": 69.99999999999999,
+     "fov": 1.0,
+     "occluded": 0.7142857142857143,
+     "tip": [
+      69.45211478657339,
+      -2.8072387360141358,
+      64.59283477215914
+     ],
+     "shaft": 59.86556154703948,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 40,
+     "dx": 0,
+     "usable": 1.0,
+     "theta": 45.33748802634243,
+     "alpha": 70.00000000000003,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      71.17460804338532,
+      -9.43272833024769,
+      66.67167540034627
+     ],
+     "shaft": 52.94860311878696,
+     "phase": "A_usable"
+    },
+    {
+     "L": 40,
+     "dx": -8,
+     "usable": 1.0,
+     "theta": 43.89814207229694,
+     "alpha": 70.0,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      58.771630185441104,
+      -0.27661471323336173,
+      60.37536819332101
+     ],
+     "shaft": 67.29596798406078,
+     "phase": "A_usable"
+    },
+    {
+     "L": 40,
+     "dx": -16,
+     "usable": 1.0,
+     "theta": 48.80709739258309,
+     "alpha": 70.0,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      50.075391837440215,
+      9.012419022743664,
+      48.83315432212486
+     ],
+     "shaft": 81.83136580074253,
+     "phase": "A_usable"
+    },
+    {
+     "L": 40,
+     "dx": -24,
+     "usable": 1.0,
+     "theta": 56.30248254880851,
+     "alpha": 69.99999999999999,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      49.363711068561955,
+      12.154891003894049,
+      46.44731492179331
+     ],
+     "shaft": 85.4066205865008,
+     "phase": "A_usable"
+    },
+    {
+     "L": 44,
+     "dx": 0,
+     "usable": 1.0,
+     "theta": 45.392668394228615,
+     "alpha": 70.0,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      63.805551921639896,
+      -0.6579406265262567,
+      58.78865690907846
+     ],
+     "shaft": 64.87474770306768,
+     "phase": "A_usable"
+    },
+    {
+     "L": 44,
+     "dx": -8,
+     "usable": 1.0,
+     "theta": 44.25735686087591,
+     "alpha": 70.0,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      50.46913631451124,
+      5.9223633138557945,
+      50.254188569162
+     ],
+     "shaft": 78.74502040861657,
+     "phase": "A_usable"
+    },
+    {
+     "L": 44,
+     "dx": -16,
+     "usable": 1.0,
+     "theta": 48.11998193957823,
+     "alpha": 70.00000000000003,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      57.18252247551351,
+      -12.184343518141649,
+      72.41673835371205
+     ],
+     "shaft": 57.59489338736616,
+     "phase": "A_usable"
+    },
+    {
+     "L": 44,
+     "dx": -24,
+     "usable": 1.0,
+     "theta": 57.499594654085975,
+     "alpha": 70.00000000000003,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      63.79359291104349,
+      -4.927461851052089,
+      68.74067989712992
+     ],
+     "shaft": 60.11556864540965,
+     "phase": "A_usable"
+    }
+   ],
+   "n_ok": 18,
+   "meanV": 0.413265306122449
+  },
+  "P_high_d00": {
+   "port": "P_high",
+   "port_xyz": [
+    85.0,
+    -20.0,
+    90.0
+   ],
+   "delta": 0.0,
+   "rows": [
+    {
+     "L": 0,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 0,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 0,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 0,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 4,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 4,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 4,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 4,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 8,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 8,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 8,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 8,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 12,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 12,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 12,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 12,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 16,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": 39.72587529891931,
+     "alpha": 0.0,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      60.400905635728336,
+      -9.601665501182104,
+      42.89554562658239
+     ],
+     "shaft": 54.148595787047235,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 16,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 16,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 16,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 20,
+     "dx": 0,
+     "usable": 0.2857142857142857,
+     "theta": 41.64625838472888,
+     "alpha": 0.0,
+     "fov": 1.0,
+     "occluded": 0.7142857142857143,
+     "tip": [
+      60.295747536202754,
+      -9.594544164886928,
+      42.863313581292516
+     ],
+     "shaft": 54.22583155164228,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 20,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": 45.181272988148045,
+     "alpha": 0.0,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      55.17839360691632,
+      -9.250233446058639,
+      41.30358696852442
+     ],
+     "shaft": 58.10530381092857,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 20,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 20,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 24,
+     "dx": 0,
+     "usable": 0.8571428571428571,
+     "theta": 44.847952711214305,
+     "alpha": 0.0,
+     "fov": 1.0,
+     "occluded": 0.14285714285714285,
+     "tip": [
+      60.929842264107435,
+      -9.637449758433043,
+      43.057655998639284
+     ],
+     "shaft": 53.76186939906233,
+     "phase": "B_partial"
+    },
+    {
+     "L": 24,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": 48.45273444746912,
+     "alpha": 0.0,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      55.853105367754964,
+      -9.295259100352112,
+      41.50753260128743
+     ],
+     "shaft": 57.58170142369006,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 24,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": 51.82156700160554,
+     "alpha": 8.537736462515939e-07,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      50.46495676023656,
+      -8.94100900641861,
+      39.90277996952348
+     ],
+     "shaft": 61.84417473093503,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 24,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 28,
+     "dx": 0,
+     "usable": 1.0,
+     "theta": 46.24086980363704,
+     "alpha": 8.537736462515939e-07,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      60.6452913818228,
+      -9.618203592162791,
+      42.97045016992196
+     ],
+     "shaft": 53.96954776306625,
+     "phase": "A_usable"
+    },
+    {
+     "L": 28,
+     "dx": -8,
+     "usable": 0.2857142857142857,
+     "theta": 49.84388299004832,
+     "alpha": 0.0,
+     "fov": 1.0,
+     "occluded": 0.7142857142857143,
+     "tip": [
+      55.55027013685623,
+      -9.27503747360091,
+      41.41590725279087
+     ],
+     "shaft": 57.81630806506262,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 28,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": 53.20790488763088,
+     "alpha": 0.0,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      50.144577241930044,
+      -8.920383823938803,
+      39.80932580638416
+     ],
+     "shaft": 62.10283541242149,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 28,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": 56.32981549943589,
+     "alpha": 1.2074182697257333e-06,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      44.445695721351804,
+      -8.56306071980679,
+      38.190651728116855
+     ],
+     "shaft": 66.78071386247149,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 32,
+     "dx": 0,
+     "usable": 1.0,
+     "theta": 49.653272070004384,
+     "alpha": 8.537736462515939e-07,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      60.909817374366185,
+      -9.636096770319474,
+      43.05151966993822
+     ],
+     "shaft": 53.776455762654805,
+     "phase": "A_usable"
+    },
+    {
+     "L": 32,
+     "dx": -8,
+     "usable": 1.0,
+     "theta": 53.30082610642528,
+     "alpha": 0.0,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      55.83179071543768,
+      -9.293836191431673,
+      41.501079290520984
+     ],
+     "shaft": 57.598191693387896,
+     "phase": "A_usable"
+    },
+    {
+     "L": 32,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": 56.7031778379004,
+     "alpha": 0.0,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      50.44240338131635,
+      -8.939556715500414,
+      39.896193309004914
+     ],
+     "shaft": 61.862366060779564,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 32,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": 59.85837278767197,
+     "alpha": 0.0,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      44.758700394922755,
+      -8.582186789483593,
+      38.277307588989025
+     ],
+     "shaft": 66.52041463084761,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 36,
+     "dx": 0,
+     "usable": 1.0,
+     "theta": 51.73047405384772,
+     "alpha": 0.0,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      60.88764363291429,
+      -9.634596539580915,
+      43.04472449258482
+     ],
+     "shaft": 53.79261302862941,
+     "phase": "A_usable"
+    },
+    {
+     "L": 36,
+     "dx": -8,
+     "usable": 1.0,
+     "theta": 55.392968285253055,
+     "alpha": 8.537736462515939e-07,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      55.80818934220856,
+      -9.292258712159356,
+      41.49393420597697
+     ],
+     "shaft": 57.61645556420287,
+     "phase": "A_usable"
+    },
+    {
+     "L": 36,
+     "dx": -16,
+     "usable": 1.0,
+     "theta": 58.80702082526803,
+     "alpha": 0.0,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      50.41743107933348,
+      -8.937946822485012,
+      39.8889014198688
+     ],
+     "shaft": 61.88251202530846,
+     "phase": "A_usable"
+    },
+    {
+     "L": 36,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": 61.971488483650866,
+     "alpha": 8.537736462515939e-07,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      44.73245110616682,
+      -8.580580055823194,
+      38.270030041646415
+     ],
+     "shaft": 66.54223048313659,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 40,
+     "dx": 0,
+     "usable": 1.0,
+     "theta": 47.17165913392229,
+     "alpha": 0.0,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      60.77928921741617,
+      -9.627265703655114,
+      43.01151776104002
+     ],
+     "shaft": 53.8716429183035,
+     "phase": "A_usable"
+    },
+    {
+     "L": 40,
+     "dx": -8,
+     "usable": 1.0,
+     "theta": 50.79065938889024,
+     "alpha": 0.0,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      55.69286670986174,
+      -9.284553917328235,
+      41.45903350521778
+     ],
+     "shaft": 57.705755992657664,
+     "phase": "A_usable"
+    },
+    {
+     "L": 40,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 40,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 44,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 44,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 44,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 44,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    }
+   ],
+   "n_ok": 8,
+   "meanV": 0.19642857142857142
+  },
+  "P_high_d30": {
+   "port": "P_high",
+   "port_xyz": [
+    85.0,
+    -20.0,
+    90.0
+   ],
+   "delta": 30.0,
+   "rows": [
+    {
+     "L": 0,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 0,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 0,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 0,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 4,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 4,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 4,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 4,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 8,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 8,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 8,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 8,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 12,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 12,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 12,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 12,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 16,
+     "dx": 0,
+     "usable": 0.42857142857142855,
+     "theta": 49.70920684232564,
+     "alpha": 29.99999999999998,
+     "fov": 1.0,
+     "occluded": 0.5714285714285714,
+     "tip": [
+      71.63828239612018,
+      -1.232697073878884,
+      41.259062600387374
+     ],
+     "shaft": 53.911280220744,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 16,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 16,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 16,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 20,
+     "dx": 0,
+     "usable": 1.0,
+     "theta": 53.843182608708055,
+     "alpha": 30.00000000000003,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      58.85055377666113,
+      2.9297943018026897,
+      23.88737770274464
+     ],
+     "shaft": 74.70239508563176,
+     "phase": "A_usable"
+    },
+    {
+     "L": 20,
+     "dx": -8,
+     "usable": 0.2857142857142857,
+     "theta": 59.6880720398453,
+     "alpha": 30.00000000000003,
+     "fov": 1.0,
+     "occluded": 0.7142857142857143,
+     "tip": [
+      69.6684016247406,
+      -9.207826107634123,
+      37.27497655694857
+     ],
+     "shaft": 55.95942300572481,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 20,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 20,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 24,
+     "dx": 0,
+     "usable": 1.0,
+     "theta": 44.99752029016433,
+     "alpha": 29.99999999999998,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      53.245003380018034,
+      5.573456119752971,
+      27.80278040359112
+     ],
+     "shaft": 74.3698567550584,
+     "phase": "A_usable"
+    },
+    {
+     "L": 24,
+     "dx": -8,
+     "usable": 0.8571428571428571,
+     "theta": 60.56234479212453,
+     "alpha": 30.000000000000068,
+     "fov": 1.0,
+     "occluded": 0.14285714285714285,
+     "tip": [
+      61.67111406848774,
+      1.321676976771402,
+      31.502513044066916
+     ],
+     "shaft": 66.48914804738331,
+     "phase": "B_partial"
+    },
+    {
+     "L": 24,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": 44.83285147993576,
+     "alpha": 30.000000000000043,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      49.8420732014597,
+      3.311249628994266,
+      50.34758177727402
+     ],
+     "shaft": 57.8948050082801,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 24,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 28,
+     "dx": 0,
+     "usable": 1.0,
+     "theta": 45.41149052904452,
+     "alpha": 30.000000000000004,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      62.854711323237424,
+      3.6688300431579837,
+      47.03706038981435
+     ],
+     "shaft": 53.818598143555405,
+     "phase": "A_usable"
+    },
+    {
+     "L": 28,
+     "dx": -8,
+     "usable": 1.0,
+     "theta": 55.73374811485092,
+     "alpha": 30.000000000000053,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      64.38923264333624,
+      2.64515673503856,
+      43.340274063668254
+     ],
+     "shaft": 55.80982779975735,
+     "phase": "A_usable"
+    },
+    {
+     "L": 28,
+     "dx": -16,
+     "usable": 0.4897959183673469,
+     "theta": 64.61852112183087,
+     "alpha": 30.000000000000043,
+     "fov": 1.0,
+     "occluded": 0.5102040816326531,
+     "tip": [
+      64.46189326746727,
+      -1.3990334710627148,
+      39.01451221569741
+     ],
+     "shaft": 58.02869762945589,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 28,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": 44.918299334380016,
+     "alpha": 30.000000000000068,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      46.626678894524915,
+      -6.47074344463458,
+      63.494609164439005
+     ],
+     "shaft": 48.56015134810268,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 32,
+     "dx": 0,
+     "usable": 1.0,
+     "theta": 45.664540873592394,
+     "alpha": 29.99999999999998,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      49.849487373708854,
+      -19.173848311075353,
+      36.35895181624726
+     ],
+     "shaft": 64.13737689332055,
+     "phase": "A_usable"
+    },
+    {
+     "L": 32,
+     "dx": -8,
+     "usable": 1.0,
+     "theta": 51.93823637083191,
+     "alpha": 30.000000000000053,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      58.52602896457502,
+      4.146987984762781,
+      47.35965525308043
+     ],
+     "shaft": 55.696922457681175,
+     "phase": "A_usable"
+    },
+    {
+     "L": 32,
+     "dx": -16,
+     "usable": 0.8571428571428571,
+     "theta": 62.299915704012875,
+     "alpha": 29.999999999999993,
+     "fov": 1.0,
+     "occluded": 0.14285714285714285,
+     "tip": [
+      60.26206881970162,
+      3.4141227737660276,
+      43.17359199066513
+     ],
+     "shaft": 57.9042215335192,
+     "phase": "B_partial"
+    },
+    {
+     "L": 32,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": 44.994340295490424,
+     "alpha": 30.000000000000018,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      37.515992477655445,
+      -9.344972762456095,
+      54.36732549519933
+     ],
+     "shaft": 60.31540489941146,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 36,
+     "dx": 0,
+     "usable": 1.0,
+     "theta": 45.24598951627234,
+     "alpha": 30.000000000000043,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      52.7630671560537,
+      -20.365184020617317,
+      47.02048856220815
+     ],
+     "shaft": 53.72700998553054,
+     "phase": "A_usable"
+    },
+    {
+     "L": 36,
+     "dx": -8,
+     "usable": 1.0,
+     "theta": 46.719964939387324,
+     "alpha": 29.999999999999993,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      52.19957125291488,
+      1.9028305794216152,
+      50.66047441769761
+     ],
+     "shaft": 55.70637653288965,
+     "phase": "A_usable"
+    },
+    {
+     "L": 36,
+     "dx": -16,
+     "usable": 1.0,
+     "theta": 56.87601868544591,
+     "alpha": 29.99999999999998,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      47.52551133654063,
+      6.170914407454782,
+      38.11473677888811
+     ],
+     "shaft": 69.14719517835944,
+     "phase": "A_usable"
+    },
+    {
+     "L": 36,
+     "dx": -24,
+     "usable": 0.42857142857142855,
+     "theta": 64.81702132831961,
+     "alpha": 29.999999999999993,
+     "fov": 1.0,
+     "occluded": 0.5714285714285714,
+     "tip": [
+      53.997541031034885,
+      5.021350544541294,
+      44.70000000000001
+     ],
+     "shaft": 60.32669761552659,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 40,
+     "dx": 0,
+     "usable": 1.0,
+     "theta": 43.85854398027696,
+     "alpha": 30.000000000000018,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      54.316843936738934,
+      -21.76829622079278,
+      45.88190663992692
+     ],
+     "shaft": 53.76791886669066,
+     "phase": "A_usable"
+    },
+    {
+     "L": 40,
+     "dx": -8,
+     "usable": 1.0,
+     "theta": 45.1862540579629,
+     "alpha": 30.000000000000043,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      49.09433163710222,
+      -21.309487648903684,
+      47.36878100489084
+     ],
+     "shaft": 55.75260183612946,
+     "phase": "A_usable"
+    },
+    {
+     "L": 40,
+     "dx": -16,
+     "usable": 1.0,
+     "theta": 48.377438174631735,
+     "alpha": 29.999999999999954,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      56.424058553556705,
+      0.6849422821948197,
+      59.606185392440274
+     ],
+     "shaft": 46.56431287119995,
+     "phase": "A_usable"
+    },
+    {
+     "L": 40,
+     "dx": -24,
+     "usable": 1.0,
+     "theta": 57.27906576215876,
+     "alpha": 29.99999999999994,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      59.112660942574756,
+      2.663578544181534,
+      55.80974246128367
+     ],
+     "shaft": 48.50531750711595,
+     "phase": "A_usable"
+    },
+    {
+     "L": 44,
+     "dx": 0,
+     "usable": 1.0,
+     "theta": 44.32034767537609,
+     "alpha": 30.000000000000053,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      58.32865140605462,
+      2.882826291740658,
+      49.12218817380308
+     ],
+     "shaft": 53.90714307599406,
+     "phase": "A_usable"
+    },
+    {
+     "L": 44,
+     "dx": -8,
+     "usable": 1.0,
+     "theta": 44.98677653244579,
+     "alpha": 30.000000000000043,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      51.77174926058289,
+      1.9095071724930563,
+      50.734847804353706
+     ],
+     "shaft": 55.90970692724445,
+     "phase": "A_usable"
+    },
+    {
+     "L": 44,
+     "dx": -16,
+     "usable": 1.0,
+     "theta": 47.932734429809905,
+     "alpha": 29.999999999999993,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      47.39998364188476,
+      2.0243510707578767,
+      51.51266689964488
+     ],
+     "shaft": 58.138696918629144,
+     "phase": "A_usable"
+    },
+    {
+     "L": 44,
+     "dx": -24,
+     "usable": 1.0,
+     "theta": 55.382302176676106,
+     "alpha": 30.000000000000043,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      47.175412828894096,
+      4.71084154368856,
+      49.66027711707271
+     ],
+     "shaft": 60.56912024070716,
+     "phase": "A_usable"
+    }
+   ],
+   "n_ok": 17,
+   "meanV": 0.42389455782312924
+  },
+  "P_high_d70": {
+   "port": "P_high",
+   "port_xyz": [
+    85.0,
+    -20.0,
+    90.0
+   ],
+   "delta": 70.0,
+   "rows": [
+    {
+     "L": 0,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 0,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 0,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 0,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 4,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 4,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 4,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 4,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 8,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 8,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 8,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 8,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 12,
+     "dx": 0,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 12,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 12,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 12,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 16,
+     "dx": 0,
+     "usable": 0.42857142857142855,
+     "theta": 53.390634707786724,
+     "alpha": 69.99999999999999,
+     "fov": 1.0,
+     "occluded": 0.46938775510204084,
+     "tip": [
+      85.62806423568384,
+      16.95981076871402,
+      53.380518645627255
+     ],
+     "shaft": 52.03276363414255,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 16,
+     "dx": -8,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 16,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 16,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 20,
+     "dx": 0,
+     "usable": 1.0,
+     "theta": 58.74001877689678,
+     "alpha": 69.99999999999997,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      89.62650726331599,
+      13.578386673542568,
+      50.47136551529353
+     ],
+     "shaft": 52.071350714965924,
+     "phase": "A_usable"
+    },
+    {
+     "L": 20,
+     "dx": -8,
+     "usable": 0.2857142857142857,
+     "theta": 61.43493656034058,
+     "alpha": 70.00000000000003,
+     "fov": 1.0,
+     "occluded": 0.7142857142857143,
+     "tip": [
+      85.6616608252317,
+      15.860434651425493,
+      49.61904146540992
+     ],
+     "shaft": 54.00953971854498,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 20,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 20,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 24,
+     "dx": 0,
+     "usable": 1.0,
+     "theta": 50.81503247667337,
+     "alpha": 70.0,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      76.42921719115203,
+      20.881506813378667,
+      59.2984770627109
+     ],
+     "shaft": 51.83955466588866,
+     "phase": "A_usable"
+    },
+    {
+     "L": 24,
+     "dx": -8,
+     "usable": 0.7142857142857143,
+     "theta": 61.25157996406741,
+     "alpha": 70.0,
+     "fov": 1.0,
+     "occluded": 0.2857142857142857,
+     "tip": [
+      81.92915330086853,
+      18.859007497963695,
+      52.9947398372056
+     ],
+     "shaft": 53.747947336549174,
+     "phase": "B_partial"
+    },
+    {
+     "L": 24,
+     "dx": -16,
+     "usable": 0.0,
+     "theta": 45.11016036319011,
+     "alpha": 70.0,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      32.218540797955825,
+      -41.73420829340895,
+      52.55273687489346
+     ],
+     "shaft": 68.26826320626081,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 24,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": null,
+     "alpha": null,
+     "fov": 0.0,
+     "occluded": 1.0,
+     "tip": null,
+     "shaft": null,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 28,
+     "dx": 0,
+     "usable": 1.0,
+     "theta": 47.71190032360379,
+     "alpha": 70.0,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      70.85857024477758,
+      21.5325046790523,
+      62.1939110998524
+     ],
+     "shaft": 51.94331102615911,
+     "phase": "A_usable"
+    },
+    {
+     "L": 28,
+     "dx": -8,
+     "usable": 1.0,
+     "theta": 58.584872065897734,
+     "alpha": 70.00000000000001,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      76.94383340108944,
+      21.29242697657582,
+      56.36239004994994
+     ],
+     "shaft": 53.86515709655877,
+     "phase": "A_usable"
+    },
+    {
+     "L": 28,
+     "dx": -16,
+     "usable": 0.40816326530612246,
+     "theta": 65.04943929274677,
+     "alpha": 70.0,
+     "fov": 1.0,
+     "occluded": 0.5714285714285714,
+     "tip": [
+      77.832573110151,
+      21.00451710381173,
+      52.52988816697817
+     ],
+     "shaft": 56.00671131138912,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 28,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": 44.8990147264041,
+     "alpha": 70.0,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      9.126948917646189,
+      -21.030251615854258,
+      20.306417732935884
+     ],
+     "shaft": 103.02900906130019,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 32,
+     "dx": 0,
+     "usable": 1.0,
+     "theta": 46.501957634225384,
+     "alpha": 70.00000000000003,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      65.70222492192966,
+      21.00896079010955,
+      64.82151631839524
+     ],
+     "shaft": 51.8468420306712,
+     "phase": "A_usable"
+    },
+    {
+     "L": 32,
+     "dx": -8,
+     "usable": 1.0,
+     "theta": 57.71686395016481,
+     "alpha": 69.99999999999999,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      72.03829406251984,
+      22.491866118006303,
+      59.73181513553588
+     ],
+     "shaft": 53.7561858951103,
+     "phase": "A_usable"
+    },
+    {
+     "L": 32,
+     "dx": -16,
+     "usable": 0.6122448979591837,
+     "theta": 64.37997022551032,
+     "alpha": 70.00000000000003,
+     "fov": 1.0,
+     "occluded": 0.10204081632653061,
+     "tip": [
+      73.19856476135257,
+      23.041216441753924,
+      56.36239004994994
+     ],
+     "shaft": 55.88657253428237,
+     "phase": "B_partial"
+    },
+    {
+     "L": 32,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": 45.05493690451538,
+     "alpha": 70.00000000000003,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      24.854916283535637,
+      -39.658204686400495,
+      57.52623569340161
+     ],
+     "shaft": 71.12258062664365,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 36,
+     "dx": 0,
+     "usable": 1.0,
+     "theta": 44.87338076165263,
+     "alpha": 70.0,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      48.36036662412085,
+      24.68249811779752,
+      43.919570749581794
+     ],
+     "shaft": 73.90801263644298,
+     "phase": "A_usable"
+    },
+    {
+     "L": 36,
+     "dx": -8,
+     "usable": 1.0,
+     "theta": 55.19434436671132,
+     "alpha": 70.00000000000003,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      66.67290584927478,
+      22.731414335576055,
+      63.002732229378076
+     ],
+     "shaft": 53.765310546921256,
+     "phase": "A_usable"
+    },
+    {
+     "L": 36,
+     "dx": -16,
+     "usable": 1.0,
+     "theta": 61.98166625120694,
+     "alpha": 70.00000000000001,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      67.99882421971738,
+      24.11068109524754,
+      60.173134304165494
+     ],
+     "shaft": 55.89663748237498,
+     "phase": "A_usable"
+    },
+    {
+     "L": 36,
+     "dx": -24,
+     "usable": 0.0,
+     "theta": 44.90270555075182,
+     "alpha": 70.0,
+     "fov": 1.0,
+     "occluded": 1.0,
+     "tip": [
+      11.651331983180672,
+      -29.394076806241504,
+      32.61754896438589
+     ],
+     "shaft": 93.6003283420405,
+     "phase": "C_blocked"
+    },
+    {
+     "L": 40,
+     "dx": 0,
+     "usable": 1.0,
+     "theta": 45.50940278026177,
+     "alpha": 70.00000000000001,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      59.4689729373979,
+      25.194195075751725,
+      53.59318396595879
+     ],
+     "shaft": 63.40193108378437,
+     "phase": "A_usable"
+    },
+    {
+     "L": 40,
+     "dx": -8,
+     "usable": 1.0,
+     "theta": 46.127637431523695,
+     "alpha": 70.0,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      61.17574500519507,
+      21.91164381262101,
+      66.09755177114266
+     ],
+     "shaft": 53.80992514830982,
+     "phase": "A_usable"
+    },
+    {
+     "L": 40,
+     "dx": -16,
+     "usable": 1.0,
+     "theta": 52.92220525005649,
+     "alpha": 70.0,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      62.54179843081698,
+      24.087308811316586,
+      63.8872647940204
+     ],
+     "shaft": 55.94583591192515,
+     "phase": "A_usable"
+    },
+    {
+     "L": 40,
+     "dx": -24,
+     "usable": 1.0,
+     "theta": 59.6938974485933,
+     "alpha": 70.0,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      64.14310740075729,
+      25.810138401304492,
+      60.627644080495415
+     ],
+     "shaft": 58.2779035441828,
+     "phase": "A_usable"
+    },
+    {
+     "L": 44,
+     "dx": 0,
+     "usable": 1.0,
+     "theta": 46.07236821762613,
+     "alpha": 70.0,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      49.242791727130324,
+      -42.10391464531414,
+      59.343320648332
+     ],
+     "shaft": 52.02877064651537,
+     "phase": "A_usable"
+    },
+    {
+     "L": 44,
+     "dx": -8,
+     "usable": 1.0,
+     "theta": 44.220202917563974,
+     "alpha": 70.0,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      41.33427332660288,
+      25.20692680228141,
+      45.67309054120679
+     ],
+     "shaft": 76.91057676932806,
+     "phase": "A_usable"
+    },
+    {
+     "L": 44,
+     "dx": -16,
+     "usable": 1.0,
+     "theta": 51.00843211785316,
+     "alpha": 70.0,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      56.85672913296041,
+      22.99375057781914,
+      67.45784477485009
+     ],
+     "shaft": 56.11287772016364,
+     "phase": "A_usable"
+    },
+    {
+     "L": 44,
+     "dx": -24,
+     "usable": 1.0,
+     "theta": 57.834888083826044,
+     "alpha": 70.0,
+     "fov": 1.0,
+     "occluded": 0.0,
+     "tip": [
+      58.48361806764177,
+      25.61471207711161,
+      64.82880467263772
+     ],
+     "shaft": 58.458613932154684,
+     "phase": "A_usable"
+    }
+   ],
+   "n_ok": 17,
+   "meanV": 0.405187074829932
+  }
+ }
+}

@@ -1,0 +1,263 @@
+﻿# -*- coding: utf-8 -*-
+"""V6 figure 1: scene definition -- what every angle and pose actually is."""
+import json, os, sys
+import numpy as np
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+import matplotlib.gridspec as gridspec
+from matplotlib.patches import Arc, Wedge
+
+HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
+import scene_v6 as s6
+import figstyle_v4 as F
+
+RES = os.path.join(HERE, "results")
+g = json.load(open(os.path.join(RES, "e60_v6_grid.json"), encoding="utf-8"))
+PORT_NAME, DELTA, KAPPA, PSI, RHO = "U_mid", 30.0, 1.0, 80.0, 16.0
+row = next(r for r in g["rows"] if r["port"] == PORT_NAME and r["delta"] == DELTA
+           and r["kappa"] == KAPPA and r["psi"] == PSI and r["rho"] == RHO)
+PORT = np.array(g["ports"][PORT_NAME]["pos"], float)
+TIP = np.array(row["tip"], float); ROLL = float(row["roll"])
+U = np.array(row["shaft"], float); N = np.array(row["axis"], float)
+pos, nrm, T, TN = s6.target_patch(PSI, RHO, lam=KAPPA)
+CURVE_X, CURVE_Z = s6.curve(PSI, RHO, 481)[:2]
+GP = s6.grasp_point(PSI, RHO)
+PR = s6.P_R.copy()
+THETA, ALPHA, BETA = float(row["theta"]), float(row["alpha"]), float(row["beta"])
+V = float(row["V"])
+fig = plt.figure(figsize=(16.2, 9.6))
+gs = gridspec.GridSpec(2, 3, figure=fig, height_ratios=[1.18, 1.0],
+                       left=0.045, right=0.985, top=0.915, bottom=0.085,
+                       hspace=0.22, wspace=0.20)
+ax3 = fig.add_subplot(gs[0, 0:2], projection="3d")
+axxz = fig.add_subplot(gs[0, 2])
+axf = fig.add_subplot(gs[1, 0])
+axd = fig.add_subplot(gs[1, 1])
+axn = fig.add_subplot(gs[1, 2])
+# ---------------------------------------------------------------- (a) 3-D
+Q = s6.fold(PSI, RHO).reshape(17, 15, 3)
+ax3.plot_surface(Q[:, :, 0], Q[:, :, 1], Q[:, :, 2], color="#e6bd62",
+                 alpha=0.38, linewidth=0.05, edgecolor="#b58a2d", shade=True,
+                 rstride=1, cstride=1)
+F.cyl(ax3, PORT, TIP, 1.9, F.NAVY, 0.95)
+ax3.scatter([PORT[0]], [PORT[1]], [PORT[2]], marker="s", s=75, color=F.TEAL,
+            depthshade=False, zorder=50)
+F.txt3(ax3, PORT[0] + 3, PORT[1] - 10, PORT[2] + 7, "端口 P（RCM）", size=7.6,
+       color=F.TEAL, weight="bold")
+ax3.scatter([TIP[0]], [TIP[1]], [TIP[2]], color=F.INK, s=30, depthshade=False, zorder=50)
+F.txt3(ax3, TIP[0] - 10, TIP[1] + 5, TIP[2] - 7, "镜尖 C", size=7.4, color=F.INK)
+F.cone(ax3, TIP, N, 52, s6.FOV_HALF, color=F.NAVY, alpha=0.10)
+ax3.plot([TIP[0], TIP[0] + 42 * N[0]], [TIP[1], TIP[1] + 42 * N[1]],
+         [TIP[2], TIP[2] + 42 * N[2]], color=F.RED, lw=2.4)
+F.txt3(ax3, TIP[0] + 42 * N[0], TIP[1] + 42 * N[1], TIP[2] + 42 * N[2] + 2,
+       "光轴 n（相对镜杆向下 δ）", size=7.2, color=F.RED, weight="bold")
+ax3.plot([TIP[0], T[0]], [TIP[1], T[1]], [TIP[2], T[2]], color=F.RED, lw=1.1, ls=":")
+ax3.scatter([T[0]], [T[1]], [T[2]], marker="*", s=260, color=F.RED,
+            edgecolors="white", linewidths=1.0, depthshade=False, zorder=60)
+ax3.plot([T[0], T[0] + 24 * TN[0]], [T[1], T[1] + 24 * TN[1]],
+         [T[2], T[2] + 24 * TN[2]], color=F.INK, lw=1.8, ls="-.")
+F.txt3(ax3, T[0] + 24 * TN[0], T[1] + 24 * TN[1], T[2] + 24 * TN[2] + 3,
+       "目标法向 n_O", size=7.2, color=F.INK, weight="bold")
+ax3.scatter(pos[:, 0], pos[:, 1], pos[:, 2], s=7, color=F.GREEN, depthshade=False)
+F.cyl(ax3, PR, GP, 1.2, F.ORANGE, 0.92)
+ax3.scatter([PR[0]], [PR[1]], [PR[2]], marker="o", s=45, color=F.ORANGE,
+            depthshade=False, zorder=50)
+ax3.scatter([GP[0]], [GP[1]], [GP[2]], marker="o", s=36, facecolor="white",
+            edgecolor=F.ORANGE, linewidths=1.4, depthshade=False, zorder=50)
+F.txt3(ax3, PR[0] + 3, PR[1] + 3, PR[2] + 8, "牵拉支点 P_r", size=7.2,
+       color=F.ORANGE, weight="bold")
+F.txt3(ax3, GP[0] + 2, GP[1] - 8, GP[2] + 3, "夹持点 G", size=6.8, color=F.ORANGE)
+F.style3d(ax3, (-12, 232), (-45, 82), (-8, 128), (1.25, 0.82, 0.9), elev=22, azim=-64)
+ax3.set_title("(a) 真实平进硬镜 + 圆弧后翻牵拉的 3-D 位姿", fontproperties=F.FONT_B,
+              fontsize=10.2, pad=2)
+ax3.text2D(0.012, 0.965,
+           "β=%.1f°  δ=%.0f°  roll=%.1f°  α=%.1f°  θ=%.1f°  ψ=%.0f°  ρ=%.0f mm  V=%.3f"
+           % (BETA, DELTA, ROLL, ALPHA, THETA, PSI, RHO, V),
+           transform=ax3.transAxes, fontsize=6.9, fontproperties=F.FONT,
+           color="#374151", va="top",
+           bbox=dict(boxstyle="round,pad=0.25", fc="white", ec="#d1d5db", alpha=0.94))
+# ---------------------------------------------------------------- (b) x-z
+XL, YL = (-8, 128), (-6, 76)
+axxz.fill_between([XL[0], 62], -3.0, 0.0, color="#eadfc4", alpha=0.55, zorder=0)
+axxz.plot([XL[0], 62], [0, 0], color="#8d6e63", lw=2.0, zorder=2)
+axxz.plot(CURVE_X, CURVE_Z, color="#c9971e", lw=2.6, zorder=7)
+axxz.fill_between(CURVE_X, 0, CURVE_Z, color="#f0cf7a", alpha=0.20, zorder=1)
+axxz.scatter(pos[:, 0], pos[:, 2], s=20, color=F.GREEN, edgecolors="white",
+             linewidths=0.35, zorder=12)
+axxz.scatter([T[0]], [T[2]], marker="*", s=210, color=F.RED, zorder=14)
+axxz.plot([T[0], T[0] + 20 * TN[0]], [T[2], T[2] + 20 * TN[2]], color=F.INK,
+          lw=1.4, ls="-.", zorder=10)
+axxz.text(T[0] + 20 * TN[0], T[2] + 20 * TN[2] + 1.5, "n_O", fontsize=7,
+          fontproperties=F.FONT_B, color=F.INK)
+ang = np.degrees(np.arctan2(N[2], N[0]))
+axxz.add_patch(Wedge((TIP[0], TIP[2]), 68, ang - s6.FOV_HALF, ang + s6.FOV_HALF,
+                     color=F.NAVY, alpha=0.08, zorder=1))
+for sgn in (-1, 1):
+    a = np.deg2rad(ang + sgn * s6.FOV_HALF)
+    axxz.plot([TIP[0], TIP[0] + 68 * np.cos(a)], [TIP[2], TIP[2] + 68 * np.sin(a)],
+              color=F.NAVY, lw=0.8, ls=(0, (4, 3)), alpha=0.7, zorder=3)
+axxz.plot([TIP[0], TIP[0] + 44 * N[0]], [TIP[2], TIP[2] + 44 * N[2]],
+          color=F.RED, lw=1.9, zorder=8)
+axxz.plot([TIP[0], T[0]], [TIP[2], T[2]], color=F.RED, lw=1.05, ls=":", zorder=8)
+den = PORT[0] - TIP[0]
+tt = (XL[1] - TIP[0]) / den if abs(den) > 1e-9 else 0.0
+edge = TIP + tt * (PORT - TIP)
+axxz.plot([TIP[0], edge[0]], [TIP[2], edge[2]], color=F.NAVY, lw=3.4,
+          solid_capstyle="round", zorder=7)
+axxz.scatter([TIP[0]], [TIP[2]], color=F.INK, s=26, zorder=15)
+axxz.annotate("", xy=(edge[0] - 1, edge[2]), xytext=(edge[0] - 13, edge[2] - 8),
+              arrowprops=dict(arrowstyle="-|>", color=F.NAVY, lw=1.4), zorder=8)
+axxz.text(edge[0] - 1.5, edge[2] + 1.8, "→ 端口 P（x≈223）", fontsize=6.3,
+          fontproperties=F.FONT, color=F.NAVY, ha="right", va="bottom")
+v1 = np.array([TIP[0] - T[0], TIP[2] - T[2]], float)
+v2 = np.array(TN[:2], float)
+a1 = np.degrees(np.arctan2(v1[1], v1[0])); a2 = np.degrees(np.arctan2(v2[1], v2[0]))
+lo, hi = sorted([a1, a2])
+axxz.add_patch(Arc((T[0], T[2]), 18, 18, theta1=lo, theta2=hi, color=F.RED, lw=1.6, zorder=11))
+mid = np.deg2rad((a1 + a2) / 2)
+axxz.text(T[0] + 11.4 * np.cos(mid), T[2] + 11.4 * np.sin(mid), "θ=%.1f°" % THETA,
+          color=F.RED, fontsize=6.9, fontproperties=F.FONT_B, ha="center", va="center",
+          bbox=dict(boxstyle="round,pad=0.12", fc="white", ec="none", alpha=0.9), zorder=12)
+w1 = np.array([U[0], U[2]], float)
+w2 = np.array([T[0] - TIP[0], T[2] - TIP[2]], float)
+b1 = np.degrees(np.arctan2(w1[1], w1[0])); b2 = np.degrees(np.arctan2(w2[1], w2[0]))
+lo2, hi2 = sorted([b1, b2])
+axxz.add_patch(Arc((TIP[0], TIP[2]), 13, 13, theta1=lo2, theta2=hi2, color=F.NAVY, lw=1.2, zorder=11))
+mid2 = np.deg2rad((b1 + b2) / 2)
+axxz.text(TIP[0] + 8.6 * np.cos(mid2) - 1, TIP[2] + 8.6 * np.sin(mid2) - 6,
+          "α=%.1f°" % ALPHA, color=F.NAVY, fontsize=6.7, fontproperties=F.FONT_B,
+          ha="center", va="center",
+          bbox=dict(boxstyle="round,pad=0.12", fc="white", ec="none", alpha=0.9), zorder=12)
+c1 = np.degrees(np.arctan2(U[2], U[0])); c2 = np.degrees(np.arctan2(N[2], N[0]))
+lo3, hi3 = sorted([c1, c2])
+axxz.add_patch(Arc((TIP[0], TIP[2]), 24, 24, theta1=lo3, theta2=hi3, color=F.RED, lw=1.2, ls="--", zorder=11))
+mid3 = np.deg2rad((c1 + c2) / 2)
+axxz.text(TIP[0] + 16.0 * np.cos(mid3) + 1, TIP[2] + 16.0 * np.sin(mid3) + 4,
+          "δ=%.0f°" % DELTA, color=F.RED, fontsize=6.7, fontproperties=F.FONT_B,
+          ha="center", va="center",
+          bbox=dict(boxstyle="round,pad=0.12", fc="white", ec="none", alpha=0.9), zorder=12)
+axxz.plot([PR[0], GP[0]], [PR[2], GP[2]], color=F.ORANGE, lw=2.2, zorder=16)
+axxz.scatter([PR[0]], [PR[2]], marker="o", s=26, color=F.ORANGE, zorder=17)
+axxz.scatter([GP[0]], [GP[2]], marker="o", s=24, facecolor="white",
+             edgecolor=F.ORANGE, linewidths=1.3, zorder=17)
+axxz.text(PR[0] + 1, PR[2] - 7, "P_r（y=70 mm，投影）", fontsize=6.2,
+          fontproperties=F.FONT, color=F.ORANGE)
+axxz.text(GP[0] + 1.5, GP[2] + 2.5, "G", fontsize=6.6, fontproperties=F.FONT_B,
+          color=F.ORANGE)
+axxz.set_xlim(*XL); axxz.set_ylim(*YL); axxz.set_aspect("equal")
+axxz.set_xlabel("x (mm)", fontsize=7.0, fontproperties=F.FONT)
+axxz.set_ylabel("z (mm)", fontsize=7.0, fontproperties=F.FONT)
+axxz.tick_params(labelsize=6.0); axxz.grid(alpha=0.12)
+axxz.set_title("(b) x–z 剖面：θ、α、δ 的真实夹角", fontproperties=F.FONT_B,
+               fontsize=10.0, pad=4)
+ins = axxz.inset_axes([0.60, 0.55, 0.38, 0.40])
+Pu = PORT[:2].copy(); ou = np.array([U[0], U[2]], float)
+ins.plot([Pu[0] - 40, Pu[0] + 60], [Pu[1], Pu[1]], color=F.GREY, lw=1.0, ls="--")
+ins.plot([Pu[0], Pu[0] + 55 * ou[0]], [Pu[1], Pu[1] + 55 * ou[1]],
+         color=F.NAVY, lw=2.4)
+ha = np.degrees(np.arctan2(ou[1], ou[0]))
+ins.add_patch(Arc((Pu[0], Pu[1]), 26, 26, theta1=min(0, ha), theta2=max(0, ha),
+                  color=F.GREY, lw=1.4))
+ins.text(Pu[0] + 17, Pu[1] - 8, "β=%.1f°" % BETA, fontsize=6.6,
+         fontproperties=F.FONT_B, color=F.INK)
+ins.scatter([Pu[0]], [Pu[1]], marker="s", s=24, color=F.TEAL, zorder=5)
+ins.set_xlim(Pu[0] - 45, Pu[0] + 20); ins.set_ylim(Pu[1] - 20, Pu[1] + 8)
+ins.set_aspect("equal"); ins.set_xticks([]); ins.set_yticks([])
+for sp in ins.spines.values():
+    sp.set_color("#cbd5e1")
+ins.set_title("β 在端口处定义", fontsize=6.2, fontproperties=F.FONT, pad=1)
+ins.set_facecolor("#fbfbfb")
+# ---------------------------------------------------------------- (c) fold
+xr = np.linspace(0, 55, 200)
+axf.plot(xr, -0.6 + 0.6 * (1 - xr / 55) ** 2, color=F.GREY, lw=1.4, ls="--",
+         label="rest sheet")
+for ps, col, alpha in ((0.0, "#94a3b8", 0.55), (56.0, "#d9a441", 0.55),
+                        (80.0, "#c9971e", 1.0), (120.0, "#8a5a00", 0.55),
+                        (150.0, "#5b3b00", 0.55)):
+    xx, zz = s6.curve(ps, RHO, 361)[:2]
+    axf.plot(xx, zz, color=col, lw=2.4 if ps == PSI else 1.4, alpha=alpha,
+             label="ψ=%.0f°" % ps)
+    gg = s6.grasp_point(ps, RHO)
+    axf.scatter([gg[0]], [gg[2]], s=16, color=col, alpha=alpha, zorder=8)
+axf.scatter([0], [0], marker="s", s=30, color=F.INK, zorder=9)
+axf.text(1, -3.8, "固定根部 x=0", fontsize=6.4, fontproperties=F.FONT, color=F.INK)
+axf.scatter([GP[0]], [GP[2]], s=34, facecolor="white", edgecolor=F.ORANGE,
+            linewidths=1.4, zorder=9)
+axf.text(GP[0] + 1.3, GP[2] + 2.2, "G", fontsize=6.8, fontproperties=F.FONT_B,
+         color=F.ORANGE)
+axf.plot([0, RHO], [0, 0], color=F.TEAL, lw=1.0, ls=":")
+axf.plot([RHO, RHO], [0, RHO * (1 - np.cos(np.deg2rad(PSI)))],
+         color=F.TEAL, lw=1.0, ls=":")
+axf.text(RHO * 0.55, -2.8, "ρ=%.0f mm" % RHO, fontsize=6.5, fontproperties=F.FONT_B,
+         color=F.TEAL, ha="center")
+axf.add_patch(Arc((RHO, 0), 22, 22, theta1=0, theta2=PSI, color=F.RED, lw=1.4))
+axf.text(RHO + 8.5, 6.2, "ψ=%.0f°" % PSI, fontsize=6.6, fontproperties=F.FONT_B,
+         color=F.RED)
+axf.set_xlim(-8, 60); axf.set_ylim(-7, 38); axf.set_aspect("equal")
+axf.set_xlabel("x (mm)", fontsize=7.0, fontproperties=F.FONT)
+axf.set_ylabel("z (mm)", fontsize=7.0, fontproperties=F.FONT)
+axf.tick_params(labelsize=6.0); axf.grid(alpha=0.12)
+axf.legend(loc="upper right", fontsize=5.9, prop=F.FONT, framealpha=0.92)
+axf.set_title("(c) 翻片参数化：ρ 与 ψ", fontproperties=F.FONT_B, fontsize=10.0, pad=4)
+# ---------------------------------------------------------------- (d) bars
+vals = [("δ", DELTA, F.RED), ("α", ALPHA, F.NAVY), ("θ", THETA, F.RED),
+        ("β", BETA, F.TEAL)]
+y = np.arange(len(vals))
+axd.barh(y, [v[1] for v in vals], color=[v[2] for v in vals], alpha=0.82, height=0.52)
+for i, (k, v, c) in enumerate(vals):
+    axd.text(v + 1.2, i, "%.1f°" % v, va="center", fontsize=7.2,
+             fontproperties=F.FONT_B, color=c)
+axd.axvline(65, color=F.ORANGE, lw=1.1, ls="--")
+axd.text(65.5, 3.30, "θ 硬门限 65°", fontsize=6.3, fontproperties=F.FONT, color=F.ORANGE)
+axd.set_yticks(y); axd.set_yticklabels([v[0] for v in vals], fontsize=8.0,
+                                       fontproperties=F.FONT_B)
+axd.set_xlim(0, 80); axd.set_xlabel("角度（°）", fontsize=7.0, fontproperties=F.FONT)
+axd.tick_params(labelsize=6.2); axd.grid(axis="x", alpha=0.12)
+axd.set_title("(d) 本帧四个角（均 <180°，非补角）", fontproperties=F.FONT_B,
+              fontsize=10.0, pad=4)
+# ---------------------------------------------------------------- (e) numbers
+axn.axis("off")
+axn.text(0.0, 0.98, "(e) 本帧读数（全部来自 e60 行）", fontsize=9.6,
+         fontproperties=F.FONT_B, va="top")
+lines = [
+    ("端口", PORT_NAME + "  P=(%.0f, %.0f, %.0f) mm" % tuple(PORT)),
+    ("镜尖", "C=(%.1f, %.1f, %.1f) mm" % tuple(TIP)),
+    ("镜杆轴", "u=(%.3f, %.3f, %.3f)，β=%.1f°" % (U[0], U[1], U[2], BETA)),
+    ("光轴", "n=(%.3f, %.3f, %.3f)，δ=%.0f°，roll=%.1f°" % (N[0], N[1], N[2], DELTA, ROLL)),
+    ("目标", "O=(%.2f, %.2f, %.2f) mm" % tuple(T)),
+    ("目标法向", "n_O=(%.3f, %.3f, %.3f)" % tuple(TN)),
+    ("翻片", "ψ=%.0f°，ρ=%.0f mm，G=(%.1f, %.1f, %.1f)" % (PSI, RHO, *GP)),
+    ("净空", "杆-片 %.1f mm，视线-杆 %.1f mm" % (row["rod_clearance"], row["sight_rod_clearance"])),
+    ("评分", "V=%.3f，cover=%.2f，θ=%.1f°，d=%.1f mm" % (V, row["cover"], THETA, row["depth"])),
+]
+yy = 0.89
+for k, v in lines:
+    axn.text(0.02, yy, k, fontsize=7.0, fontproperties=F.FONT_B, color="#374151", va="top")
+    axn.text(0.155, yy, v, fontsize=6.9, fontproperties=F.FONT, color=F.INK, va="top")
+    yy -= 0.099
+axn.text(0.02, 0.03,
+         "读法：θ 是“视线 vs 组织法向”，不是镜杆与光轴的夹角；\n"
+         "α 是镜杆轴与视线的夹角；δ 是光轴相对镜杆轴的固定偏转。",
+         fontsize=6.3, fontproperties=F.FONT, color="#4b5563", va="bottom",
+         linespacing=1.45)
+fig.suptitle("图 1  v6 场景定义：平进硬镜、30° 向下俯视、圆弧后翻与牵拉杆的真实位姿",
+             fontproperties=F.FONT_B, fontsize=13.2, y=0.972)
+fig.text(0.5, 0.012,
+         "注：ψ 为绕固定根部向后（−x）扫过的翻折角，ρ 为折半径；牵拉杆 P_r→G 在 3-D 中横向偏置 70 mm，"
+         "(b) 为其 x–z 投影。所有角度直接由几何向量计算。",
+         ha="center", fontproperties=F.FONT, fontsize=6.6, color="#4b5563")
+F.tag("figure", "fig24_v6_scene_definition"); F.tag("port", PORT_NAME)
+F.tag("port_xyz", np.round(PORT, 3).tolist()); F.tag("tip", np.round(TIP, 3).tolist())
+F.tag("shaft", np.round(U, 4).tolist()); F.tag("axis", np.round(N, 4).tolist())
+F.tag("theta", round(THETA, 3)); F.tag("alpha", round(ALPHA, 3))
+F.tag("beta", round(BETA, 3)); F.tag("delta", DELTA); F.tag("roll", round(ROLL, 3))
+F.tag("psi", PSI); F.tag("rho", RHO); F.tag("kappa", KAPPA)
+F.tag("target", np.round(T, 3).tolist()); F.tag("normal", np.round(TN, 4).tolist())
+F.tag("grasp", np.round(GP, 3).tolist()); F.tag("pivot", np.round(PR, 3).tolist())
+F.tag("V", round(V, 4)); F.tag("rod_clearance", round(float(row["rod_clearance"]), 3))
+F.tag("sight_rod_clearance", round(float(row["sight_rod_clearance"]), 3))
+F.emit("fig24_v6_scene_definition.png", fig)
+print("wrote fig24_v6_scene_definition.png theta=%.1f alpha=%.1f beta=%.1f V=%.3f" %
+      (THETA, ALPHA, BETA, V))
+

@@ -1,0 +1,207 @@
+{
+ "archive": "backup\\legacy_v62_cleanup_20261202_022625",
+ "count": 50,
+ "by_dir": {},
+ "files": [
+  {
+   "path": "sim\\_patch_tissue.py",
+   "bytes": 1552
+  },
+  {
+   "path": "sim\\_write_scene.py",
+   "bytes": 11735
+  },
+  {
+   "path": "sim\\_write_tissue.py",
+   "bytes": 15387
+  },
+  {
+   "path": "sim\\exp_v6_closed_loop.py",
+   "bytes": 27507
+  },
+  {
+   "path": "sim\\exp_v6_closed_loop_orig.py",
+   "bytes": 17047
+  },
+  {
+   "path": "sim\\exp_v6_grid.py",
+   "bytes": 4915
+  },
+  {
+   "path": "sim\\exp_v6_insertion_roll.py",
+   "bytes": 4736
+  },
+  {
+   "path": "sim\\exp_v6_nonconvex.py",
+   "bytes": 7903
+  },
+  {
+   "path": "sim\\exp_v6_nopose_diag.py",
+   "bytes": 5190
+  },
+  {
+   "path": "sim\\exp_v6_pure.py",
+   "bytes": 5141
+  },
+  {
+   "path": "sim\\exp_v6_summary.py",
+   "bytes": 7602
+  },
+  {
+   "path": "sim\\exp_v6_switch.py",
+   "bytes": 2633
+  },
+  {
+   "path": "sim\\exp_v6_timing.py",
+   "bytes": 3412
+  },
+  {
+   "path": "sim\\fast_search_v6.py",
+   "bytes": 14733
+  },
+  {
+   "path": "sim\\make_fig_v6_panels.py",
+   "bytes": 23172
+  },
+  {
+   "path": "sim\\make_fig_v6_scene.py",
+   "bytes": 16925
+  },
+  {
+   "path": "sim\\make_ppt_animations_v6.py",
+   "bytes": 41454
+  },
+  {
+   "path": "sim\\qa_report.py",
+   "bytes": 170
+  },
+  {
+   "path": "sim\\qa_report_v6.py",
+   "bytes": 30749
+  },
+  {
+   "path": "sim\\slow_plan_v6.py",
+   "bytes": 12632
+  },
+  {
+   "path": "tools\\_archive_pass.py",
+   "bytes": 2514
+  },
+  {
+   "path": "tools\\_audit_v62.py",
+   "bytes": 1601
+  },
+  {
+   "path": "tools\\_cleanup_deleted_v62.json",
+   "bytes": 23630
+  },
+  {
+   "path": "tools\\_cleanup_pass1.py",
+   "bytes": 2372
+  },
+  {
+   "path": "tools\\_digest_v62.py",
+   "bytes": 3963
+  },
+  {
+   "path": "tools\\_extra.py",
+   "bytes": 1058
+  },
+  {
+   "path": "tools\\_frontier.py",
+   "bytes": 686
+  },
+  {
+   "path": "tools\\_hashchk.py",
+   "bytes": 582
+  },
+  {
+   "path": "tools\\_inspect_v62.py",
+   "bytes": 840
+  },
+  {
+   "path": "tools\\_ps.py",
+   "bytes": 337
+  },
+  {
+   "path": "tools\\assemble_v6.py",
+   "bytes": 1165
+  },
+  {
+   "path": "tools\\build_bib.py",
+   "bytes": 1584
+  },
+  {
+   "path": "tools\\build_reference_readme.py",
+   "bytes": 8905
+  },
+  {
+   "path": "tools\\verify_reference.py",
+   "bytes": 1246
+  },
+  {
+   "path": "figures\\fig03_architecture.png",
+   "bytes": 194111
+  },
+  {
+   "path": "figures\\fig24_v6_scene_definition.png",
+   "bytes": 519502
+  },
+  {
+   "path": "figures\\fig24_v6_scene_definition.png.figdata.json",
+   "bytes": 596
+  },
+  {
+   "path": "figures\\fig25_v6_retraction_coupling.png",
+   "bytes": 391888
+  },
+  {
+   "path": "figures\\fig25_v6_retraction_coupling.png.figdata.json",
+   "bytes": 2361
+  },
+  {
+   "path": "figures\\fig26_v6_grid_port_scope_kappa.png",
+   "bytes": 243758
+  },
+  {
+   "path": "figures\\fig26_v6_grid_port_scope_kappa.png.figdata.json",
+   "bytes": 4772
+  },
+  {
+   "path": "figures\\fig27_v6_success_failure.png",
+   "bytes": 196191
+  },
+  {
+   "path": "figures\\fig27_v6_success_failure.png.figdata.json",
+   "bytes": 5286
+  },
+  {
+   "path": "figures\\fig28_v6_insertion.png",
+   "bytes": 196952
+  },
+  {
+   "path": "figures\\fig28_v6_insertion.png.figdata.json",
+   "bytes": 10332
+  },
+  {
+   "path": "figures\\fig29_v6_roll.png",
+   "bytes": 154317
+  },
+  {
+   "path": "figures\\fig29_v6_roll.png.figdata.json",
+   "bytes": 11127
+  },
+  {
+   "path": "figures\\fig30_v6_closed_loop.png",
+   "bytes": 440994
+  },
+  {
+   "path": "figures\\fig30_v6_closed_loop.png.figdata.json",
+   "bytes": 13436
+  },
+  {
+   "path": "sim\\results\\_mesh_L_cache.npz",
+   "bytes": 123654
+  }
+ ]
+}

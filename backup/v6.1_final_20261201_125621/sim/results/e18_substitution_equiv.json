@@ -1,0 +1,750 @@
+{
+ "static_cam": [
+  30,
+  0,
+  45
+ ],
+ "rows": [
+  {
+   "L": 8,
+   "dx": -10,
+   "dy": 0,
+   "static": 0.0,
+   "active": 0.0,
+   "delta_v": 0.0,
+   "dleq": null,
+   "reached_L": null,
+   "cam": null
+  },
+  {
+   "L": 8,
+   "dx": 0,
+   "dy": 0,
+   "static": 0.14285714285714285,
+   "active": 0.14285714285714285,
+   "delta_v": 0.0,
+   "dleq": null,
+   "reached_L": null,
+   "cam": [
+    30,
+    0,
+    45
+   ]
+  },
+  {
+   "L": 8,
+   "dx": 10,
+   "dy": 0,
+   "static": 0.7142857142857143,
+   "active": 0.8571428571428571,
+   "delta_v": 0.1428571428571428,
+   "dleq": 1.0,
+   "reached_L": 9,
+   "cam": [
+    30,
+    0,
+    45
+   ]
+  },
+  {
+   "L": 8,
+   "dx": 0,
+   "dy": -8,
+   "static": 0.12244897959183673,
+   "active": 0.12244897959183673,
+   "delta_v": 0.0,
+   "dleq": null,
+   "reached_L": null,
+   "cam": [
+    30,
+    0,
+    90
+   ]
+  },
+  {
+   "L": 8,
+   "dx": 0,
+   "dy": 8,
+   "static": 0.10204081632653061,
+   "active": 0.12244897959183673,
+   "delta_v": 0.020408163265306117,
+   "dleq": 1.0,
+   "reached_L": 9,
+   "cam": [
+    30,
+    0,
+    90
+   ]
+  },
+  {
+   "L": 12,
+   "dx": -10,
+   "dy": 0,
+   "static": 0.0,
+   "active": 0.0,
+   "delta_v": 0.0,
+   "dleq": null,
+   "reached_L": null,
+   "cam": null
+  },
+  {
+   "L": 12,
+   "dx": 0,
+   "dy": 0,
+   "static": 0.5714285714285714,
+   "active": 0.5714285714285714,
+   "delta_v": 0.0,
+   "dleq": null,
+   "reached_L": null,
+   "cam": [
+    30,
+    0,
+    45
+   ]
+  },
+  {
+   "L": 12,
+   "dx": 10,
+   "dy": 0,
+   "static": 1.0,
+   "active": 1.0,
+   "delta_v": 0.0,
+   "dleq": null,
+   "reached_L": null,
+   "cam": [
+    30,
+    0,
+    45
+   ]
+  },
+  {
+   "L": 12,
+   "dx": 0,
+   "dy": -8,
+   "static": 0.5714285714285714,
+   "active": 0.5714285714285714,
+   "delta_v": 0.0,
+   "dleq": null,
+   "reached_L": null,
+   "cam": [
+    30,
+    0,
+    45
+   ]
+  },
+  {
+   "L": 12,
+   "dx": 0,
+   "dy": 8,
+   "static": 0.5714285714285714,
+   "active": 0.5714285714285714,
+   "delta_v": 0.0,
+   "dleq": null,
+   "reached_L": null,
+   "cam": [
+    30,
+    0,
+    45
+   ]
+  },
+  {
+   "L": 16,
+   "dx": -10,
+   "dy": 0,
+   "static": 0.42857142857142855,
+   "active": 0.2857142857142857,
+   "delta_v": -0.14285714285714285,
+   "dleq": null,
+   "reached_L": null,
+   "cam": [
+    30,
+    0,
+    60
+   ]
+  },
+  {
+   "L": 16,
+   "dx": 0,
+   "dy": 0,
+   "static": 1.0,
+   "active": 1.0,
+   "delta_v": 0.0,
+   "dleq": null,
+   "reached_L": null,
+   "cam": [
+    30,
+    0,
+    45
+   ]
+  },
+  {
+   "L": 16,
+   "dx": 10,
+   "dy": 0,
+   "static": 1.0,
+   "active": 1.0,
+   "delta_v": 0.0,
+   "dleq": null,
+   "reached_L": null,
+   "cam": [
+    30,
+    0,
+    45
+   ]
+  },
+  {
+   "L": 16,
+   "dx": 0,
+   "dy": -8,
+   "static": 1.0,
+   "active": 1.0,
+   "delta_v": 0.0,
+   "dleq": null,
+   "reached_L": null,
+   "cam": [
+    30,
+    0,
+    45
+   ]
+  },
+  {
+   "L": 16,
+   "dx": 0,
+   "dy": 8,
+   "static": 1.0,
+   "active": 1.0,
+   "delta_v": 0.0,
+   "dleq": null,
+   "reached_L": null,
+   "cam": [
+    30,
+    0,
+    45
+   ]
+  },
+  {
+   "L": 20,
+   "dx": -10,
+   "dy": 0,
+   "static": 0.42857142857142855,
+   "active": 0.7142857142857143,
+   "delta_v": 0.28571428571428575,
+   "dleq": null,
+   "reached_L": null,
+   "cam": [
+    30,
+    0,
+    45
+   ]
+  },
+  {
+   "L": 20,
+   "dx": 0,
+   "dy": 0,
+   "static": 1.0,
+   "active": 1.0,
+   "delta_v": 0.0,
+   "dleq": null,
+   "reached_L": null,
+   "cam": [
+    30,
+    0,
+    45
+   ]
+  },
+  {
+   "L": 20,
+   "dx": 10,
+   "dy": 0,
+   "static": 1.0,
+   "active": 1.0,
+   "delta_v": 0.0,
+   "dleq": null,
+   "reached_L": null,
+   "cam": [
+    30,
+    0,
+    45
+   ]
+  },
+  {
+   "L": 20,
+   "dx": 0,
+   "dy": -8,
+   "static": 1.0,
+   "active": 1.0,
+   "delta_v": 0.0,
+   "dleq": null,
+   "reached_L": null,
+   "cam": [
+    30,
+    0,
+    45
+   ]
+  },
+  {
+   "L": 20,
+   "dx": 0,
+   "dy": 8,
+   "static": 1.0,
+   "active": 1.0,
+   "delta_v": 0.0,
+   "dleq": null,
+   "reached_L": null,
+   "cam": [
+    30,
+    0,
+    45
+   ]
+  },
+  {
+   "L": 24,
+   "dx": -10,
+   "dy": 0,
+   "static": 0.42857142857142855,
+   "active": 1.0,
+   "delta_v": 0.5714285714285714,
+   "dleq": null,
+   "reached_L": null,
+   "cam": [
+    30,
+    0,
+    45
+   ]
+  },
+  {
+   "L": 24,
+   "dx": 0,
+   "dy": 0,
+   "static": 1.0,
+   "active": 1.0,
+   "delta_v": 0.0,
+   "dleq": null,
+   "reached_L": null,
+   "cam": [
+    30,
+    0,
+    45
+   ]
+  },
+  {
+   "L": 24,
+   "dx": 10,
+   "dy": 0,
+   "static": 1.0,
+   "active": 1.0,
+   "delta_v": 0.0,
+   "dleq": null,
+   "reached_L": null,
+   "cam": [
+    30,
+    0,
+    45
+   ]
+  },
+  {
+   "L": 24,
+   "dx": 0,
+   "dy": -8,
+   "static": 1.0,
+   "active": 1.0,
+   "delta_v": 0.0,
+   "dleq": null,
+   "reached_L": null,
+   "cam": [
+    30,
+    0,
+    45
+   ]
+  },
+  {
+   "L": 24,
+   "dx": 0,
+   "dy": 8,
+   "static": 1.0,
+   "active": 1.0,
+   "delta_v": 0.0,
+   "dleq": null,
+   "reached_L": null,
+   "cam": [
+    30,
+    0,
+    45
+   ]
+  },
+  {
+   "L": 28,
+   "dx": -10,
+   "dy": 0,
+   "static": 0.42857142857142855,
+   "active": 1.0,
+   "delta_v": 0.5714285714285714,
+   "dleq": null,
+   "reached_L": null,
+   "cam": [
+    30,
+    0,
+    45
+   ]
+  },
+  {
+   "L": 28,
+   "dx": 0,
+   "dy": 0,
+   "static": 1.0,
+   "active": 1.0,
+   "delta_v": 0.0,
+   "dleq": null,
+   "reached_L": null,
+   "cam": [
+    30,
+    0,
+    45
+   ]
+  },
+  {
+   "L": 28,
+   "dx": 10,
+   "dy": 0,
+   "static": 1.0,
+   "active": 1.0,
+   "delta_v": 0.0,
+   "dleq": null,
+   "reached_L": null,
+   "cam": [
+    30,
+    0,
+    45
+   ]
+  },
+  {
+   "L": 28,
+   "dx": 0,
+   "dy": -8,
+   "static": 1.0,
+   "active": 1.0,
+   "delta_v": 0.0,
+   "dleq": null,
+   "reached_L": null,
+   "cam": [
+    30,
+    0,
+    45
+   ]
+  },
+  {
+   "L": 28,
+   "dx": 0,
+   "dy": 8,
+   "static": 1.0,
+   "active": 1.0,
+   "delta_v": 0.0,
+   "dleq": null,
+   "reached_L": null,
+   "cam": [
+    30,
+    0,
+    45
+   ]
+  },
+  {
+   "L": 32,
+   "dx": -10,
+   "dy": 0,
+   "static": 0.42857142857142855,
+   "active": 1.0,
+   "delta_v": 0.5714285714285714,
+   "dleq": null,
+   "reached_L": null,
+   "cam": [
+    30,
+    0,
+    45
+   ]
+  },
+  {
+   "L": 32,
+   "dx": 0,
+   "dy": 0,
+   "static": 1.0,
+   "active": 1.0,
+   "delta_v": 0.0,
+   "dleq": null,
+   "reached_L": null,
+   "cam": [
+    30,
+    0,
+    45
+   ]
+  },
+  {
+   "L": 32,
+   "dx": 10,
+   "dy": 0,
+   "static": 1.0,
+   "active": 1.0,
+   "delta_v": 0.0,
+   "dleq": null,
+   "reached_L": null,
+   "cam": [
+    30,
+    0,
+    45
+   ]
+  },
+  {
+   "L": 32,
+   "dx": 0,
+   "dy": -8,
+   "static": 1.0,
+   "active": 1.0,
+   "delta_v": 0.0,
+   "dleq": null,
+   "reached_L": null,
+   "cam": [
+    30,
+    0,
+    45
+   ]
+  },
+  {
+   "L": 32,
+   "dx": 0,
+   "dy": 8,
+   "static": 1.0,
+   "active": 1.0,
+   "delta_v": 0.0,
+   "dleq": null,
+   "reached_L": null,
+   "cam": [
+    30,
+    0,
+    45
+   ]
+  },
+  {
+   "L": 36,
+   "dx": -10,
+   "dy": 0,
+   "static": 0.42857142857142855,
+   "active": 1.0,
+   "delta_v": 0.5714285714285714,
+   "dleq": null,
+   "reached_L": null,
+   "cam": [
+    30,
+    0,
+    45
+   ]
+  },
+  {
+   "L": 36,
+   "dx": 0,
+   "dy": 0,
+   "static": 1.0,
+   "active": 1.0,
+   "delta_v": 0.0,
+   "dleq": null,
+   "reached_L": null,
+   "cam": [
+    30,
+    0,
+    45
+   ]
+  },
+  {
+   "L": 36,
+   "dx": 10,
+   "dy": 0,
+   "static": 1.0,
+   "active": 1.0,
+   "delta_v": 0.0,
+   "dleq": null,
+   "reached_L": null,
+   "cam": [
+    30,
+    0,
+    45
+   ]
+  },
+  {
+   "L": 36,
+   "dx": 0,
+   "dy": -8,
+   "static": 1.0,
+   "active": 1.0,
+   "delta_v": 0.0,
+   "dleq": null,
+   "reached_L": null,
+   "cam": [
+    30,
+    0,
+    45
+   ]
+  },
+  {
+   "L": 36,
+   "dx": 0,
+   "dy": 8,
+   "static": 1.0,
+   "active": 1.0,
+   "delta_v": 0.0,
+   "dleq": null,
+   "reached_L": null,
+   "cam": [
+    30,
+    0,
+    45
+   ]
+  },
+  {
+   "L": 40,
+   "dx": -10,
+   "dy": 0,
+   "static": 0.42857142857142855,
+   "active": 1.0,
+   "delta_v": 0.5714285714285714,
+   "dleq": null,
+   "reached_L": null,
+   "cam": [
+    30,
+    0,
+    45
+   ]
+  },
+  {
+   "L": 40,
+   "dx": 0,
+   "dy": 0,
+   "static": 1.0,
+   "active": 1.0,
+   "delta_v": 0.0,
+   "dleq": null,
+   "reached_L": null,
+   "cam": [
+    30,
+    0,
+    45
+   ]
+  },
+  {
+   "L": 40,
+   "dx": 10,
+   "dy": 0,
+   "static": 1.0,
+   "active": 1.0,
+   "delta_v": 0.0,
+   "dleq": null,
+   "reached_L": null,
+   "cam": [
+    30,
+    0,
+    45
+   ]
+  },
+  {
+   "L": 40,
+   "dx": 0,
+   "dy": -8,
+   "static": 1.0,
+   "active": 1.0,
+   "delta_v": 0.0,
+   "dleq": null,
+   "reached_L": null,
+   "cam": [
+    30,
+    0,
+    45
+   ]
+  },
+  {
+   "L": 40,
+   "dx": 0,
+   "dy": 8,
+   "static": 1.0,
+   "active": 1.0,
+   "delta_v": 0.0,
+   "dleq": null,
+   "reached_L": null,
+   "cam": [
+    30,
+    0,
+    45
+   ]
+  }
+ ],
+ "summary": {
+  "8": {
+   "n": 5,
+   "cam_help": 0.4,
+   "median_dleq": 1.0,
+   "mean_dleq": 1.0,
+   "unsubstitutable": 0.0,
+   "mean_dv": 0.032653061224489785
+  },
+  "12": {
+   "n": 5,
+   "cam_help": 0.0,
+   "median_dleq": null,
+   "mean_dleq": null,
+   "unsubstitutable": 0.0,
+   "mean_dv": 0.0
+  },
+  "16": {
+   "n": 5,
+   "cam_help": 0.0,
+   "median_dleq": null,
+   "mean_dleq": null,
+   "unsubstitutable": 0.0,
+   "mean_dv": -0.02857142857142857
+  },
+  "20": {
+   "n": 5,
+   "cam_help": 0.2,
+   "median_dleq": null,
+   "mean_dleq": null,
+   "unsubstitutable": 0.2,
+   "mean_dv": 0.05714285714285715
+  },
+  "24": {
+   "n": 5,
+   "cam_help": 0.2,
+   "median_dleq": null,
+   "mean_dleq": null,
+   "unsubstitutable": 0.2,
+   "mean_dv": 0.11428571428571428
+  },
+  "28": {
+   "n": 5,
+   "cam_help": 0.2,
+   "median_dleq": null,
+   "mean_dleq": null,
+   "unsubstitutable": 0.2,
+   "mean_dv": 0.11428571428571428
+  },
+  "32": {
+   "n": 5,
+   "cam_help": 0.2,
+   "median_dleq": null,
+   "mean_dleq": null,
+   "unsubstitutable": 0.2,
+   "mean_dv": 0.11428571428571428
+  },
+  "36": {
+   "n": 5,
+   "cam_help": 0.2,
+   "median_dleq": null,
+   "mean_dleq": null,
+   "unsubstitutable": 0.2,
+   "mean_dv": 0.11428571428571428
+  },
+  "40": {
+   "n": 5,
+   "cam_help": 0.2,
+   "median_dleq": null,
+   "mean_dleq": null,
+   "unsubstitutable": 0.2,
+   "mean_dv": 0.11428571428571428
+  }
+ }
+}

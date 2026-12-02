@@ -1,0 +1,10 @@
+from pathlib import Path
+p=Path('sim/make_fig_v5_insertion.py'); t=p.read_text(encoding='utf-8')
+t=t.replace('''axes[2].axhline(0.9,color=F.INK,ls="--",lw=1.0); axes[2].set_ylabel("V",fontproperties=F.FONT)
+axes[2].set_ylim(-0.02,1.05)
+axes[2].legend(frameon=False,fontsize=7.5,prop=F.FONT,loc="lower right")''','''axes[2].axhline(0.9,color=F.INK,ls="--",lw=1.0); axes[2].set_ylabel("V",fontproperties=F.FONT)
+axes[2].set_ylim(-0.02,1.05)
+axes[2].legend(frameon=False,fontsize=7.5,prop=F.FONT,loc="lower right")
+axes[1].legend(frameon=False,fontsize=6.8,prop=F.FONT,loc="lower left")''')
+p.write_text(t,encoding='utf-8')
+print('ok')

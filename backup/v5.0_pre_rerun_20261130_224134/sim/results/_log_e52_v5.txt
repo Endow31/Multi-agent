@@ -1,0 +1,38 @@
+U_mid  k0 L20 d 0 1.0s
+U_mid  k0 L20 d30 2.0s
+U_mid  k0 L20 d70 5.0s
+U_mid  k0 L28 d 0 6.1s
+U_mid  k0 L28 d30 7.2s
+U_mid  k0 L28 d70 10.1s
+U_mid  k0 L36 d 0 11.2s
+U_mid  k0 L36 d30 12.6s
+U_mid  k0 L36 d70 15.2s
+U_mid  k0 L44 d 0 16.3s
+U_mid  k0 L44 d30 17.7s
+U_mid  k0 L44 d70 20.5s
+U_mid  k1 L28 d30 31.8s
+U_mid  k1 L28 d70 34.0s
+U_mid  k1 L36 d 0 35.3s
+U_mid  k1 L36 d30 36.4s
+U_mid  k1 L36 d70 37.2s
+U_mid  k1 L44 d 0 38.3s
+U_mid  k1 L44 d30 39.3s
+U_mid  k1 L44 d70 40.4s
+U_left k0 L20 d 0 43.8s
+U_left k0 L20 d30 47.5s
+U_left k0 L28 d 0 52.8s
+U_left k0 L28 d30 56.7s
+U_left k0 L36 d 0 61.8s
+U_left k0 L36 d30 65.7s
+U_left k0 L44 d 0 70.8s
+U_left k0 L44 d30 74.5s
+U_left k1 L20 d30 81.9s
+U_left k1 L28 d30 86.6s
+U_left k1 L28 d70 88.2s
+U_left k1 L36 d 0 91.2s
+U_left k1 L36 d30 92.4s
+U_left k1 L36 d70 93.3s
+U_left k1 L44 d 0 96.3s
+U_left k1 L44 d30 97.6s
+U_left k1 L44 d70 98.4s
+wrote e52_v5_insertion.json rows=288

@@ -1,0 +1,61 @@
+{
+ "version": "v6.2",
+ "fps": 20,
+ "width": 1920,
+ "height": 1080,
+ "source": "e62_v62_trajectory.json",
+ "animations": [
+  {
+   "name": "anim1_fixed_vs_pareto",
+   "mp4": "D:\\Zhao\\Research\\Paper\\Multi-agent\\figures\\animations\\anim1_fixed_vs_pareto.mp4",
+   "gif": "D:\\Zhao\\Research\\Paper\\Multi-agent\\figures\\animations\\anim1_fixed_vs_pareto.gif",
+   "preview": "D:\\Zhao\\Research\\Paper\\Multi-agent\\figures\\animations\\preview_anim1_fixed_vs_pareto.png",
+   "frames": 164,
+   "seconds": 8.2,
+   "width": 1920,
+   "height": 1080,
+   "fps": 20,
+   "V_end": {
+    "B_fixed": 0.16750201324360234,
+    "C_pareto": 0.905723337751851
+   }
+  },
+  {
+   "name": "anim2_serial_vs_pareto",
+   "mp4": "D:\\Zhao\\Research\\Paper\\Multi-agent\\figures\\animations\\anim2_serial_vs_pareto.mp4",
+   "gif": "D:\\Zhao\\Research\\Paper\\Multi-agent\\figures\\animations\\anim2_serial_vs_pareto.gif",
+   "preview": "D:\\Zhao\\Research\\Paper\\Multi-agent\\figures\\animations\\preview_anim2_serial_vs_pareto.png",
+   "frames": 164,
+   "seconds": 8.2,
+   "width": 1920,
+   "height": 1080,
+   "fps": 20,
+   "V_end": {
+    "B_serial": 0.01413476712914838,
+    "C_pareto": 0.905723337751851
+   }
+  },
+  {
+   "name": "anim3_grasp_and_roll",
+   "mp4": "D:\\Zhao\\Research\\Paper\\Multi-agent\\figures\\animations\\anim3_grasp_and_roll.mp4",
+   "gif": "D:\\Zhao\\Research\\Paper\\Multi-agent\\figures\\animations\\anim3_grasp_and_roll.gif",
+   "preview": "D:\\Zhao\\Research\\Paper\\Multi-agent\\figures\\animations\\preview_anim3_grasp_and_roll.png",
+   "frames": 164,
+   "seconds": 8.2,
+   "width": 1920,
+   "height": 1080,
+   "fps": 20,
+   "V_end": {
+    "近端抓点": 0.8978096094891875,
+    "慢层优选": 0.905723337751851
+   }
+  }
+ ],
+ "roll_finding": {
+  "near_roll_deg": -0.23496696577888088,
+  "slow_roll_deg": -0.2523797170521789,
+  "near_F": 0.09551079716604852,
+  "slow_F": 0.04081798384893924,
+  "note": "in-plane roll stays inside the 12 deg dead zone; the roll term is inactive at this operating point"
+ }
+}
