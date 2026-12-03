@@ -1,0 +1,484 @@
+{
+  "calibration": {
+    "F_max_N": 0.3,
+    "eps_safe": 0.35
+  },
+  "L_low": {
+    "port": "L_low",
+    "slow_layer": {
+      "best": {
+        "name": "distal_c",
+        "xy_mm": [
+          56.0,
+          0.0
+        ],
+        "score": 1.9998,
+        "cover": 1.0,
+        "F_r_N": 0.1068,
+        "eps_max": 0.19,
+        "drag_mm": 1.6
+      },
+      "ranking": [
+        {
+          "name": "distal_c",
+          "xy_mm": [
+            56.0,
+            0.0
+          ],
+          "score": 1.9998,
+          "cover": 1.0,
+          "F_r_N": 0.1068,
+          "eps_max": 0.19,
+          "drag_mm": 1.6
+        },
+        {
+          "name": "mid_r",
+          "xy_mm": [
+            44.0,
+            14.0
+          ],
+          "score": 1.8006,
+          "cover": 1.0,
+          "F_r_N": 0.0814,
+          "eps_max": 0.2774,
+          "drag_mm": 4.14
+        },
+        {
+          "name": "distal_l",
+          "xy_mm": [
+            56.0,
+            -14.0
+          ],
+          "score": 1.7106,
+          "cover": 1.0,
+          "F_r_N": 0.1276,
+          "eps_max": 0.1906,
+          "drag_mm": 2.47
+        },
+        {
+          "name": "distal_r",
+          "xy_mm": [
+            56.0,
+            14.0
+          ],
+          "score": 1.6824,
+          "cover": 1.0,
+          "F_r_N": 0.1279,
+          "eps_max": 0.1975,
+          "drag_mm": 2.52
+        },
+        {
+          "name": "mid_l",
+          "xy_mm": [
+            44.0,
+            -14.0
+          ],
+          "score": 1.6076,
+          "cover": 1.0,
+          "F_r_N": 0.1045,
+          "eps_max": 0.2403,
+          "drag_mm": 3.9
+        },
+        {
+          "name": "mid_c",
+          "xy_mm": [
+            44.0,
+            0.0
+          ],
+          "score": 1.3728,
+          "cover": 1.0,
+          "F_r_N": 0.1169,
+          "eps_max": 0.262,
+          "drag_mm": 4.34
+        },
+        {
+          "name": "proximal_c",
+          "xy_mm": [
+            32.0,
+            0.0
+          ],
+          "score": 0.3109,
+          "cover": 0.9184,
+          "F_r_N": 0.1525,
+          "eps_max": 0.4323,
+          "drag_mm": 5.59
+        }
+      ],
+      "elapsed_s": 1.836983367999892
+    },
+    "rows": [
+      {
+        "method": "B_fixed",
+        "port": "L_low",
+        "V": 0.5403,
+        "cover": 1.0,
+        "theta_deg": 58.83,
+        "res_center": 0.352,
+        "roi_drag_mm": 1.11,
+        "F_final_N": 0.1167,
+        "F_peak_N": 0.1167,
+        "eps_max": 0.1723,
+        "steps": 4,
+        "ms_per_step": 23.6,
+        "sofa_ms": 21.26,
+        "osqp_ms": 0.0
+      },
+      {
+        "method": "B_serial_fair",
+        "port": "L_low",
+        "V": 0.7627,
+        "cover": 1.0,
+        "theta_deg": 52.09,
+        "res_center": 0.1919,
+        "roi_drag_mm": 1.11,
+        "F_final_N": 0.1167,
+        "F_peak_N": 0.1167,
+        "eps_max": 0.1723,
+        "steps": 13,
+        "ms_per_step": 25.79,
+        "sofa_ms": 6.58,
+        "osqp_ms": 0.371
+      },
+      {
+        "method": "C_pareto",
+        "port": "L_low",
+        "V": 0.7568,
+        "cover": 1.0,
+        "theta_deg": 52.53,
+        "res_center": 0.1984,
+        "roi_drag_mm": 1.17,
+        "F_final_N": 0.1014,
+        "F_peak_N": 0.1321,
+        "eps_max": 0.1702,
+        "final_dy_mm": 0.0,
+        "steps": 13,
+        "replan_events": [],
+        "ms_per_step": 60.31,
+        "sofa_ms": 33.42,
+        "osqp_ms": 0.644
+      },
+      {
+        "method": "C_pareto_3d",
+        "port": "L_low",
+        "V": 0.0,
+        "cover": 0.0,
+        "theta_deg": 49.46,
+        "res_center": 0.1902,
+        "roi_drag_mm": 1.12,
+        "F_final_N": 0.0647,
+        "F_peak_N": 0.0647,
+        "eps_max": 0.0895,
+        "final_dy_mm": 4.5,
+        "steps": 20,
+        "replan_events": [
+          [
+            6,
+            "zero_gradient"
+          ],
+          [
+            7,
+            "zero_gradient"
+          ],
+          [
+            8,
+            "zero_gradient"
+          ],
+          [
+            9,
+            "zero_gradient"
+          ],
+          [
+            10,
+            "zero_gradient"
+          ],
+          [
+            11,
+            "zero_gradient"
+          ],
+          [
+            12,
+            "zero_gradient"
+          ],
+          [
+            13,
+            "zero_gradient"
+          ],
+          [
+            14,
+            "zero_gradient"
+          ],
+          [
+            15,
+            "zero_gradient"
+          ],
+          [
+            16,
+            "zero_gradient"
+          ],
+          [
+            17,
+            "zero_gradient"
+          ],
+          [
+            18,
+            "zero_gradient"
+          ],
+          [
+            19,
+            "zero_gradient"
+          ],
+          [
+            20,
+            "zero_gradient"
+          ]
+        ],
+        "ms_per_step": 213.99,
+        "sofa_ms": 175.09,
+        "osqp_ms": 0.714
+      }
+    ],
+    "panel_path": "/home/endow/projects/Multi-agent/sofa_sim/closed_loop_L_low_compare.png",
+    "individual_renders": [
+      "/home/endow/projects/Multi-agent/sofa_sim/cl_L_low_B_fixed.png",
+      "/home/endow/projects/Multi-agent/sofa_sim/cl_L_low_B_serial_fair.png",
+      "/home/endow/projects/Multi-agent/sofa_sim/cl_L_low_C_pareto.png"
+    ]
+  },
+  "U_mid": {
+    "port": "U_mid",
+    "slow_layer": {
+      "best": {
+        "name": "distal_c",
+        "xy_mm": [
+          56.0,
+          0.0
+        ],
+        "score": 1.9998,
+        "cover": 1.0,
+        "F_r_N": 0.1068,
+        "eps_max": 0.19,
+        "drag_mm": 1.6
+      },
+      "ranking": [
+        {
+          "name": "distal_c",
+          "xy_mm": [
+            56.0,
+            0.0
+          ],
+          "score": 1.9998,
+          "cover": 1.0,
+          "F_r_N": 0.1068,
+          "eps_max": 0.19,
+          "drag_mm": 1.6
+        },
+        {
+          "name": "mid_r",
+          "xy_mm": [
+            44.0,
+            14.0
+          ],
+          "score": 1.8006,
+          "cover": 1.0,
+          "F_r_N": 0.0814,
+          "eps_max": 0.2774,
+          "drag_mm": 4.14
+        },
+        {
+          "name": "distal_l",
+          "xy_mm": [
+            56.0,
+            -14.0
+          ],
+          "score": 1.7106,
+          "cover": 1.0,
+          "F_r_N": 0.1276,
+          "eps_max": 0.1906,
+          "drag_mm": 2.47
+        },
+        {
+          "name": "distal_r",
+          "xy_mm": [
+            56.0,
+            14.0
+          ],
+          "score": 1.6824,
+          "cover": 1.0,
+          "F_r_N": 0.1279,
+          "eps_max": 0.1975,
+          "drag_mm": 2.52
+        },
+        {
+          "name": "mid_l",
+          "xy_mm": [
+            44.0,
+            -14.0
+          ],
+          "score": 1.6076,
+          "cover": 1.0,
+          "F_r_N": 0.1045,
+          "eps_max": 0.2403,
+          "drag_mm": 3.9
+        },
+        {
+          "name": "mid_c",
+          "xy_mm": [
+            44.0,
+            0.0
+          ],
+          "score": 1.3728,
+          "cover": 1.0,
+          "F_r_N": 0.1169,
+          "eps_max": 0.262,
+          "drag_mm": 4.34
+        },
+        {
+          "name": "proximal_c",
+          "xy_mm": [
+            32.0,
+            0.0
+          ],
+          "score": 0.5058,
+          "cover": 1.0,
+          "F_r_N": 0.1525,
+          "eps_max": 0.4323,
+          "drag_mm": 5.59
+        }
+      ],
+      "elapsed_s": 1.824044741999387
+    },
+    "rows": [
+      {
+        "method": "B_fixed",
+        "port": "U_mid",
+        "V": 0.9673,
+        "cover": 1.0,
+        "theta_deg": 48.13,
+        "res_center": 0.0381,
+        "roi_drag_mm": 2.03,
+        "F_final_N": 0.111,
+        "F_peak_N": 0.1173,
+        "eps_max": 0.197,
+        "steps": 6,
+        "ms_per_step": 23.32,
+        "sofa_ms": 21.12,
+        "osqp_ms": 0.0
+      },
+      {
+        "method": "B_serial_fair",
+        "port": "U_mid",
+        "V": 0.9688,
+        "cover": 1.0,
+        "theta_deg": 47.49,
+        "res_center": 0.0236,
+        "roi_drag_mm": 2.03,
+        "F_final_N": 0.111,
+        "F_peak_N": 0.1173,
+        "eps_max": 0.197,
+        "steps": 7,
+        "ms_per_step": 22.72,
+        "sofa_ms": 17.75,
+        "osqp_ms": 0.103
+      },
+      {
+        "method": "C_pareto",
+        "port": "U_mid",
+        "V": 0.0,
+        "cover": 0.0,
+        "theta_deg": 42.3,
+        "res_center": 0.0077,
+        "roi_drag_mm": 0.52,
+        "F_final_N": 0.0765,
+        "F_peak_N": 0.0983,
+        "eps_max": 0.1125,
+        "final_dy_mm": 0.0,
+        "steps": 20,
+        "replan_events": [
+          [
+            6,
+            "zero_gradient"
+          ],
+          [
+            7,
+            "zero_gradient"
+          ],
+          [
+            8,
+            "zero_gradient"
+          ],
+          [
+            9,
+            "zero_gradient"
+          ],
+          [
+            10,
+            "zero_gradient"
+          ],
+          [
+            11,
+            "zero_gradient"
+          ],
+          [
+            12,
+            "zero_gradient"
+          ],
+          [
+            13,
+            "zero_gradient"
+          ],
+          [
+            14,
+            "zero_gradient"
+          ],
+          [
+            15,
+            "zero_gradient"
+          ],
+          [
+            16,
+            "zero_gradient"
+          ],
+          [
+            17,
+            "zero_gradient"
+          ],
+          [
+            18,
+            "zero_gradient"
+          ],
+          [
+            19,
+            "zero_gradient"
+          ],
+          [
+            20,
+            "zero_gradient"
+          ]
+        ],
+        "ms_per_step": 141.4,
+        "sofa_ms": 105.69,
+        "osqp_ms": 0.678
+      },
+      {
+        "method": "C_pareto_3d",
+        "port": "U_mid",
+        "V": 0.8256,
+        "cover": 0.8571,
+        "theta_deg": 43.88,
+        "res_center": 0.0522,
+        "roi_drag_mm": 1.79,
+        "F_final_N": 0.0704,
+        "F_peak_N": 0.1467,
+        "eps_max": 0.1581,
+        "final_dy_mm": -3.68,
+        "steps": 20,
+        "replan_events": [],
+        "ms_per_step": 176.54,
+        "sofa_ms": 139.38,
+        "osqp_ms": 0.706
+      }
+    ],
+    "panel_path": null,
+    "individual_renders": []
+  }
+}

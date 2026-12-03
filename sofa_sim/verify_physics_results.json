@@ -1,0 +1,260 @@
+{
+  "experiment_a": {
+    "port": "U_mid",
+    "scope_pose": {
+      "port_name": "U_mid",
+      "port": [
+        223.41899450037468,
+        -2.2707277811600452e-14,
+        97.98902818503707
+      ],
+      "tip": [
+        84.81433293445318,
+        -5.733102298239661e-15,
+        47.54105704450094
+      ],
+      "shaft": [
+        -0.9396926207859084,
+        1.1507915602278503e-16,
+        -0.3420201433256687
+      ],
+      "axis": [
+        -0.6427876096865395,
+        7.871877887341986e-17,
+        -0.766044443118978
+      ],
+      "right": [
+        1.224646799147353e-16,
+        1.0,
+        0.0
+      ],
+      "up": [
+        -0.766044443118978,
+        9.38133875270273e-17,
+        0.6427876096865393
+      ],
+      "beta": 20.0,
+      "az_rel": 0.0,
+      "s_ins": 147.5,
+      "roll": 0.0,
+      "delta": 30.0
+    },
+    "rows": [
+      {
+        "grasp": "proximal",
+        "grasp_x_mm": 32.0,
+        "pull_amp_mm": 32.0,
+        "grasp_disp_mm": 31.14,
+        "F_r_N": 0.9332,
+        "eps_max": 0.5547,
+        "eps_p99": 0.4344,
+        "roi_drag_mm": 6.54,
+        "roi_tilt_deg": 0.58,
+        "cover": 1.0,
+        "theta_deg": 44.37,
+        "res_center": 0.1138,
+        "V": 0.9307
+      },
+      {
+        "grasp": "mid",
+        "grasp_x_mm": 44.0,
+        "pull_amp_mm": 26.0,
+        "grasp_disp_mm": 25.24,
+        "F_r_N": 0.8245,
+        "eps_max": 0.2985,
+        "eps_p99": 0.2353,
+        "roi_drag_mm": 4.59,
+        "roi_tilt_deg": 3.64,
+        "cover": 1.0,
+        "theta_deg": 47.22,
+        "res_center": 0.0827,
+        "V": 0.951
+      },
+      {
+        "grasp": "distal",
+        "grasp_x_mm": 56.0,
+        "pull_amp_mm": 26.0,
+        "grasp_disp_mm": 25.23,
+        "F_r_N": 0.5539,
+        "eps_max": 0.2774,
+        "eps_p99": 0.2036,
+        "roi_drag_mm": 1.92,
+        "roi_tilt_deg": 7.88,
+        "cover": 1.0,
+        "theta_deg": 49.47,
+        "res_center": 0.0355,
+        "V": 0.9685
+      }
+    ],
+    "mean_ms_per_step": 1.6852729829045912
+  },
+  "experiment_b": {
+    "port": "L_low",
+    "scope_pose": {
+      "port_name": "L_low",
+      "port": [
+        214.1649323676896,
+        -2.1573982054610107e-14,
+        70.57525274902329
+      ],
+      "tip": [
+        63.81411304194424,
+        -3.1613170909645028e-15,
+        15.8520298169163
+      ],
+      "shaft": [
+        -0.9396926207859084,
+        1.1507915602278503e-16,
+        -0.3420201433256687
+      ],
+      "axis": [
+        -0.6427876096865395,
+        7.871877887341986e-17,
+        -0.766044443118978
+      ],
+      "right": [
+        1.224646799147353e-16,
+        1.0,
+        0.0
+      ],
+      "up": [
+        -0.766044443118978,
+        9.38133875270273e-17,
+        0.6427876096865393
+      ],
+      "beta": 20.0,
+      "az_rel": 0.0,
+      "s_ins": 160.0,
+      "roll": 0.0,
+      "delta": 30.0
+    },
+    "peak_amp_mm": 24.0,
+    "peak_V": 0.6137,
+    "rows": [
+      {
+        "pull_amp_mm": 0.0,
+        "grasp_disp_mm": 0.06,
+        "F_r_N": 0.0563,
+        "eps_max": 0.076,
+        "roi_drag_mm": 0.03,
+        "roi_tilt_deg": 0.14,
+        "cover": 0.0,
+        "visible": 0.0,
+        "theta_deg": 47.35,
+        "res_center": 0.1657,
+        "V": 0.0
+      },
+      {
+        "pull_amp_mm": 12.0,
+        "grasp_disp_mm": 10.61,
+        "F_r_N": 1.4982,
+        "eps_max": 0.239,
+        "roi_drag_mm": 1.4,
+        "roi_tilt_deg": 1.25,
+        "cover": 0.0,
+        "visible": 0.0,
+        "theta_deg": 50.4,
+        "res_center": 0.2133,
+        "V": 0.0
+      },
+      {
+        "pull_amp_mm": 24.0,
+        "grasp_disp_mm": 22.55,
+        "F_r_N": 1.5643,
+        "eps_max": 0.3279,
+        "roi_drag_mm": 3.96,
+        "roi_tilt_deg": 2.88,
+        "cover": 1.0,
+        "visible": 1.0,
+        "theta_deg": 55.47,
+        "res_center": 0.2945,
+        "V": 0.6137
+      },
+      {
+        "pull_amp_mm": 34.0,
+        "grasp_disp_mm": 32.75,
+        "F_r_N": 1.3472,
+        "eps_max": 0.3515,
+        "roi_drag_mm": 6.64,
+        "roi_tilt_deg": 4.47,
+        "cover": 0.9796,
+        "visible": 1.0,
+        "theta_deg": 60.39,
+        "res_center": 0.3808,
+        "V": 0.4387
+      },
+      {
+        "pull_amp_mm": 44.0,
+        "grasp_disp_mm": 42.71,
+        "F_r_N": 1.3998,
+        "eps_max": 0.6208,
+        "roi_drag_mm": 9.22,
+        "roi_tilt_deg": 5.79,
+        "cover": 0.5102,
+        "visible": 0.8571,
+        "theta_deg": 64.16,
+        "res_center": 0.4597,
+        "V": 0.2083
+      },
+      {
+        "pull_amp_mm": 54.0,
+        "grasp_disp_mm": 52.61,
+        "F_r_N": 1.5175,
+        "eps_max": 1.0011,
+        "roi_drag_mm": 11.71,
+        "roi_tilt_deg": 7.44,
+        "cover": 0.0816,
+        "visible": 0.5102,
+        "theta_deg": 67.18,
+        "res_center": 0.5326,
+        "V": 0.036
+      },
+      {
+        "pull_amp_mm": 64.0,
+        "grasp_disp_mm": 62.47,
+        "F_r_N": 1.6769,
+        "eps_max": 1.4466,
+        "roi_drag_mm": 14.13,
+        "roi_tilt_deg": 9.53,
+        "cover": 0.0,
+        "visible": 0.2041,
+        "theta_deg": 70.74,
+        "res_center": 0.6005,
+        "V": 0.0
+      },
+      {
+        "pull_amp_mm": 74.0,
+        "grasp_disp_mm": 72.3,
+        "F_r_N": 1.8716,
+        "eps_max": 1.9429,
+        "roi_drag_mm": 16.52,
+        "roi_tilt_deg": 12.18,
+        "cover": 0.0,
+        "visible": 0.0408,
+        "theta_deg": 74.39,
+        "res_center": 0.6739,
+        "V": 0.0
+      },
+      {
+        "pull_amp_mm": 84.0,
+        "grasp_disp_mm": 82.11,
+        "F_r_N": 2.098,
+        "eps_max": 2.4817,
+        "roi_drag_mm": 18.87,
+        "roi_tilt_deg": 15.21,
+        "cover": 0.0,
+        "visible": 0.0,
+        "theta_deg": 83.11,
+        "res_center": 0.756,
+        "V": 0.0
+      }
+    ],
+    "mean_ms_per_step": 1.6929876216018773,
+    "images": {
+      "optimal": "/home/endow/projects/Multi-agent/sofa_sim/scope_view_optimal.png",
+      "overretract": "/home/endow/projects/Multi-agent/sofa_sim/scope_view_overretract.png"
+    }
+  },
+  "overall_ms_per_step": 1.689,
+  "overall_hz": 592.0
+}

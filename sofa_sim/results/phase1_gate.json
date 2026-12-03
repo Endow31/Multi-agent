@@ -1,0 +1,557 @@
+{
+  "phase": 1,
+  "started": "2026-12-02T17:06:55",
+  "tests": {
+    "randomisation_clearance": {
+      "roi_shift_applied": true,
+      "bed_center_shifted": true,
+      "young_modulus_applied": true,
+      "kappa_zero_applied": true,
+      "delta_zero_applied": true,
+      "three_clearances_finite": true,
+      "clearance_keys": [
+        "rod_tissue",
+        "scope_tissue",
+        "sight_rod"
+      ],
+      "clearance_values_mm": {
+        "scope_tissue": 56.239,
+        "rod_tissue": 5.334,
+        "sight_rod": 6.756
+      },
+      "clearance_gate": 0.5,
+      "pass": true
+    },
+    "jsonl_resume": {
+      "pass": true,
+      "recovered_keys": 2,
+      "rows_after_torn_line": 2
+    },
+    "L_low": {
+      "port": "L_low",
+      "threshold_V": 0.75,
+      "slow_seed": {
+        "amp_mm": 10.0,
+        "disp_mm": [
+          -3.489373591182386,
+          0.0,
+          9.371460502032695
+        ],
+        "sight_proxy": 0.31156477138601824,
+        "F_r_N": 0.0945816677233319,
+        "cover": 0.14285714285714285,
+        "reached": true
+      },
+      "slow_best": {
+        "name": "distal_c",
+        "xy_mm": [
+          56.0,
+          0.0
+        ],
+        "score": 1.9998,
+        "cover": 1.0,
+        "F_r_N": 0.1068,
+        "eps_max": 0.19,
+        "drag_mm": 1.6,
+        "clearance_mm": {
+          "scope_tissue": 28.193,
+          "rod_tissue": 5.239,
+          "sight_rod": 22.27
+        }
+      },
+      "slow_elapsed_s": 3.424,
+      "C_pareto": {
+        "method": "C_pareto",
+        "port": "L_low",
+        "seed": 0,
+        "kappa": 1.0,
+        "delta_deg": 30.0,
+        "case": {
+          "dx_mm": 0.0,
+          "dy_mm": 0.0,
+          "young_modulus_pa": 30000.0,
+          "dbeta_deg": 0.0,
+          "daz_deg": 0.0,
+          "ds_mm": 0.0
+        },
+        "slow": {
+          "best_name": "distal_c",
+          "grasp_xy_mm": [
+            56.0,
+            0.0
+          ],
+          "score": 1.9998,
+          "seed_amp_mm": 10.0,
+          "seed_sight_proxy": 0.3116,
+          "seed_F_r_N": 0.09458,
+          "seed_reached": true
+        },
+        "V": 0.7568,
+        "cover": 1.0,
+        "theta_deg": 52.53,
+        "res_center": 0.1984,
+        "roll_deg": 0.8,
+        "depth_mm": 35.12,
+        "roi_drag_mm": 1.17,
+        "roi_tilt_deg": 3.35,
+        "F_final_N": 0.1014,
+        "F_peak_N": 0.1321,
+        "eps_final": 0.1487,
+        "eps_max": 0.1702,
+        "L_trocar": 2.19,
+        "steps": 15,
+        "replan_count": 0,
+        "rescue_events": [],
+        "grasp_switches": 0,
+        "x_final": [
+          -1.907,
+          0.0,
+          20.854,
+          20.0,
+          -0.947,
+          159.795,
+          11.437
+        ],
+        "clearance_mm": {
+          "scope_tissue": 6.49,
+          "rod_tissue": 5.487,
+          "sight_rod": 7.654
+        },
+        "min_clearance_mm": 1.168,
+        "violation_final": 0.0,
+        "hard_ok": true,
+        "success_075": true,
+        "success_085": false,
+        "slow_layer_s": 3.424,
+        "step_total_ms": 67.02,
+        "sofa_ms": 29.51,
+        "osqp_ms": 0.647,
+        "geom_raycast_ms": 35.87,
+        "other_ms": 0.98
+      },
+      "C_pareto_3d": {
+        "method": "C_pareto_3d",
+        "port": "L_low",
+        "seed": 0,
+        "kappa": 1.0,
+        "delta_deg": 30.0,
+        "case": {
+          "dx_mm": 0.0,
+          "dy_mm": 0.0,
+          "young_modulus_pa": 30000.0,
+          "dbeta_deg": 0.0,
+          "daz_deg": 0.0,
+          "ds_mm": 0.0
+        },
+        "slow": {
+          "best_name": "distal_c",
+          "grasp_xy_mm": [
+            56.0,
+            0.0
+          ],
+          "score": 1.9998,
+          "seed_amp_mm": 10.0,
+          "seed_sight_proxy": 0.3116,
+          "seed_F_r_N": 0.09458,
+          "seed_reached": true
+        },
+        "V": 0.7668,
+        "cover": 1.0,
+        "theta_deg": 52.33,
+        "res_center": 0.1904,
+        "roll_deg": 1.24,
+        "depth_mm": 35.02,
+        "roi_drag_mm": 1.09,
+        "roi_tilt_deg": 3.27,
+        "F_final_N": 0.0799,
+        "F_peak_N": 0.1176,
+        "eps_final": 0.113,
+        "eps_max": 0.1613,
+        "L_trocar": 2.24,
+        "steps": 19,
+        "replan_count": 1,
+        "rescue_events": [
+          {
+            "step": 6,
+            "reason": "zero_gradient",
+            "pulse_mm": 4.0,
+            "V_before": 0.0,
+            "V_after": 0.0,
+            "cover_before": 0.0,
+            "cover_after": 0.0,
+            "accepted": true
+          }
+        ],
+        "grasp_switches": 0,
+        "x_final": [
+          -2.387,
+          -0.99,
+          19.501,
+          20.0,
+          -1.09,
+          159.857,
+          12.386
+        ],
+        "clearance_mm": {
+          "scope_tissue": 6.955,
+          "rod_tissue": 5.508,
+          "sight_rod": 6.548
+        },
+        "min_clearance_mm": 3.976,
+        "violation_final": 0.0,
+        "hard_ok": true,
+        "success_075": true,
+        "success_085": false,
+        "slow_layer_s": 3.424,
+        "step_total_ms": 113.62,
+        "sofa_ms": 71.02,
+        "osqp_ms": 0.694,
+        "geom_raycast_ms": 40.7,
+        "other_ms": 1.21
+      },
+      "B_serial_fair": {
+        "method": "B_serial_fair",
+        "port": "L_low",
+        "seed": 0,
+        "kappa": 1.0,
+        "delta_deg": 30.0,
+        "case": {
+          "dx_mm": 0.0,
+          "dy_mm": 0.0,
+          "young_modulus_pa": 30000.0,
+          "dbeta_deg": 0.0,
+          "daz_deg": 0.0,
+          "ds_mm": 0.0
+        },
+        "slow": {
+          "best_name": "distal_c",
+          "grasp_xy_mm": [
+            56.0,
+            0.0
+          ],
+          "score": 1.9998,
+          "seed_amp_mm": 10.0,
+          "seed_sight_proxy": 0.3116,
+          "seed_F_r_N": 0.09458,
+          "seed_reached": true
+        },
+        "V": 0.7622,
+        "cover": 1.0,
+        "theta_deg": 52.13,
+        "res_center": 0.1925,
+        "roll_deg": 0.28,
+        "depth_mm": 35.05,
+        "roi_drag_mm": 1.12,
+        "roi_tilt_deg": 3.81,
+        "F_final_N": 0.1195,
+        "F_peak_N": 0.1195,
+        "eps_final": 0.1733,
+        "eps_max": 0.1733,
+        "L_trocar": 2.0,
+        "steps": 15,
+        "replan_count": 0,
+        "rescue_events": [],
+        "grasp_switches": 0,
+        "x_final": [
+          -6.38,
+          0.0,
+          14.673,
+          20.0,
+          -0.021,
+          160.859,
+          0.303
+        ],
+        "clearance_mm": {
+          "scope_tissue": 10.192,
+          "rod_tissue": 5.801,
+          "sight_rod": 5.619
+        },
+        "min_clearance_mm": 0.579,
+        "violation_final": 0.0,
+        "hard_ok": true,
+        "success_075": true,
+        "success_085": false,
+        "slow_layer_s": 3.424,
+        "step_total_ms": 35.85,
+        "sofa_ms": 5.96,
+        "osqp_ms": 0.441,
+        "geom_raycast_ms": 28.6,
+        "other_ms": 0.84
+      },
+      "criteria": {
+        "cover_ge_0.99": true,
+        "V_ge_threshold": true,
+        "zero_hard_violation": true,
+        "clearance_ok": true,
+        "min_clearance_ok": true,
+        "F_within_limit": true,
+        "slow_seed_returned": true
+      },
+      "pass": true
+    },
+    "U_mid": {
+      "port": "U_mid",
+      "threshold_V": 0.9,
+      "slow_seed": {
+        "amp_mm": 12.0,
+        "disp_mm": [
+          -4.187248309418864,
+          0.0,
+          11.245752602439236
+        ],
+        "sight_proxy": 0.38158768811767807,
+        "F_r_N": 0.09878087031707473,
+        "cover": 0.0,
+        "reached": true
+      },
+      "slow_best": {
+        "name": "distal_c",
+        "xy_mm": [
+          56.0,
+          0.0
+        ],
+        "score": 1.9998,
+        "cover": 1.0,
+        "F_r_N": 0.1068,
+        "eps_max": 0.19,
+        "drag_mm": 1.6,
+        "clearance_mm": {
+          "scope_tissue": 43.676,
+          "rod_tissue": 5.239,
+          "sight_rod": 11.232
+        }
+      },
+      "slow_elapsed_s": 3.51,
+      "C_pareto": {
+        "method": "C_pareto",
+        "port": "U_mid",
+        "seed": 0,
+        "kappa": 1.0,
+        "delta_deg": 30.0,
+        "case": {
+          "dx_mm": 0.0,
+          "dy_mm": 0.0,
+          "young_modulus_pa": 30000.0,
+          "dbeta_deg": 0.0,
+          "daz_deg": 0.0,
+          "ds_mm": 0.0
+        },
+        "slow": {
+          "best_name": "distal_c",
+          "grasp_xy_mm": [
+            56.0,
+            0.0
+          ],
+          "score": 1.9998,
+          "seed_amp_mm": 12.0,
+          "seed_sight_proxy": 0.3816,
+          "seed_F_r_N": 0.09878,
+          "seed_reached": true
+        },
+        "V": 0.9674,
+        "cover": 1.0,
+        "theta_deg": 44.98,
+        "res_center": 0.0222,
+        "roll_deg": 0.34,
+        "depth_mm": 71.47,
+        "roi_drag_mm": 1.6,
+        "roi_tilt_deg": 4.02,
+        "F_final_N": 0.0849,
+        "F_peak_N": 0.1295,
+        "eps_final": 0.1352,
+        "eps_max": 0.1716,
+        "L_trocar": 8.0,
+        "steps": 2,
+        "replan_count": 0,
+        "rescue_events": [],
+        "grasp_switches": 0,
+        "x_final": [
+          -4.5,
+          0.0,
+          24.246,
+          20.0,
+          0.009,
+          148.466,
+          0.012
+        ],
+        "clearance_mm": {
+          "scope_tissue": 38.33,
+          "rod_tissue": 5.448,
+          "sight_rod": 6.56
+        },
+        "min_clearance_mm": 1.201,
+        "violation_final": 0.0,
+        "hard_ok": true,
+        "success_075": true,
+        "success_085": true,
+        "slow_layer_s": 3.51,
+        "step_total_ms": 105.88,
+        "sofa_ms": 73.19,
+        "osqp_ms": 0.654,
+        "geom_raycast_ms": 31.15,
+        "other_ms": 0.88
+      },
+      "C_pareto_3d": {
+        "method": "C_pareto_3d",
+        "port": "U_mid",
+        "seed": 0,
+        "kappa": 1.0,
+        "delta_deg": 30.0,
+        "case": {
+          "dx_mm": 0.0,
+          "dy_mm": 0.0,
+          "young_modulus_pa": 30000.0,
+          "dbeta_deg": 0.0,
+          "daz_deg": 0.0,
+          "ds_mm": 0.0
+        },
+        "slow": {
+          "best_name": "distal_c",
+          "grasp_xy_mm": [
+            56.0,
+            0.0
+          ],
+          "score": 1.9998,
+          "seed_amp_mm": 12.0,
+          "seed_sight_proxy": 0.3816,
+          "seed_F_r_N": 0.09878,
+          "seed_reached": true
+        },
+        "V": 0.9674,
+        "cover": 1.0,
+        "theta_deg": 46.87,
+        "res_center": 0.0268,
+        "roll_deg": 4.24,
+        "depth_mm": 71.04,
+        "roi_drag_mm": 2.88,
+        "roi_tilt_deg": 5.7,
+        "F_final_N": 0.0982,
+        "F_peak_N": 0.0982,
+        "eps_final": 0.1552,
+        "eps_max": 0.1677,
+        "L_trocar": 8.01,
+        "steps": 10,
+        "replan_count": 1,
+        "rescue_events": [
+          {
+            "step": 10,
+            "reason": "stall",
+            "pulse_mm": 4.0,
+            "V_before": 0.832,
+            "V_after": 0.9667,
+            "cover_before": 0.8571,
+            "cover_after": 1.0,
+            "accepted": true
+          }
+        ],
+        "grasp_switches": 0,
+        "x_final": [
+          -6.337,
+          -5.45,
+          24.936,
+          20.0,
+          0.407,
+          149.391,
+          0.514
+        ],
+        "clearance_mm": {
+          "scope_tissue": 38.253,
+          "rod_tissue": 4.188,
+          "sight_rod": 7.67
+        },
+        "min_clearance_mm": 1.258,
+        "violation_final": 0.0,
+        "hard_ok": true,
+        "success_075": true,
+        "success_085": true,
+        "slow_layer_s": 3.51,
+        "step_total_ms": 181.17,
+        "sofa_ms": 131.99,
+        "osqp_ms": 0.693,
+        "geom_raycast_ms": 46.92,
+        "other_ms": 1.57
+      },
+      "B_serial_fair": {
+        "method": "B_serial_fair",
+        "port": "U_mid",
+        "seed": 0,
+        "kappa": 1.0,
+        "delta_deg": 30.0,
+        "case": {
+          "dx_mm": 0.0,
+          "dy_mm": 0.0,
+          "young_modulus_pa": 30000.0,
+          "dbeta_deg": 0.0,
+          "daz_deg": 0.0,
+          "ds_mm": 0.0
+        },
+        "slow": {
+          "best_name": "distal_c",
+          "grasp_xy_mm": [
+            56.0,
+            0.0
+          ],
+          "score": 1.9998,
+          "seed_amp_mm": 12.0,
+          "seed_sight_proxy": 0.3816,
+          "seed_F_r_N": 0.09878,
+          "seed_reached": true
+        },
+        "V": 0.9686,
+        "cover": 1.0,
+        "theta_deg": 47.43,
+        "res_center": 0.0247,
+        "roll_deg": 0.43,
+        "depth_mm": 71.73,
+        "roi_drag_mm": 2.04,
+        "roi_tilt_deg": 6.34,
+        "F_final_N": 0.1121,
+        "F_peak_N": 0.1181,
+        "eps_final": 0.1973,
+        "eps_max": 0.1973,
+        "L_trocar": 8.0,
+        "steps": 4,
+        "replan_count": 0,
+        "rescue_events": [],
+        "grasp_switches": 0,
+        "x_final": [
+          -9.569,
+          0.0,
+          22.01,
+          20.0,
+          0.052,
+          149.092,
+          0.038
+        ],
+        "clearance_mm": {
+          "scope_tissue": 42.833,
+          "rod_tissue": 5.687,
+          "sight_rod": 8.666
+        },
+        "min_clearance_mm": 1.393,
+        "violation_final": 0.0,
+        "hard_ok": true,
+        "success_075": true,
+        "success_085": true,
+        "slow_layer_s": 3.51,
+        "step_total_ms": 25.95,
+        "sofa_ms": 16.16,
+        "osqp_ms": 0.203,
+        "geom_raycast_ms": 9.41,
+        "other_ms": 0.18
+      },
+      "criteria": {
+        "cover_ge_0.99": true,
+        "V_ge_threshold": true,
+        "zero_hard_violation": true,
+        "clearance_ok": true,
+        "min_clearance_ok": true,
+        "F_within_limit": true,
+        "slow_seed_returned": true
+      },
+      "pass": true
+    }
+  },
+  "pass": true,
+  "finished": "2026-12-02T17:07:13"
+}

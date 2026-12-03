@@ -1,0 +1,65 @@
+{
+  "generated": "2026-12-03 01:23:02",
+  "rows": [
+    {
+      "port": "L_low",
+      "method": "B_fixed",
+      "render_path": "/home/endow/projects/Multi-agent/sofa_sim/results/renders/scope_L_low_B_fixed.png",
+      "V": 0.5399,
+      "cover": 1.0,
+      "F_final_N": 0.1195,
+      "theta_deg": 58.86,
+      "res_center": 0.3522
+    },
+    {
+      "port": "L_low",
+      "method": "B_serial_fair",
+      "render_path": "/home/endow/projects/Multi-agent/sofa_sim/results/renders/scope_L_low_B_serial_fair.png",
+      "V": 0.7622,
+      "cover": 1.0,
+      "F_final_N": 0.1195,
+      "theta_deg": 52.13,
+      "res_center": 0.1925
+    },
+    {
+      "port": "L_low",
+      "method": "C_pareto",
+      "render_path": "/home/endow/projects/Multi-agent/sofa_sim/results/renders/scope_L_low_C_pareto.png",
+      "V": 0.7568,
+      "cover": 1.0,
+      "F_final_N": 0.1014,
+      "theta_deg": 52.53,
+      "res_center": 0.1984
+    },
+    {
+      "port": "U_mid",
+      "method": "B_fixed",
+      "render_path": "/home/endow/projects/Multi-agent/sofa_sim/results/renders/scope_U_mid_B_fixed.png",
+      "V": 0.9672,
+      "cover": 1.0,
+      "F_final_N": 0.1121,
+      "theta_deg": 48.03,
+      "res_center": 0.0383
+    },
+    {
+      "port": "U_mid",
+      "method": "B_serial_fair",
+      "render_path": "/home/endow/projects/Multi-agent/sofa_sim/results/renders/scope_U_mid_B_serial_fair.png",
+      "V": 0.9686,
+      "cover": 1.0,
+      "F_final_N": 0.1121,
+      "theta_deg": 47.43,
+      "res_center": 0.0247
+    },
+    {
+      "port": "U_mid",
+      "method": "C_pareto",
+      "render_path": "/home/endow/projects/Multi-agent/sofa_sim/results/renders/scope_U_mid_C_pareto.png",
+      "V": 0.9674,
+      "cover": 1.0,
+      "F_final_N": 0.0849,
+      "theta_deg": 44.98,
+      "res_center": 0.0222
+    }
+  ]
+}

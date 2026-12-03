@@ -1,0 +1,288 @@
+{
+  "checks": [
+    {
+      "ok": true,
+      "msg": "compare rows == 300",
+      "detail": 300
+    },
+    {
+      "ok": true,
+      "msg": "compare keys unique",
+      "detail": 300
+    },
+    {
+      "ok": true,
+      "msg": "75 trials per method",
+      "detail": {
+        "B_fixed": 75,
+        "B_serial_fair": 75,
+        "C_pareto": 75,
+        "C_pareto_3d": 75
+      }
+    },
+    {
+      "ok": true,
+      "msg": "60 kappa=0 trials",
+      "detail": 60
+    },
+    {
+      "ok": true,
+      "msg": "no non-finite key metrics",
+      "detail": []
+    },
+    {
+      "ok": true,
+      "msg": "timing components sum to total (<=0.12 ms)",
+      "detail": 0
+    },
+    {
+      "ok": true,
+      "msg": "all final clearances >= 0.5 mm",
+      "detail": []
+    },
+    {
+      "ok": true,
+      "msg": "summary groups recompute from raw rows",
+      "detail": []
+    },
+    {
+      "ok": true,
+      "msg": "20 paired Wilcoxon entries",
+      "detail": 20
+    },
+    {
+      "ok": true,
+      "msg": "Wilcoxon p-values in [0,1]",
+      "detail": []
+    },
+    {
+      "ok": true,
+      "msg": "ablation trials == 105",
+      "detail": 105
+    },
+    {
+      "ok": true,
+      "msg": "ablation split 35/40/30",
+      "detail": {
+        "pareto_w": 35,
+        "grasp": 40,
+        "scope": 30
+      }
+    },
+    {
+      "ok": true,
+      "msg": "21 ablation groups",
+      "detail": 21
+    },
+    {
+      "ok": true,
+      "msg": "phase1 gate passed",
+      "detail": true
+    },
+    {
+      "ok": true,
+      "msg": "figure fig_sofa_methods_compare.png exists, non-trivial",
+      "detail": {
+        "exists": true,
+        "dpi": [
+          299.9994,
+          299.9994
+        ],
+        "size": 322294
+      }
+    },
+    {
+      "ok": true,
+      "msg": "figure fig_sofa_pareto_frontier.png exists, non-trivial",
+      "detail": {
+        "exists": true,
+        "dpi": [
+          299.9994,
+          299.9994
+        ],
+        "size": 266948
+      }
+    },
+    {
+      "ok": true,
+      "msg": "figure fig_sofa_ablations.png exists, non-trivial",
+      "detail": {
+        "exists": true,
+        "dpi": [
+          299.9994,
+          299.9994
+        ],
+        "size": 241523
+      }
+    },
+    {
+      "ok": true,
+      "msg": "figure fig_sofa_timing_breakdown.png exists, non-trivial",
+      "detail": {
+        "exists": true,
+        "dpi": [
+          299.9994,
+          299.9994
+        ],
+        "size": 149370
+      }
+    },
+    {
+      "ok": true,
+      "msg": "figure fig_sofa_scope_L_low.png exists, non-trivial",
+      "detail": {
+        "exists": true,
+        "dpi": [
+          299.9994,
+          299.9994
+        ],
+        "size": 117553
+      }
+    },
+    {
+      "ok": true,
+      "msg": "figure fig_sofa_scope_U_mid.png exists, non-trivial",
+      "detail": {
+        "exists": true,
+        "dpi": [
+          299.9994,
+          299.9994
+        ],
+        "size": 146867
+      }
+    },
+    {
+      "ok": true,
+      "msg": "all figures 300 DPI",
+      "detail": {
+        "fig_sofa_methods_compare.png": [
+          299.9994,
+          299.9994
+        ],
+        "fig_sofa_pareto_frontier.png": [
+          299.9994,
+          299.9994
+        ],
+        "fig_sofa_ablations.png": [
+          299.9994,
+          299.9994
+        ],
+        "fig_sofa_timing_breakdown.png": [
+          299.9994,
+          299.9994
+        ],
+        "fig_sofa_scope_L_low.png": [
+          299.9994,
+          299.9994
+        ],
+        "fig_sofa_scope_U_mid.png": [
+          299.9994,
+          299.9994
+        ]
+      }
+    },
+    {
+      "ok": true,
+      "msg": "report exists and substantial",
+      "detail": 15665
+    },
+    {
+      "ok": true,
+      "msg": "report has no banned text '曝光'",
+      "detail": "曝光"
+    },
+    {
+      "ok": true,
+      "msg": "report has no banned text '达标未达标'",
+      "detail": "达标未达标"
+    },
+    {
+      "ok": true,
+      "msg": "report has no banned text '达标达标'",
+      "detail": "达标达标"
+    },
+    {
+      "ok": true,
+      "msg": "report has no banned text 'TODO'",
+      "detail": "TODO"
+    },
+    {
+      "ok": true,
+      "msg": "report has no banned text 'FIXME'",
+      "detail": "FIXME"
+    },
+    {
+      "ok": true,
+      "msg": "report has no banned text 'nan%'",
+      "detail": "nan%"
+    },
+    {
+      "ok": true,
+      "msg": "markdown tables column-consistent",
+      "detail": []
+    },
+    {
+      "ok": true,
+      "msg": "all report-referenced sofa_sim paths exist",
+      "detail": []
+    },
+    {
+      "ok": true,
+      "msg": "no git-visible change outside sofa_sim/",
+      "detail": []
+    }
+  ],
+  "pass": true,
+  "n_checks": 31,
+  "n_failed": 0,
+  "figures": {
+    "fig_sofa_methods_compare.png": {
+      "exists": true,
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "size": 322294
+    },
+    "fig_sofa_pareto_frontier.png": {
+      "exists": true,
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "size": 266948
+    },
+    "fig_sofa_ablations.png": {
+      "exists": true,
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "size": 241523
+    },
+    "fig_sofa_timing_breakdown.png": {
+      "exists": true,
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "size": 149370
+    },
+    "fig_sofa_scope_L_low.png": {
+      "exists": true,
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "size": 117553
+    },
+    "fig_sofa_scope_U_mid.png": {
+      "exists": true,
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "size": 146867
+    }
+  }
+}
