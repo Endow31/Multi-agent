@@ -1,0 +1,183 @@
+{
+  "phase": "A",
+  "started": "2026-12-03 15:18:08",
+  "mesh": {
+    "n_nodes": 180,
+    "n_tets": 540,
+    "min_volume_mm3": 1.546869338808562,
+    "max_volume_mm3": 43.14044897346205,
+    "all_positive": true
+  },
+  "framing_pose": {
+    "beta": 20.0,
+    "az_rel": 0.0,
+    "s_ins": 150.0
+  },
+  "rest": {
+    "cover_cvs": 0.0,
+    "cover_duct": 0.0,
+    "cover_artery": 0.0,
+    "F_r_N": 0.0,
+    "eps_max": 0.1618,
+    "clearance_mm": {
+      "scope_tissue": 22.654,
+      "rod_tissue": 1.605,
+      "sight_rod": 6.124
+    }
+  },
+  "speed": {
+    "steps": 100,
+    "seconds": 0.2257,
+    "hz": 443.1
+  },
+  "rest_occlusion_pass": true,
+  "speed_pass": true,
+  "coupling": {
+    "kappa_0": {
+      "rest_cover": 0.0,
+      "cover_duct": 1.0,
+      "cover_artery": 1.0,
+      "cover_cvs": 1.0,
+      "roi_drag_mm": 0.0,
+      "duct_drag_mm": 0.0,
+      "artery_drag_mm": 0.0,
+      "F_r_N": 0.2339,
+      "eps_max": 0.4505,
+      "gb_drag_mm": 10.305
+    },
+    "kappa_1": {
+      "rest_cover": 0.0,
+      "cover_duct": 1.0,
+      "cover_artery": 1.0,
+      "cover_cvs": 1.0,
+      "roi_drag_mm": 5.834,
+      "duct_drag_mm": 6.836,
+      "artery_drag_mm": 4.862,
+      "F_r_N": 0.6159,
+      "eps_max": 0.4264,
+      "gb_drag_mm": 9.094
+    },
+    "checks": {
+      "drag_in_3_15mm": true,
+      "F_k1_gt_k0": true,
+      "k0_drag_small": true
+    },
+    "pass": true
+  },
+  "grasp_lever": {
+    "neck": {
+      "best": {
+        "disp_mm": [
+          -8.0,
+          0.0,
+          18.0
+        ],
+        "cover": 0.0,
+        "cover_duct": 0.0,
+        "cover_artery": 0.0,
+        "F_r_N": 2.7406,
+        "eps_max": 2.074,
+        "roi_drag_mm": 10.448,
+        "roll_deg": -18.15,
+        "V": 0.0
+      },
+      "reached_exposure": false,
+      "within_force_budget": false
+    },
+    "body": {
+      "best": {
+        "disp_mm": [
+          -16.0,
+          0.0,
+          26.0
+        ],
+        "cover": 0.6,
+        "cover_duct": 0.6,
+        "cover_artery": 1.0,
+        "F_r_N": 2.9846,
+        "eps_max": 0.9856,
+        "roi_drag_mm": 11.84,
+        "roll_deg": -35.44,
+        "V": 0.0569
+      },
+      "reached_exposure": false,
+      "within_force_budget": false
+    },
+    "fundus": {
+      "best": {
+        "disp_mm": [
+          -8.0,
+          14.0,
+          20.0
+        ],
+        "cover": 1.0,
+        "cover_duct": 1.0,
+        "cover_artery": 1.0,
+        "F_r_N": 0.6159,
+        "eps_max": 0.4264,
+        "roi_drag_mm": 5.834,
+        "roll_deg": -30.39,
+        "V": 0.2726
+      },
+      "reached_exposure": true,
+      "within_force_budget": true
+    },
+    "pass": true
+  },
+  "renders": {
+    "rest": {
+      "path": "/home/endow/projects/Multi-agent/sofa_sim/figures/fig_gb_view_rest.png",
+      "disp_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cover_cvs": 0.0,
+      "cover_duct": 0.0,
+      "cover_artery": 0.0,
+      "V": 0.0,
+      "F_r_N": 0.0,
+      "eps_max": 0.1618,
+      "roi_drag_mm": 0.0,
+      "roll_deg": -2.92,
+      "file_size": 61520
+    },
+    "exposed": {
+      "path": "/home/endow/projects/Multi-agent/sofa_sim/figures/fig_gb_view_exposed.png",
+      "disp_mm": [
+        -12.0,
+        0.0,
+        24.0
+      ],
+      "cover_cvs": 1.0,
+      "cover_duct": 1.0,
+      "cover_artery": 1.0,
+      "V": 0.5013,
+      "F_r_N": 0.761,
+      "eps_max": 0.4062,
+      "roi_drag_mm": 1.558,
+      "roll_deg": -6.82,
+      "file_size": 51735
+    },
+    "overretract": {
+      "path": "/home/endow/projects/Multi-agent/sofa_sim/figures/fig_gb_view_overretract.png",
+      "disp_mm": [
+        -8.0,
+        14.0,
+        20.0
+      ],
+      "cover_cvs": 1.0,
+      "cover_duct": 1.0,
+      "cover_artery": 1.0,
+      "V": 0.2726,
+      "F_r_N": 0.6159,
+      "eps_max": 0.4264,
+      "roi_drag_mm": 5.834,
+      "roll_deg": -30.39,
+      "file_size": 45662
+    }
+  },
+  "renders_pass": true,
+  "pass": true,
+  "finished": "2026-12-03 15:18:15"
+}

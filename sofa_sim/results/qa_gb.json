@@ -1,0 +1,254 @@
+{
+  "checks": [
+    {
+      "ok": true,
+      "msg": "gb_compare rows == 160",
+      "detail": 160
+    },
+    {
+      "ok": true,
+      "msg": "gb_compare keys unique",
+      "detail": 160
+    },
+    {
+      "ok": true,
+      "msg": "no errored GB trials",
+      "detail": 0
+    },
+    {
+      "ok": true,
+      "msg": "40 trials per port/kappa",
+      "detail": {
+        "L_low|kappa=0.0": 40,
+        "L_low|kappa=1.0": 40,
+        "U_mid|kappa=0.0": 40,
+        "U_mid|kappa=1.0": 40
+      }
+    },
+    {
+      "ok": true,
+      "msg": "40 trials per method",
+      "detail": {
+        "B_fixed": 40,
+        "B_serial_fair": 40,
+        "C_pareto": 40,
+        "C_pareto_3d": 40
+      }
+    },
+    {
+      "ok": true,
+      "msg": "GB summary recomputes from raw rows",
+      "detail": []
+    },
+    {
+      "ok": true,
+      "msg": "16 paired Wilcoxon entries",
+      "detail": 16
+    },
+    {
+      "ok": true,
+      "msg": "GB timing components add up",
+      "detail": 0
+    },
+    {
+      "ok": true,
+      "msg": "all successful GB trials clearances >=0.5 mm",
+      "detail": 0
+    },
+    {
+      "ok": true,
+      "msg": "Phase-A physics+visual gate passed",
+      "detail": true
+    },
+    {
+      "ok": true,
+      "msg": "all GB tets positive",
+      "detail": 1.546869338808562
+    },
+    {
+      "ok": true,
+      "msg": "GB CPU speed >=100 Hz",
+      "detail": 443.1
+    },
+    {
+      "ok": true,
+      "msg": "rest CVS occlusion <=0.10",
+      "detail": 0.0
+    },
+    {
+      "ok": true,
+      "msg": "bidirectional coupling check passed",
+      "detail": {
+        "drag_in_3_15mm": true,
+        "F_k1_gt_k0": true,
+        "k0_drag_small": true
+      }
+    },
+    {
+      "ok": true,
+      "msg": "figure fig_gb_methods_compare.png exists / 300 DPI",
+      "detail": {
+        "exists": true,
+        "dpi": [
+          299.9994,
+          299.9994
+        ],
+        "size": 270596
+      }
+    },
+    {
+      "ok": true,
+      "msg": "figure fig_gb_scope_L_low.png exists / 300 DPI",
+      "detail": {
+        "exists": true,
+        "dpi": [
+          299.9994,
+          299.9994
+        ],
+        "size": 819252
+      }
+    },
+    {
+      "ok": true,
+      "msg": "figure fig_gb_scope_U_mid.png exists / 300 DPI",
+      "detail": {
+        "exists": true,
+        "dpi": [
+          299.9994,
+          299.9994
+        ],
+        "size": 768453
+      }
+    },
+    {
+      "ok": true,
+      "msg": "view render fig_gb_view_rest.png exists",
+      "detail": {
+        "exists": true,
+        "size": 61520
+      }
+    },
+    {
+      "ok": true,
+      "msg": "view render fig_gb_view_exposed.png exists",
+      "detail": {
+        "exists": true,
+        "size": 51735
+      }
+    },
+    {
+      "ok": true,
+      "msg": "view render fig_gb_view_overretract.png exists",
+      "detail": {
+        "exists": true,
+        "size": 45662
+      }
+    },
+    {
+      "ok": true,
+      "msg": "BENCHMARK2_REPORT exists/substantial",
+      "detail": 8720
+    },
+    {
+      "ok": true,
+      "msg": "report has no '曝光'",
+      "detail": "曝光"
+    },
+    {
+      "ok": true,
+      "msg": "report has no '达标未达标'",
+      "detail": "达标未达标"
+    },
+    {
+      "ok": true,
+      "msg": "report has no '假优势'",
+      "detail": "假优势"
+    },
+    {
+      "ok": true,
+      "msg": "report has no 'TODO'",
+      "detail": "TODO"
+    },
+    {
+      "ok": true,
+      "msg": "report has no 'FIXME'",
+      "detail": "FIXME"
+    },
+    {
+      "ok": true,
+      "msg": "report has no 'nan%'",
+      "detail": "nan%"
+    },
+    {
+      "ok": true,
+      "msg": "report tables column-consistent",
+      "detail": []
+    },
+    {
+      "ok": true,
+      "msg": "report-referenced files exist",
+      "detail": []
+    },
+    {
+      "ok": true,
+      "msg": "Benchmark-1 compare rows intact (300)",
+      "detail": 300
+    },
+    {
+      "ok": true,
+      "msg": "Benchmark-1 STAGE4_REPORT intact",
+      "detail": null
+    },
+    {
+      "ok": true,
+      "msg": "Benchmark-1 QA record still PASS",
+      "detail": true
+    },
+    {
+      "ok": true,
+      "msg": "no git-visible change outside sofa_sim/",
+      "detail": []
+    }
+  ],
+  "pass": true,
+  "n_checks": 33,
+  "n_failed": 0,
+  "figures": {
+    "fig_gb_methods_compare.png": {
+      "exists": true,
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "size": 270596
+    },
+    "fig_gb_scope_L_low.png": {
+      "exists": true,
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "size": 819252
+    },
+    "fig_gb_scope_U_mid.png": {
+      "exists": true,
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "size": 768453
+    },
+    "fig_gb_view_rest.png": {
+      "exists": true,
+      "size": 61520
+    },
+    "fig_gb_view_exposed.png": {
+      "exists": true,
+      "size": 51735
+    },
+    "fig_gb_view_overretract.png": {
+      "exists": true,
+      "size": 45662
+    }
+  }
+}

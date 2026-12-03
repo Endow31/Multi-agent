@@ -1,0 +1,8 @@
+{
+  "generated": "2026-12-03 15:48:56",
+  "n_gb_trials": 160,
+  "n_groups": 16,
+  "figure": "/home/endow/projects/Multi-agent/sofa_sim/figures/fig_gb_methods_compare.png",
+  "report": "/home/endow/projects/Multi-agent/sofa_sim/results/BENCHMARK2_REPORT.md",
+  "phase_a_pass": true
+}

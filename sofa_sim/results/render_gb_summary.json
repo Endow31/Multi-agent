@@ -1,0 +1,71 @@
+{
+  "generated": "2026-12-03 15:29:57",
+  "rows": [
+    {
+      "port": "L_low",
+      "method": "B_fixed",
+      "render_path": "/home/endow/projects/Multi-agent/sofa_sim/results/renders/gb_L_low_B_fixed.png",
+      "V": 0.4999,
+      "cover": 1.0,
+      "F_final_N": 0.5616,
+      "eps_max": 0.3914,
+      "roi_drag_mm": 1.53,
+      "roll_deg": -6.32
+    },
+    {
+      "port": "L_low",
+      "method": "B_serial_fair",
+      "render_path": "/home/endow/projects/Multi-agent/sofa_sim/results/renders/gb_L_low_B_serial_fair.png",
+      "V": 0.5639,
+      "cover": 0.8667,
+      "F_final_N": 0.5616,
+      "eps_max": 0.3914,
+      "roi_drag_mm": 1.53,
+      "roll_deg": -6.45
+    },
+    {
+      "port": "L_low",
+      "method": "C_pareto",
+      "render_path": "/home/endow/projects/Multi-agent/sofa_sim/results/renders/gb_L_low_C_pareto.png",
+      "V": 0.6389,
+      "cover": 0.9333,
+      "F_final_N": 0.7126,
+      "eps_max": 0.3276,
+      "roi_drag_mm": 0.31,
+      "roll_deg": -3.95
+    },
+    {
+      "port": "U_mid",
+      "method": "B_fixed",
+      "render_path": "/home/endow/projects/Multi-agent/sofa_sim/results/renders/gb_U_mid_B_fixed.png",
+      "V": 0.9679,
+      "cover": 1.0,
+      "F_final_N": 1.0465,
+      "eps_max": 0.5483,
+      "roi_drag_mm": 2.79,
+      "roll_deg": -11.17
+    },
+    {
+      "port": "U_mid",
+      "method": "B_serial_fair",
+      "render_path": "/home/endow/projects/Multi-agent/sofa_sim/results/renders/gb_U_mid_B_serial_fair.png",
+      "V": 0.9693,
+      "cover": 1.0,
+      "F_final_N": 1.0465,
+      "eps_max": 0.5483,
+      "roi_drag_mm": 2.79,
+      "roll_deg": -11.16
+    },
+    {
+      "port": "U_mid",
+      "method": "C_pareto",
+      "render_path": "/home/endow/projects/Multi-agent/sofa_sim/results/renders/gb_U_mid_C_pareto.png",
+      "V": 0.8521,
+      "cover": 1.0,
+      "F_final_N": 0.6765,
+      "eps_max": 0.5372,
+      "roi_drag_mm": 2.5,
+      "roll_deg": -8.87
+    }
+  ]
+}
