@@ -77,10 +77,28 @@ def main() -> int:
     checks.append(check(hard("B2", "C_adaptive_cbf") >= hard("B2", "C_adaptive_nocbf"),
                         "B2 CBF hard >= no-CBF", (hard("B2", "C_adaptive_cbf"), hard("B2", "C_adaptive_nocbf"))))
 
+    # Full-stack ablation suite
+    abl_path = os.path.join(RES, "v7_ablations.jsonl")
+    abl_sum_path = os.path.join(RES, "v7_ablations_summary.json")
+    abl_rows = read_jsonl(abl_path) if os.path.exists(abl_path) else []
+    abl_sum = json.load(open(abl_sum_path, encoding="utf-8")) if os.path.exists(abl_sum_path) else {}
+    abl_keys = [(r.get("variant"), r.get("port"), int(r.get("seed", -1))) for r in abl_rows]
+    checks.append(check(len(abl_rows) == 80 and len(set(abl_keys)) == 80,
+                        "v7 ablations 8x10 = 80 unique rows", len(abl_rows)))
+    checks.append(check(not any("error" in r for r in abl_rows), "v7 ablations no errors",
+                        sum(1 for r in abl_rows if "error" in r)))
+    checks.append(check(len(abl_sum.get("variants", {})) == 8 and len(abl_sum.get("tests", {})) == 7,
+                        "v7 ablation summary 8 variants / 7 Wilcoxon tests",
+                        (len(abl_sum.get("variants", {})), len(abl_sum.get("tests", {})))))
+    required_variants = {"Full_v7", "No_Slow_Layer", "No_Concave_Rcov", "No_2D_Denoise",
+                         "No_Arc_Cone", "No_CBF", "RLS_lam_0.80", "RLS_lam_0.98"}
+    checks.append(check(required_variants.issubset(set(abl_sum.get("variants", {}))),
+                        "all 8 ablation variants present", sorted(abl_sum.get("variants", {}))))
+
     # Figures + global legends
     figs = ["fig_v7_adaptive_vs_fd.png", "fig_v7_b2_gallery.png",
             "fig_v7_realtime_pareto.png", "fig_v7_cbf_safety_margin.png",
-            "fig_gb_methods_compare.png"]
+            "fig_v7_component_ablations.png", "fig_gb_methods_compare.png"]
     for fn in figs:
         p = os.path.join(FIG, fn)
         dpi = None
@@ -151,9 +169,23 @@ def main() -> int:
     checks.append(check(len(md) > 30000, "TRO_report_v7.md substantial", len(md)))
     checks.append(check(os.path.exists(docx_path) and os.path.getsize(docx_path) > 500000,
                         "TRO_report_v7.docx substantial", os.path.getsize(docx_path) if os.path.exists(docx_path) else 0))
-    checks.append(check(len(html) > 2000000 and html.count("data:image") >= 9 and "missing figure" not in html,
-                        "TRO_report_v7.html self-contained with >=9 images",
+    checks.append(check(len(html) > 2000000 and html.count("data:image") >= 10 and "missing figure" not in html,
+                        "TRO_report_v7.html self-contained with >=10 images",
                         (len(html), html.count("data:image"))))
+    checks.append(check("### 7.0 实验设计逻辑" in md and "### 7.6 全栈组件消融" in md,
+                        "TRO chapter 7 has 7.0 and 7.6", (('### 7.0' in md), ('### 7.6' in md))))
+    # Every pipe-table row must have a blank line immediately above its first row.
+    _lines = md.splitlines()
+    _bad_blank = []
+    _in_table = False
+    for _i, _ln in enumerate(_lines):
+        _is_table = _ln.lstrip().startswith("|")
+        if _is_table and not _in_table and (_i == 0 or _lines[_i - 1].strip() != ""):
+            _bad_blank.append((_i + 1, _ln[:60]))
+        _in_table = _is_table
+    checks.append(check(not _bad_blank, "all Markdown tables have blank line above", _bad_blank[:5]))
+    checks.append(check(html.count("<table>") >= 30,
+                        "HTML renders Markdown tables as <table>", html.count("<table>")))
     checks.append(check(len(re.findall(r"^\[[0-9]+\]", md, flags=re.M)) == 55,
                         "TRO report has 55 references", len(re.findall(r"^\[[0-9]+\]", md, flags=re.M))))
     for banned in ("曝光", "TODO", "FIXME", "nan%"):
@@ -193,26 +225,39 @@ def main() -> int:
     diff = subprocess.run(["git", "diff", "--name-only", "--"] + V62_PROTECTED,
                           cwd=ROOT, capture_output=True, text=True, check=False).stdout.strip()
     checks.append(check(not diff, "v6.2 originals untouched (git diff empty)", diff))
-    # The v6.2 regression scripts treat any untracked file outside sofa_sim/ as a
-    # failure.  The new v7 report is explicitly authorised, so stash it only for
-    # those two calls and restore it immediately afterwards.
+    # The v6.2 regression scripts treat any non-clean file outside sofa_sim/ as a
+    # failure.  TRO_report_v7.* is tracked in the current workspace, so temporarily
+    # restore its HEAD version (instead of moving it, which would show as ``D``),
+    # run the two v6.2 QAs, then restore the freshly built working copy.
+    rels = ["report/TRO_report_v7.md", "report/TRO_report_v7.html", "report/TRO_report_v7.docx"]
+    tracked = subprocess.run(["git", "ls-files", "--"] + rels, cwd=ROOT,
+                             capture_output=True, text=True).stdout.splitlines()
     stash = tempfile.mkdtemp(prefix="v7_report_stash_")
-    moved = []
-    for fn in ("TRO_report_v7.md", "TRO_report_v7.html", "TRO_report_v7.docx"):
-        src = os.path.join(REPORT, fn)
-        if os.path.exists(src):
-            dst = os.path.join(stash, fn)
-            shutil.move(src, dst)
-            moved.append((src, dst))
+    saved = []
     try:
+        if len(tracked) == len(rels):
+            for rel in rels:
+                src = os.path.join(ROOT, rel)
+                dst = os.path.join(stash, os.path.basename(rel))
+                shutil.copy2(src, dst)
+                saved.append((src, dst))
+            subprocess.run(["git", "checkout", "--"] + rels, cwd=ROOT, check=True,
+                           capture_output=True, text=True)
+        else:
+            for rel in rels:
+                src = os.path.join(ROOT, rel)
+                if os.path.exists(src):
+                    dst = os.path.join(stash, os.path.basename(rel))
+                    shutil.move(src, dst)
+                    saved.append((src, dst))
         for script, name in (("qa_stage4.py", "B1"), ("qa_gb.py", "B2")):
             p = subprocess.run([sys.executable, "-X", "utf8", os.path.join(HERE, script)],
                                cwd=HERE, capture_output=True, text=True)
             checks.append(check(p.returncode == 0, f"{name} regression QA still PASS",
                                 (p.stdout.splitlines()[-3:] if p.stdout else p.stderr[-300:])))
     finally:
-        for src, dst in moved:
-            shutil.move(dst, src)
+        for src, dst in saved:
+            shutil.copy2(dst, src)
         shutil.rmtree(stash, ignore_errors=True)
     # hygiene: only sofa_sim + authorised new report files
     out = subprocess.run(["git", "status", "--porcelain"], cwd=ROOT,

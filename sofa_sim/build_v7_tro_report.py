@@ -7,6 +7,7 @@ All figures/data are read from sofa_sim/; existing v6.2 report files are read-on
 """
 from __future__ import annotations
 
+import ast
 import base64
 import json
 import os
@@ -52,7 +53,9 @@ def fmt(x, nd=3):
 def md_table(headers, rows):
     out = ["| " + " | ".join(headers) + " |", "|" + "|".join(["---"] * len(headers)) + "|"]
     out += ["| " + " | ".join(str(c) for c in r) + " |" for r in rows]
-    return "\n".join(out)
+    # Every Markdown table is preceded by a blank line so MarkdownIt/python-docx
+    # reliably emit a <table>/real table rather than a paragraph.
+    return "\n" + "\n".join(out)
 
 
 def section(text, start, end):
@@ -159,6 +162,7 @@ def build():
     b2rows = read_jsonl(os.path.join(RES, "gb_compare.jsonl"))
     v7rows = read_jsonl(os.path.join(RES, "v7_adaptive_compare.jsonl"))
     abl = load(os.path.join(RES, "sofa_ablations.json"), {})
+    v7abl = load(os.path.join(RES, "v7_ablations_summary.json"), {})
     man = load(os.path.join(ANIM, "v7_animations_manifest.json"), {})
     series = load(os.path.join(RES, "v7_animation_series.json"), {})
     g = gl_lookup(v7)
@@ -560,6 +564,54 @@ def build():
 
     # ---------------- results ----------------
     A.append("## 7. SOFA 双基准全量仿真结果\n")
+    A.append("### 7.0 实验设计逻辑、方法对照矩阵与端口几何定义\n")
+    A.append("本章不是实验数字的堆叠，而是一条 **Claim → Evidence → Boundary** 的论证链：先用 B1 证明各模块在规范化平板上成立，"
+             "再用 B2 证明它在梨形胆囊/Calot 双管的真实解剖上不被推翻，最后用全栈消融回答“到底是哪一层在起作用、代价是什么”。"
+             "7.1–7.6 的对应关系如下。\n")
+    A.append("| 小节 | 验证的 Claim / 科学假设 | 关键对照 | 回答的 T-RO 审稿质疑 |")
+    A.append("|---|---|---|---|")
+    A.append("| 7.1 B1 全端口 | H2/H4：零回滚在线控制可在标准端口保持 V/F/安全 | C_adaptive_cbf vs C_pareto / B_serial / B_fixed | 只在困难端口有效，还是标准端口也能不退化？ |")
+    A.append("| 7.2 B2 真实解剖 | H1/H3：解剖双管、双向筋膜与 roll 会改变结论 | C_adaptive_cbf vs 4 条基线（6 方法矩阵） | 平板结论能否迁移到胆囊？ |")
+    A.append("| 7.3 CBF 消融 | H4：7-Barrier DT-CBF 有独立安全价值 | C_adaptive_cbf vs C_adaptive_nocbf | 安全层是不是“装饰性”软惩罚？ |")
+    A.append("| 7.4 Wilcoxon | 差异不是种子噪声 | 同种子配对检验 | 10 seeds 的差异显著吗？ |")
+    A.append("| 7.5 roll / 视频 | H3：真实解剖主轴会激活 roll | B1 vs B2 的 `abs(roll)` 分布 | roll 项是否仍是未激活设计？ |")
+    A.append("| 7.6 全栈消融 | H1–H5：每一层/每个组件的边际贡献 | Full vs No_Slow / No_Concave / No_2D / No_Arc / No_CBF / λ | 到底哪一层在起作用，是否有中性/负结果？ |")
+    A.append("")
+    A.append("| 方法 | 慢层 | 快层 | 雅可比来源 | 安全层 | 归因角色 |")
+    A.append("|---|---|---|---|---|---|")
+    A.append("| `B_fixed` | 固定抓点/固定镜 | 猛拉脚本 | 无 | 无 | 最弱下界 |")
+    A.append("| `B_serial_fair` | 固定抓点 | 先拉后追（camera-only QP） | 快照 FD | 无 DT-CBF | 串行公平基线 |")
+    A.append("| `C_pareto` | 慢层选抓点 | 7-DoF Pareto QP | 快照 FD | 软惩罚 + backtracking | 离线强基线 |")
+    A.append("| `C_pareto_3d` | 慢层选抓点 | 7-DoF + 3D 侧向 | 快照 FD | 软惩罚 + backtracking | 3D 侧向上界 |")
+    A.append("| `C_adaptive_nocbf` | 慢层选抓点 | 零回滚在线 QP | Smooth-RLS + 链式法则 | 无 DT-CBF（保留 Camera Guard） | 安全层消融 |")
+    A.append("| `C_adaptive_cbf` | 慢层选抓点 | 零回滚在线 QP | Smooth-RLS + 链式法则 | 7-Barrier DT-CBF + 圆弧锥 | 完整 v7.0 |")
+    A.append("")
+    A.append("两两归因：`C_adaptive_cbf vs B_serial_fair` = **并行协同价值**（不是“先拉后追”）；"
+             "`C_adaptive_cbf vs C_pareto_3d` = **零回滚在线 RLS 取代仿真回滚 FD**；"
+             "`C_adaptive_cbf vs C_adaptive_nocbf` = **DT-CBF 安全层价值**；"
+             "`C_adaptive_cbf vs B_fixed` = **全栈联合价值**。\n")
+    # Port geometry is read from flap_scene.py (not hard-coded), then rendered as a table.
+    _flap = open(os.path.join(HERE, "flap_scene.py"), encoding="utf-8").read()
+    _ref_m = re.search(r"ROI0_PORT_REF\s*=\s*np\.array\(\[([^\]]+)\]", _flap)
+    _ref = np.array([float(x) for x in _ref_m.group(1).split(",")]) if _ref_m else np.array([38.0, 0.0, -0.6])
+    _port_rows = []
+    for _m in re.finditer(r'"(U_mid|U_left|U_right|L_low)"\s*:\s*\(_port_from_roi\(([\d.]+),\s*([\d.]+),\s*([\d.]+)\),\s*([\d.]+),\s*([\d.]+)\)', _flap):
+        _name, _b, _a, _sh, _b2, _a2 = _m.group(1), float(_m.group(2)), float(_m.group(3)), float(_m.group(4)), float(_m.group(5)), float(_m.group(6))
+        _u = np.array([np.cos(np.deg2rad(_b)) * np.cos(np.deg2rad(_a)),
+                       np.cos(np.deg2rad(_b)) * np.sin(np.deg2rad(_a)),
+                       -np.sin(np.deg2rad(_b))])
+        _xyz = _ref - _sh * _u
+        _port_rows.append([_name, f"β={_b2:.0f}°, az={_a2:.0f}°, shaft={_sh:.0f} mm",
+                           f"({_xyz[0]:.1f}, {_xyz[1]:.1f}, {_xyz[2]:.1f}) mm"])
+    _clinical = {"U_mid": "标准脐部中线，开阔视野", "U_left": "左侧偏斜入路", "U_right": "右侧偏斜入路",
+                 "L_low": "低位受限困难入路"}
+    _port_rows = [[r[0], r[1], r[2], _clinical.get(r[0], "")] for r in _port_rows]
+    A.append(md_table(["端口", "ROI β / az / shaft", "端口 Cartesian 坐标", "临床定位"], _port_rows))
+    A.append("")
+    A.append("**为什么不能只测 `L_low`？** `U_mid/U_left/U_right` 是标准/偏斜开阔端口，用来检验方法在“本来就不难”的端口**无退化、可泛化**；"
+             "`L_low` 是低位受限困难端口，用来检验**结构性优势**。如果只在 L_low 赢，审稿人会问“是不是挑端口”；如果标准端口出现显著退化，"
+             "则说明方法的适用边界被高估。两者共同界定论文的适用域，而不是用一个端口包打天下。\n")
+
     A.append("### 7.1 Benchmark 1（规范化 3D FEM 平板）\n")
     A.append("B1 已完成 **300 条主对照 + 105 条消融**；本节展示 4 端口 10 种子的 v7 统一对照，"
       "完整 300 条/105 条数据仍保留在 `sofa_sim/results/sofa_compare.*` 与 `STAGE4_REPORT.md`。\n")
@@ -572,6 +624,12 @@ def build():
                          f"{m('B1',p,method,'eps_max'):.3f}", f"{hard('B1',p,method)*100:.0f}%",
                          f"{m('B1',p,method,'step_total_ms'):.1f}"])
     A.append(md_table(["端口", "策略", "V", "F_final (N)", "ε_max", "hard", "ms/步"], rows))
+    A.append("")
+    A.append(f"**模块归因解读（B1）：** ① `C_adaptive_cbf vs C_pareto`：V {overall('B1','C_adaptive_cbf','V'):.3f} vs {overall('B1','C_pareto','V'):.3f}，"
+             f"几乎持平（ΔV={overall('B1','C_adaptive_cbf','V')-overall('B1','C_pareto','V'):+.3f}），但单步 {overall('B1','C_adaptive_cbf','step_total_ms'):.1f} vs "
+             f"{overall('B1','C_pareto','step_total_ms'):.1f} ms，说明**快层去仿真化的主收益是实时性而非 V**。"
+             "② `L_low` 上 CBF 相对 FD 的 V 增益最大，`U_mid` 上接近平手，证明**标准端口无退化、困难端口才有结构性空间**。"
+             "③ `B_serial_fair` 在标准端口 V 很高，说明“先拉后追”不是弱脚本；CBF 的价值必须落在安全/实时/零回滚，而不是笼统的“V 更高”。")
     A.append("\n![B1 methods](../sofa_sim/figures/fig_sofa_methods_compare.png)\n")
     A.append("![B1 Pareto](../sofa_sim/figures/fig_sofa_pareto_frontier.png)\n")
     A.append("### 7.2 Benchmark 2（3D 梨形胆囊 + Calot 双管）\n")
@@ -595,6 +653,15 @@ def build():
                          f"{np.mean([r['eps_max'] for r in rr]):.3f}",
                          f"{hard_rate(rr)*100:.0f}%", f"{np.mean([r['step_total_ms'] for r in rr]):.1f}"])
     A.append(md_table(["端口", "策略", "V", "cover_cvs", "F_final (N)", "ε_max", "hard", "ms/步"], rows))
+    A.append("")
+    A.append(f"**模块归因解读（B2）：** ① `C_adaptive_cbf vs B_serial_fair`：全端口 V {overall('B2','C_adaptive_cbf','V'):.3f} vs "
+             f"{overall('B2','B_serial_fair','V'):.3f}，基本打平；`L_low` 为 {m('B2','L_low','C_adaptive_cbf','V'):.3f} vs "
+             f"{m('B2','L_low','B_serial_fair','V'):.3f}，`U_mid` 为 {m('B2','U_mid','C_adaptive_cbf','V'):.3f} vs "
+             f"{m('B2','U_mid','B_serial_fair','V'):.3f}。结论是**并行协同的价值是端口条件化的**，不是普适 V 反超。"
+             f"② 与 `C_pareto` 相比，在线 CBF 的 V 更高，但 F 略高（{overall('B2','C_adaptive_cbf','F_final_N'):.3f} vs "
+             f"{overall('B2','C_pareto','F_final_N'):.3f} N），`B_serial` 在 U_mid 仍更强；这反过来说明"
+             "**V 单项不能作为唯一卖点**，必须同时报告 force/strain/hard/实时。"
+             "③ 双向筋膜与双管解剖把平板结论压缩：B2 的 cover 与 roll 分布明显不同于 B1，支持“真实解剖会改变最优策略”的科学边界。")
     A.append("\n![B2 methods with global legend](../sofa_sim/figures/fig_gb_methods_compare.png)\n")
     A.append("![B2 scope L_low](../sofa_sim/figures/fig_gb_scope_L_low.png)\n")
     A.append("![B2 scope U_mid](../sofa_sim/figures/fig_gb_scope_U_mid.png)\n")
@@ -612,6 +679,13 @@ def build():
           f"{m(b,p,'C_adaptive_cbf','cover'):.3f}", f"{m(b,p,'C_adaptive_nocbf','cover'):.3f}"]
          for b in ("B1", "B2") for p in (("L_low", "U_mid", "U_left", "U_right") if b == "B1" else ("L_low", "U_mid"))
          if (b, p, "C_adaptive_cbf") in g]))
+    A.append("")
+    A.append(f"**模块归因解读（CBF 消融）：** ① 硬通过率 `C_adaptive_cbf` B1/B2 = "
+             f"{overall_hard('B1','C_adaptive_cbf')*100:.0f}%/{overall_hard('B2','C_adaptive_cbf')*100:.0f}%，"
+             f"`C_adaptive_nocbf` = {overall_hard('B1','C_adaptive_nocbf')*100:.0f}%/{overall_hard('B2','C_adaptive_nocbf')*100:.0f}%；"
+             "这是安全层的**独立、不可替代**贡献。"
+             "② no-CBF 在 B2 的 V 甚至略高、但 F_peak/ε_max/backtrack 更差，说明“更高的 V”可能是用越界换来的，不能单独作为成功。"
+             "③ 因此 v7.0 的主卖点应写成“在同等/更高 V 下保持 100% 硬约束 + 2.7–5.0× 实时”，而不是“V 全面反超”。")
     A.append("\n实时性拆解（C_adaptive_cbf）：\n")
     A.append(md_table(
         ["基准", "端口", "总 ms", "SOFA", "几何/相机", "OSQP"],
@@ -648,6 +722,63 @@ def build():
     ))
     A.append("\n**结论**：B2 的真实双管解剖主轴把 roll 从 B1 的死区中激活；这是 v7.0 相对 v6.2 的新证据，"
       "但也意味着 roll 不再是可忽略项。\n")
+
+    A.append("### 7.6 全栈组件消融与超参敏感性（慢层 / 快层 / 安全层 / RLS λ）\n")
+    A.append("**实验设计**：B2 `L_low`、κ=1、30° 镜、seeds 0–9，共 8 变体 ×10 = 80 条轻量 trial；"
+             "默认 `Full_v7` 与主对照使用同一控制律，不重跑 120 条主表。所有数值由 `v7_ablations_summary.json` 程序化填入。\n")
+    _abl_order = ["Full_v7", "No_Slow_Layer", "No_Concave_Rcov", "No_2D_Denoise",
+                  "No_Arc_Cone", "No_CBF", "RLS_lam_0.80", "RLS_lam_0.98"]
+    _abl_layer = {"Full_v7": "完整", "No_Slow_Layer": "慢层", "No_Concave_Rcov": "快层",
+                  "No_2D_Denoise": "快层", "No_Arc_Cone": "安全层", "No_CBF": "安全层",
+                  "RLS_lam_0.80": "超参", "RLS_lam_0.98": "超参"}
+    def _av(name, metric):
+        v = v7abl.get("variants", {}).get(name, {})
+        if metric == "hard":
+            return float(v.get("hard_ok_rate_pct", float("nan")))
+        m = v.get(metric, {})
+        return float(m.get("mean", float("nan"))) if isinstance(m, dict) else float("nan")
+    _abl_rows = []
+    for _n in _abl_order:
+        if _n not in v7abl.get("variants", {}):
+            continue
+        _abl_rows.append([_n, _abl_layer[_n], f"{_av(_n,'V'):.3f}", f"{_av(_n,'cover'):.3f}",
+                          f"{_av(_n,'F_peak_N'):.3f}", f"{_av(_n,'eps_max'):.3f}",
+                          f"{_av(_n,'hard'):.0f}%", f"{_av(_n,'steps'):.1f}",
+                          f"{_av(_n,'rescue_count'):.2f}", f"{_av(_n,'cam_path_deg'):.2f}",
+                          f"{_av(_n,'tis_backtrack_mm'):.2f}", f"{_av(_n,'step_total_ms'):.1f}"])
+    A.append(md_table(["变体", "层级", "V", "cover", "F_peak (N)", "ε_max", "hard%", "steps",
+                       "rescue", "cam_path(°)", "backtrack(mm)", "ms/步"], _abl_rows))
+    A.append("")
+    A.append("配对 Wilcoxon（相对 `Full_v7`，同种子；V / F_peak / cam_path）：")
+    _trows = []
+    for _k, _t in sorted(v7abl.get("tests", {}).items()):
+        _name = _k.replace("_vs_Full_v7", "")
+        _cells = [_name]
+        for _metric in ("V", "F_peak_N", "cam_path_deg"):
+            _e = _t.get(_metric, {})
+            _p = _e.get("p")
+            _cells.append("n/a" if _p is None else f"{_p:.3g}")
+        _trows.append(_cells)
+    A.append(md_table(["消融 vs Full", "p(V)", "p(F_peak)", "p(cam_path)"], _trows))
+    A.append("")
+    A.append("![Component ablations](../sofa_sim/figures/fig_v7_component_ablations.png)\n")
+    A.append("**归因（按四段）**：")
+    A.append(f"1. **慢层贡献**：`No_Slow_Layer` 把抓点改为胆囊体中段并禁用 `lift_seed`，V={_av('No_Slow_Layer','V'):.3f}、cover={_av('No_Slow_Layer','cover'):.3f}、hard={_av('No_Slow_Layer','hard'):.0f}%、F_peak={_av('No_Slow_Layer','F_peak_N'):.3f} N；"
+             "相对 Full 的 V/cover 崩塌，说明**慢层不是可有可无的初始化**，而是决定能否掀开的第一性环节。"
+             "这与 B1 的 105 条抓点/重抓消融、B2 Phase A 的 `fundus vs body/neck` 结论一致：body/neck 主要拉伸器官而非掀离床面。")
+    A.append(f"2. **快层组件**：`No_2D_Denoise` 的 cam_path={_av('No_2D_Denoise','cam_path_deg'):.1f}° vs Full {_av('Full_v7','cam_path_deg'):.1f}°（约 {_av('No_2D_Denoise','cam_path_deg')/max(_av('Full_v7','cam_path_deg'),1e-9):.0f}×），"
+             f"V={_av('No_2D_Denoise','V'):.3f}、cover={_av('No_2D_Denoise','cover'):.3f}、hard={_av('No_2D_Denoise','hard'):.0f}%；这是**二维有符号居中 + 置零二值射线行 + Camera Guard** 的直接证据。"
+             f"`No_Concave_Rcov` 的 V={_av('No_Concave_Rcov','V'):.3f}（Full {_av('Full_v7','V'):.3f}）、rescue={_av('No_Concave_Rcov','rescue_count'):.2f} vs {_av('Full_v7','rescue_count'):.2f}、backtrack={_av('No_Concave_Rcov','tis_backtrack_mm'):.2f} vs {_av('Full_v7','tis_backtrack_mm'):.2f} mm：**本 seed 集上没有看到凹整形的 V 增益，甚至略高；这是一个中性/偏负结果，不能粉饰为“必然提升”**。")
+    A.append(f"3. **安全层组件**：`No_CBF` V={_av('No_CBF','V'):.3f} 看似更高，但 hard={_av('No_CBF','hard'):.0f}%、F_peak={_av('No_CBF','F_peak_N'):.3f} N、ε_max={_av('No_CBF','eps_max'):.3f}、backtrack={_av('No_CBF','tis_backtrack_mm'):.2f} mm；"
+             f"这是**用越界换 V**，不能作为成功。`No_Arc_Cone` 的 cover={_av('No_Arc_Cone','cover'):.3f}、"
+             f"F_peak={_av('No_Arc_Cone','F_peak_N'):.3f} N、hard={_av('No_Arc_Cone','hard'):.0f}%，"
+             "说明圆弧锥主要改善**掀开几何/峰值力**，而 7-Barrier 才是硬安全的最后防线。")
+    A.append(f"4. **RLS λ 鲁棒性**：λ=0.80/0.90/0.98 的 V 分别 {_av('RLS_lam_0.80','V'):.3f}/{_av('Full_v7','V'):.3f}/{_av('RLS_lam_0.98','V'):.3f}，hard 均 {_av('RLS_lam_0.80','hard'):.0f}%/{_av('Full_v7','hard'):.0f}%/{_av('RLS_lam_0.98','hard'):.0f}%，"
+             f"单步 {_av('RLS_lam_0.80','step_total_ms'):.1f}/{_av('Full_v7','step_total_ms'):.1f}/{_av('RLS_lam_0.98','step_total_ms'):.1f} ms；λ 在 0.80–0.98 内**没有明显性能悬崖**，但也没有“最优 λ”可宣称。"
+             "因此报告只声明**鲁棒区间**，不宣称调参收益。\n")
+    A.append("**综合结论**：慢层是“能否掀开”的开关，快层的 2D 去噪是“镜头是否抖动”的开关，安全层的 7-Barrier 是“是否越界”的开关；"
+             "凹残差在本次 10 seeds 上未显示 V 增益，圆弧锥改善几何/峰值力但非硬安全主因，λ 在 0.80–0.98 内鲁棒。"
+             "这些**中性/负结果**与正结果同等重要，共同界定了 v7.0 的真实贡献边界。\n")
 
     A.append("## 8. 诚实边界与负结果汇总\n")
     A.append("1. **在线 RLS 不是全面优于 FD-QP**：B1 四端口 CBF V={:.3f} vs FD {:.3f}；"
@@ -733,6 +864,19 @@ def build():
     A.append("")
 
     md = "\n".join(A) + "\n"
+
+    def ensure_table_blank_lines(text):
+        out = []
+        in_table = False
+        for ln in text.splitlines():
+            is_table = ln.lstrip().startswith("|")
+            if is_table and not in_table and out and out[-1].strip() != "":
+                out.append("")
+            out.append(ln)
+            in_table = is_table
+        return "\n".join(out) + "\n"
+
+    md = ensure_table_blank_lines(md)
     md_path = os.path.join(REPORT, "TRO_report_v7.md")
     with open(md_path, "w", encoding="utf-8") as f:
         f.write(md)

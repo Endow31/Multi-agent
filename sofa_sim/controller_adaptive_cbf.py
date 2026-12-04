@@ -97,6 +97,8 @@ def _extract_obs(
     eps_safe: float = EPS_SAFE,
     cost_fn=cost_vector,
     clear_safe_mm: float = CLEAR_SAFE_MM,
+    use_concave_rcov: bool = True,
+    use_2d_center_denoise: bool = True,
 ) -> dict:
     """Extract smooth physical vector y_phys (7,), 10-D smooth Pareto residuals c_vec, and barriers h_vec (7,)."""
     clear = ev.get("clearance") or {}
@@ -124,11 +126,17 @@ def _extract_obs(
     )
     c9 = cost_fn(ev, pose, x, sight_proxy)
     ex, ey = _signed_center_2d(ev, pose)
-    c_vec = _expand_c10(c9, ex, ey)
+    if use_2d_center_denoise:
+        c_vec = _expand_c10(c9, ex, ey)
+    else:
+        # v6.2-compatible ablation: 1D norm centering, no signed e_y row.
+        c_vec = np.zeros(10, dtype=float)
+        c_vec[0:3] = c9[0:3]
+        c_vec[4:] = c9[3:]
     # Non-vanishing concave exposure residual: prevents quadratic gradient vanishing
     # at cover=0.93 (1-cover=0.07) so retraction smoothly finishes to cover=1.00
     # without stalling and waiting for a discrete rescue pulse.
-    if c_vec[0] > 0.01:
+    if use_concave_rcov and c_vec[0] > 0.01:
         c_vec[0] = float(np.sqrt(c_vec[0]))
     # 7 DT-CBF barriers: [h_force, h_strain, h_clear, h_theta, h_dlo, h_dhi, h_exp]
     h_vec = np.array(
@@ -164,6 +172,7 @@ def _chain_rule_tissue_jacobians(
     f_max: float = F_MAX_N,
     eps_safe: float = EPS_SAFE,
     rcov_gain: float = 1.35,
+    use_2d_center_denoise: bool = True,
 ) -> tuple[np.ndarray, np.ndarray]:
     """Compose (J_c_tis [9x3], J_h_tis [6x3]) analytically from smooth J_phys [7x3]."""
     J_O = J_phys[0:3, :]        # (3, 3) d(ROI_centre_mm)/d(p_g)
@@ -187,11 +196,19 @@ def _chain_rule_tissue_jacobians(
     rho_img = float(np.hypot(xr, xu))
     k_fov = float(np.tan(np.deg2rad(FOV_HALF)))
 
-    # Exact analytical d(e_x)/dO and d(e_y)/dO (smooth across origin, zero V-kink!)
-    dex_dO = (right - (xr / z) * n) / (z * k_fov)
-    dey_dO = (up - (xu / z) * n) / (z * k_fov)
-    J_ex = dex_dO @ J_O  # (3,)
-    J_ey = dey_dO @ J_O  # (3,)
+    if use_2d_center_denoise:
+        # Exact analytical d(e_x)/dO and d(e_y)/dO (smooth across origin, zero V-kink!)
+        dex_dO = (right - (xr / z) * n) / (z * k_fov)
+        dey_dO = (up - (xu / z) * n) / (z * k_fov)
+        J_ex = dex_dO @ J_O  # (3,)
+        J_ey = dey_dO @ J_O  # (3,)
+    else:
+        # v6.2-compatible 1D norm centering Jacobian.
+        if rho_img > 1e-6:
+            dr_dO = ((xr * right + xu * up) / rho_img - (rho_img / z) * n) / (z * k_fov)
+        else:
+            dr_dO = np.zeros(3, dtype=float)
+        J_ctr = dr_dO @ J_O
 
     # Analytical d(depth)/dO
     d_unit = d / rng
@@ -215,9 +232,14 @@ def _chain_rule_tissue_jacobians(
     # Row 1 (r_lift)
     if sight_proxy < 0.90:
         J_c_tis[1, :] = -(1.0 - 0.90 * cover) * J_lift
-    # Rows 2, 3 (smooth signed 2D centering e_x, e_y)
-    J_c_tis[2, :] = J_ex
-    J_c_tis[3, :] = J_ey
+    if use_2d_center_denoise:
+        # Rows 2, 3 (smooth signed 2D centering e_x, e_y)
+        J_c_tis[2, :] = J_ex
+        J_c_tis[3, :] = J_ey
+    else:
+        # 1D norm centering only; row 3 is inactive.
+        J_c_tis[2, :] = J_ctr
+        J_c_tis[3, :] = 0.0
     # Row 4 (r_dep)
     if depth < 50.0:
         J_c_tis[4, :] = -J_depth / 30.0
@@ -270,12 +292,14 @@ class OnlineSmoothRLSEstimator:
         eps_safe: float = EPS_SAFE,
         cost_fn=cost_vector,
         clear_safe_mm: float = CLEAR_SAFE_MM,
+        use_concave_rcov: bool = True,
+        use_2d_center_denoise: bool = True,
     ) -> tuple[np.ndarray, dict, dict, float]:
         """Execute 2 (or 3) tiny safe forward micro-probes (NO simulator rollback)."""
         x_cur = x0.copy()
         pose_cur = pose_from_x(port_name, x_cur, delta=delta)
         ev_cur = scene.evaluate_scope(pose_cur, with_clearance=True)
-        obs_cur = _extract_obs(ev_cur, pose_cur, x_cur, scene.sight_proxy(), f_max=f_max, eps_safe=eps_safe, cost_fn=cost_fn, clear_safe_mm=clear_safe_mm)
+        obs_cur = _extract_obs(ev_cur, pose_cur, x_cur, scene.sight_proxy(), f_max=f_max, eps_safe=eps_safe, cost_fn=cost_fn, clear_safe_mm=clear_safe_mm, use_concave_rcov=use_concave_rcov, use_2d_center_denoise=use_2d_center_denoise)
 
         sofa_s = 0.0
         probe_axes = [(2, +probe_mm), (0, -probe_mm)]
@@ -295,7 +319,7 @@ class OnlineSmoothRLSEstimator:
 
             pose_next = pose_from_x(port_name, x_next, delta=delta)
             ev_next = scene.evaluate_scope(pose_next, with_clearance=True)
-            obs_next = _extract_obs(ev_next, pose_next, x_next, scene.sight_proxy(), f_max=f_max, eps_safe=eps_safe, cost_fn=cost_fn, clear_safe_mm=clear_safe_mm)
+            obs_next = _extract_obs(ev_next, pose_next, x_next, scene.sight_proxy(), f_max=f_max, eps_safe=eps_safe, cost_fn=cost_fn, clear_safe_mm=clear_safe_mm, use_concave_rcov=use_concave_rcov, use_2d_center_denoise=use_2d_center_denoise)
 
             self.J_phys[:, axis] = (obs_next["y_phys"] - obs_cur["y_phys"]) / dp[axis]
             x_cur, ev_cur, pose_cur, obs_cur = x_next, ev_next, pose_next, obs_next
@@ -340,6 +364,7 @@ def _camera_jacobians(
     cost_fn=cost_vector,
     lift_floor: float = 0.0,
     clear_safe_mm: float = CLEAR_SAFE_MM,
+    use_2d_center_denoise: bool = True,
 ) -> tuple[np.ndarray, np.ndarray, float]:
     """Compute smooth 4-DoF RCM camera Jacobians (J_c_cam [10x4], J_h_cam [7x4]) with ZERO SOFA calls."""
     t0 = time.perf_counter()
@@ -357,7 +382,7 @@ def _camera_jacobians(
                 continue
             pose_p = pose_from_x(port_name, x_p, delta=delta)
             ev_p = scene.evaluate_scope(pose_p, with_clearance=True)
-            obs_p = _extract_obs(ev_p, pose_p, x_p, sp0, lift_floor=lift_floor, f_max=f_max, eps_safe=eps_safe, cost_fn=cost_fn, clear_safe_mm=clear_safe_mm)
+            obs_p = _extract_obs(ev_p, pose_p, x_p, sp0, lift_floor=lift_floor, f_max=f_max, eps_safe=eps_safe, cost_fn=cost_fn, clear_safe_mm=clear_safe_mm, use_2d_center_denoise=use_2d_center_denoise)
             J_c_cam[:, k_cam] = (obs_p["c_vec"] - obs0["c_vec"]) / dh
             J_h_cam[:, k_cam] = (obs_p["h_vec"] - obs0["h_vec"]) / dh
         else:
@@ -377,8 +402,10 @@ def _camera_jacobians(
             J_c_cam[:, k_cam] = (obs_hi["c_vec"] - obs_lo["c_vec"]) / dh
             J_h_cam[:, k_cam] = (obs_hi["h_vec"] - obs_lo["h_vec"]) / dh
     # Zero out discontinuous binary ray-hit cover row on camera Jacobian so occlusion
-    # edge flips never kick the camera into sawtooth thrashing!
-    J_c_cam[0, :] = 0.0
+    # edge flips never kick the camera into sawtooth thrashing.  In the No_2D_Denoise
+    # ablation this row is deliberately restored (finite-difference binary hit).
+    if use_2d_center_denoise:
+        J_c_cam[0, :] = 0.0
     geom_ms = (time.perf_counter() - t0) * 1000.0
     return J_c_cam, J_h_cam, geom_ms
 
@@ -399,6 +426,8 @@ def solve_cbf_osqp(
     f_max: float = F_MAX_N,
     eps_safe: float = EPS_SAFE,
     arc_slope: float = 0.38,
+    use_arc_cone: bool = True,
+    use_cam_cap: bool = True,
 ) -> tuple[np.ndarray, np.ndarray, float]:
     """Route B: Solve Pareto Gauss-Newton QP with embedded DT-CBF safety inequalities."""
     t0 = time.perf_counter()
@@ -408,7 +437,8 @@ def solve_cbf_osqp(
     W = np.diag(w_use)
 
     trust_eff = np.asarray(trust, dtype=float).copy()
-    trust_eff[3:] = np.minimum(trust_eff[3:], CAM_TRUST_CAP)
+    if use_cam_cap:
+        trust_eff[3:] = np.minimum(trust_eff[3:], CAM_TRUST_CAP)
     reg_vec = REG_PER_DOF * (float(reg) / 0.20)
     H_u = 2.0 * (J_c.T @ W @ J_c + np.diag(reg_vec / (trust_eff ** 2)))
     H_u = 0.5 * (H_u + H_u.T)
@@ -448,11 +478,15 @@ def solve_cbf_osqp(
     arc_row[0, 0] = 1.0
     arc_row[0, 2] = float(arc_slope)
     A_arc = sp.csc_matrix(arc_row)
-    A_full = sp.vstack([A_box, A_cbf, A_arc], format="csc")
-
-    arc_rhs = -(float(x[0]) + float(arc_slope) * float(x[2]))
-    l_full = np.concatenate([lb_u, np.zeros(n_h), -gammas * h_norm, np.array([-np.inf])])
-    u_full = np.concatenate([ub_u, np.full(n_h, np.inf), np.full(n_h, np.inf), np.array([arc_rhs])])
+    if use_arc_cone:
+        A_full = sp.vstack([A_box, A_cbf, A_arc], format="csc")
+        arc_rhs = -(float(x[0]) + float(arc_slope) * float(x[2]))
+        l_full = np.concatenate([lb_u, np.zeros(n_h), -gammas * h_norm, np.array([-np.inf])])
+        u_full = np.concatenate([ub_u, np.full(n_h, np.inf), np.full(n_h, np.inf), np.array([arc_rhs])])
+    else:
+        A_full = sp.vstack([A_box, A_cbf], format="csc")
+        l_full = np.concatenate([lb_u, np.zeros(n_h), -gammas * h_norm])
+        u_full = np.concatenate([ub_u, np.full(n_h, np.inf), np.full(n_h, np.inf)])
 
     prob = osqp.OSQP()
     prob.setup(
@@ -501,22 +535,27 @@ def adaptive_cbf_step(
     trust: np.ndarray | None = None,
     rcov_gain: float = 1.35,
     clear_safe_mm: float = CLEAR_SAFE_MM,
+    use_concave_rcov: bool = True,
+    use_2d_center_denoise: bool = True,
+    use_arc_cone: bool = True,
 ) -> dict:
     """Execute ONE model-free Smooth-RLS + Chain-Rule + DT-CBF-OSQP step (zero rollbacks)."""
     t_total0 = time.perf_counter()
     sp0 = scene.sight_proxy()
-    obs0 = _extract_obs(ev_cur, pose_cur, x, sp0, lift_floor=lift_floor, f_max=f_max, eps_safe=eps_safe, cost_fn=cost_fn, clear_safe_mm=clear_safe_mm)
+    obs0 = _extract_obs(ev_cur, pose_cur, x, sp0, lift_floor=lift_floor, f_max=f_max, eps_safe=eps_safe,
+                        cost_fn=cost_fn, clear_safe_mm=clear_safe_mm,
+                        use_concave_rcov=use_concave_rcov, use_2d_center_denoise=use_2d_center_denoise)
 
     J_c_tis, J_h_tis = _chain_rule_tissue_jacobians(
         estimator.J_phys, ev_cur, pose_cur, x, sp0, f_max=f_max, eps_safe=eps_safe,
-        rcov_gain=rcov_gain,
+        rcov_gain=rcov_gain, use_2d_center_denoise=use_2d_center_denoise,
     )
 
     need_clr_jac = bool(obs0["min_clear"] < 2.5)
     J_c_cam, J_h_cam, geom_ms = _camera_jacobians(
         scene, port_name, x, sp0, obs0, delta=delta, need_clearance=need_clr_jac,
         x_lo=x_lo, x_hi=x_hi, f_max=f_max, eps_safe=eps_safe, cost_fn=cost_fn, lift_floor=lift_floor,
-        clear_safe_mm=clear_safe_mm,
+        clear_safe_mm=clear_safe_mm, use_2d_center_denoise=use_2d_center_denoise,
     )
 
     J_c = np.hstack([J_c_tis, J_c_cam])
@@ -538,6 +577,7 @@ def adaptive_cbf_step(
         obs0["c_vec"], obs0["h_vec"], J_c, J_h, x, eff_mask,
         weights=weights, trust=(ONLINE_TRUST_STEP if trust is None else trust), use_cbf=use_cbf,
         x_lo=x_lo, x_hi=x_hi, f_max=f_max, eps_safe=eps_safe, arc_slope=arc_slope,
+        use_arc_cone=use_arc_cone, use_cam_cap=use_2d_center_denoise,
     )
 
     x_new = np.clip(x + du, x_lo, x_hi)
@@ -551,29 +591,36 @@ def adaptive_cbf_step(
 
     t_g0 = time.perf_counter()
     # Zero-SOFA pure-kinematic camera guard: never step the camera into an occlusion cliff or hard violation
-    ev_after_tis = scene.evaluate_scope(pose_cur, with_clearance=True)
-    cov_base = float(ev_after_tis["cover"])
-    viol_base = float(viol_fn(ev_after_tis, pose_cur))
-    pose_new = pose_cur
-    ev_new = ev_after_tis
-    x_cam_accepted = x[3:].copy()
-    dq_cam = x_new[3:] - x[3:]
-    if float(np.linalg.norm(dq_cam)) > 1e-6:
-        for a_cam in (1.0, 0.5, 0.25):
-            xc_try = np.clip(x[3:] + a_cam * dq_cam, x_lo[3:], x_hi[3:])
-            x_try = np.concatenate([x_new[:3], xc_try])
-            p_try = pose_from_x(port_name, x_try, delta=delta)
-            e_try = scene.evaluate_scope(p_try, with_clearance=True)
-            v_try = float(viol_fn(e_try, p_try))
-            if float(e_try["cover"]) >= cov_base - 0.04 and v_try <= viol_base + 1e-6:
-                pose_new = p_try
-                ev_new = e_try
-                x_cam_accepted = xc_try
-                break
-    x_new = np.concatenate([x_new[:3], x_cam_accepted])
+    if use_2d_center_denoise:
+        ev_after_tis = scene.evaluate_scope(pose_cur, with_clearance=True)
+        cov_base = float(ev_after_tis["cover"])
+        viol_base = float(viol_fn(ev_after_tis, pose_cur))
+        pose_new = pose_cur
+        ev_new = ev_after_tis
+        x_cam_accepted = x[3:].copy()
+        dq_cam = x_new[3:] - x[3:]
+        if float(np.linalg.norm(dq_cam)) > 1e-6:
+            for a_cam in (1.0, 0.5, 0.25):
+                xc_try = np.clip(x[3:] + a_cam * dq_cam, x_lo[3:], x_hi[3:])
+                x_try = np.concatenate([x_new[:3], xc_try])
+                p_try = pose_from_x(port_name, x_try, delta=delta)
+                e_try = scene.evaluate_scope(p_try, with_clearance=True)
+                v_try = float(viol_fn(e_try, p_try))
+                if float(e_try["cover"]) >= cov_base - 0.04 and v_try <= viol_base + 1e-6:
+                    pose_new = p_try
+                    ev_new = e_try
+                    x_cam_accepted = xc_try
+                    break
+        x_new = np.concatenate([x_new[:3], x_cam_accepted])
+    else:
+        # Ablation: no Camera Guard and no CAM_TRUST_CAP.
+        pose_new = pose_from_x(port_name, x_new, delta=delta)
+        ev_new = scene.evaluate_scope(pose_new, with_clearance=True)
 
     sp_new = scene.sight_proxy()
-    obs_new = _extract_obs(ev_new, pose_new, x_new, sp_new, lift_floor=lift_floor, f_max=f_max, eps_safe=eps_safe, cost_fn=cost_fn, clear_safe_mm=clear_safe_mm)
+    obs_new = _extract_obs(ev_new, pose_new, x_new, sp_new, lift_floor=lift_floor, f_max=f_max, eps_safe=eps_safe,
+                           cost_fn=cost_fn, clear_safe_mm=clear_safe_mm,
+                           use_concave_rcov=use_concave_rcov, use_2d_center_denoise=use_2d_center_denoise)
 
     if float(np.linalg.norm(dp_tis)) >= 0.15:
         estimator.update(dp_tis=dp_tis, dy_phys=obs_new["y_phys"] - obs0["y_phys"])

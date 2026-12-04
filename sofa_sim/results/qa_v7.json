@@ -90,6 +90,38 @@
     },
     {
       "ok": true,
+      "msg": "v7 ablations 8x10 = 80 unique rows",
+      "detail": 80
+    },
+    {
+      "ok": true,
+      "msg": "v7 ablations no errors",
+      "detail": 0
+    },
+    {
+      "ok": true,
+      "msg": "v7 ablation summary 8 variants / 7 Wilcoxon tests",
+      "detail": [
+        8,
+        7
+      ]
+    },
+    {
+      "ok": true,
+      "msg": "all 8 ablation variants present",
+      "detail": [
+        "Full_v7",
+        "No_2D_Denoise",
+        "No_Arc_Cone",
+        "No_CBF",
+        "No_Concave_Rcov",
+        "No_Slow_Layer",
+        "RLS_lam_0.80",
+        "RLS_lam_0.98"
+      ]
+    },
+    {
+      "ok": true,
       "msg": "fig_v7_adaptive_vs_fd.png exists / 300 DPI",
       "detail": {
         "dpi": [
@@ -121,6 +153,16 @@
     {
       "ok": true,
       "msg": "fig_v7_cbf_safety_margin.png exists / 300 DPI",
+      "detail": {
+        "dpi": [
+          299.9994,
+          299.9994
+        ]
+      }
+    },
+    {
+      "ok": true,
+      "msg": "fig_v7_component_ablations.png exists / 300 DPI",
       "detail": {
         "dpi": [
           299.9994,
@@ -350,20 +392,38 @@
     {
       "ok": true,
       "msg": "TRO_report_v7.md substantial",
-      "detail": 53976
+      "detail": 59762
     },
     {
       "ok": true,
       "msg": "TRO_report_v7.docx substantial",
-      "detail": 4160038
+      "detail": 4629175
     },
     {
       "ok": true,
-      "msg": "TRO_report_v7.html self-contained with >=9 images",
+      "msg": "TRO_report_v7.html self-contained with >=10 images",
       "detail": [
-        6296554,
-        9
+        7083395,
+        10
       ]
+    },
+    {
+      "ok": true,
+      "msg": "TRO chapter 7 has 7.0 and 7.6",
+      "detail": [
+        true,
+        true
+      ]
+    },
+    {
+      "ok": true,
+      "msg": "all Markdown tables have blank line above",
+      "detail": []
+    },
+    {
+      "ok": true,
+      "msg": "HTML renders Markdown tables as <table>",
+      "detail": 36
     },
     {
       "ok": true,
@@ -448,6 +508,6 @@
     }
   ],
   "pass": true,
-  "n_checks": 62,
+  "n_checks": 70,
   "n_failed": 0
 }
