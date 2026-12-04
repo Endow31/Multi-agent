@@ -1,0 +1,47 @@
+{
+  "generated": "2026-12-04 16:25:07",
+  "animations": [
+    {
+      "stem": "v7_anim1_gb_fixed_vs_adaptive_L_low",
+      "description": "B_fixed vs C_adaptive_cbf, L_low",
+      "mp4": "/home/endow/projects/Multi-agent/sofa_sim/animations/v7_anim1_gb_fixed_vs_adaptive_L_low.mp4",
+      "gif": "/home/endow/projects/Multi-agent/sofa_sim/animations/v7_anim1_gb_fixed_vs_adaptive_L_low.gif",
+      "preview": "/home/endow/projects/Multi-agent/sofa_sim/animations/preview_v7_anim1.png",
+      "mp4_bytes": 1526566,
+      "gif_bytes": 4491869,
+      "preview_bytes": 170599,
+      "resolution": "1920x1080",
+      "fps": 12,
+      "duration_s": 7.0,
+      "codec": "H.264/yuv420p"
+    },
+    {
+      "stem": "v7_anim2_gb_serial_vs_adaptive_L_low",
+      "description": "B_serial_fair vs C_adaptive_cbf, L_low + curves",
+      "mp4": "/home/endow/projects/Multi-agent/sofa_sim/animations/v7_anim2_gb_serial_vs_adaptive_L_low.mp4",
+      "gif": "/home/endow/projects/Multi-agent/sofa_sim/animations/v7_anim2_gb_serial_vs_adaptive_L_low.gif",
+      "preview": "/home/endow/projects/Multi-agent/sofa_sim/animations/preview_v7_anim2.png",
+      "mp4_bytes": 1714224,
+      "gif_bytes": 5856167,
+      "preview_bytes": 187148,
+      "resolution": "1920x1080",
+      "fps": 12,
+      "duration_s": 7.0,
+      "codec": "H.264/yuv420p"
+    },
+    {
+      "stem": "v7_anim3_gb_kappa0_vs_kappa1",
+      "description": "kappa=0 vs kappa=1, same pull trajectory",
+      "mp4": "/home/endow/projects/Multi-agent/sofa_sim/animations/v7_anim3_gb_kappa0_vs_kappa1.mp4",
+      "gif": "/home/endow/projects/Multi-agent/sofa_sim/animations/v7_anim3_gb_kappa0_vs_kappa1.gif",
+      "preview": "/home/endow/projects/Multi-agent/sofa_sim/animations/preview_v7_anim3.png",
+      "mp4_bytes": 1485421,
+      "gif_bytes": 3801289,
+      "preview_bytes": 154125,
+      "resolution": "1920x1080",
+      "fps": 12,
+      "duration_s": 7.0,
+      "codec": "H.264/yuv420p"
+    }
+  ]
+}

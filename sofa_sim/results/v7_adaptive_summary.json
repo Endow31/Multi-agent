@@ -1,0 +1,5668 @@
+{
+  "generated": "2026-12-04 16:06:58",
+  "n_new_trials": 120,
+  "n_all_rows": 360,
+  "groups": {
+    "B1|L_low|kappa=1.0|delta=30.0|B_fixed": {
+      "n": 10,
+      "V": {
+        "mean": 0.2005,
+        "std": 0.2474,
+        "median": 0.0305,
+        "iqr": [
+          0.0,
+          0.474
+        ]
+      },
+      "cover": {
+        "mean": 0.4367,
+        "std": 0.4975,
+        "median": 0.1837,
+        "iqr": [
+          0.0,
+          1.0
+        ]
+      },
+      "F_final_N": {
+        "mean": 0.1485,
+        "std": 0.0473,
+        "median": 0.1457,
+        "iqr": [
+          0.1203,
+          0.1835
+        ]
+      },
+      "F_peak_N": {
+        "mean": 0.156,
+        "std": 0.048,
+        "median": 0.1648,
+        "iqr": [
+          0.1233,
+          0.1897
+        ]
+      },
+      "eps_max": {
+        "mean": 0.272,
+        "std": 0.092,
+        "median": 0.3264,
+        "iqr": [
+          0.1797,
+          0.3335
+        ]
+      },
+      "roi_drag_mm": {
+        "mean": 4.454,
+        "std": 3.0374,
+        "median": 6.14,
+        "iqr": [
+          1.075,
+          6.8375
+        ]
+      },
+      "hard_ok": 0.4,
+      "steps": {
+        "mean": 8.0,
+        "std": 4.4472,
+        "median": 6.5,
+        "iqr": [
+          4.0,
+          13.0
+        ]
+      },
+      "step_total_ms": {
+        "mean": 28.188,
+        "std": 0.9595,
+        "median": 27.745,
+        "iqr": [
+          27.52,
+          29.0525
+        ]
+      },
+      "sofa_ms": {
+        "mean": 24.17,
+        "std": 0.9833,
+        "median": 23.7,
+        "iqr": [
+          23.56,
+          25.07
+        ]
+      },
+      "osqp_ms": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "iqr": [
+          0.0,
+          0.0
+        ]
+      },
+      "geom_ms": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "min_clear_mm": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "probe_sofa_ms": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "success_060": 0.0,
+      "success_075": 0.0,
+      "success_085": 0.0
+    },
+    "B1|L_low|kappa=1.0|delta=30.0|B_serial_fair": {
+      "n": 10,
+      "V": {
+        "mean": 0.4681,
+        "std": 0.269,
+        "median": 0.4533,
+        "iqr": [
+          0.2257,
+          0.7241
+        ]
+      },
+      "cover": {
+        "mean": 0.7286,
+        "std": 0.3138,
+        "median": 0.898,
+        "iqr": [
+          0.4541,
+          0.9898
+        ]
+      },
+      "F_final_N": {
+        "mean": 0.1485,
+        "std": 0.0473,
+        "median": 0.1457,
+        "iqr": [
+          0.1203,
+          0.1835
+        ]
+      },
+      "F_peak_N": {
+        "mean": 0.156,
+        "std": 0.048,
+        "median": 0.1648,
+        "iqr": [
+          0.1233,
+          0.1897
+        ]
+      },
+      "eps_max": {
+        "mean": 0.272,
+        "std": 0.092,
+        "median": 0.3264,
+        "iqr": [
+          0.1797,
+          0.3335
+        ]
+      },
+      "roi_drag_mm": {
+        "mean": 4.454,
+        "std": 3.0374,
+        "median": 6.14,
+        "iqr": [
+          1.075,
+          6.8375
+        ]
+      },
+      "hard_ok": 0.6,
+      "steps": {
+        "mean": 15.3,
+        "std": 2.6687,
+        "median": 16.0,
+        "iqr": [
+          13.75,
+          17.0
+        ]
+      },
+      "step_total_ms": {
+        "mean": 30.726,
+        "std": 1.6558,
+        "median": 30.175,
+        "iqr": [
+          29.7575,
+          31.335
+        ]
+      },
+      "sofa_ms": {
+        "mean": 12.92,
+        "std": 6.7075,
+        "median": 15.27,
+        "iqr": [
+          5.805,
+          18.8375
+        ]
+      },
+      "osqp_ms": {
+        "mean": 0.2865,
+        "std": 0.1646,
+        "median": 0.2565,
+        "iqr": [
+          0.1278,
+          0.4457
+        ]
+      },
+      "geom_ms": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "min_clear_mm": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "probe_sofa_ms": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "success_060": 0.4,
+      "success_075": 0.2,
+      "success_085": 0.0
+    },
+    "B1|L_low|kappa=1.0|delta=30.0|C_adaptive_cbf": {
+      "n": 10,
+      "V": {
+        "mean": 0.7229,
+        "std": 0.0778,
+        "median": 0.7341,
+        "iqr": [
+          0.7026,
+          0.7888
+        ]
+      },
+      "cover": {
+        "mean": 1.0,
+        "std": 0.0,
+        "median": 1.0,
+        "iqr": [
+          1.0,
+          1.0
+        ]
+      },
+      "F_final_N": {
+        "mean": 0.1089,
+        "std": 0.0293,
+        "median": 0.1119,
+        "iqr": [
+          0.0843,
+          0.118
+        ]
+      },
+      "F_peak_N": {
+        "mean": 0.1187,
+        "std": 0.0466,
+        "median": 0.1119,
+        "iqr": [
+          0.0843,
+          0.118
+        ]
+      },
+      "eps_max": {
+        "mean": 0.1696,
+        "std": 0.0181,
+        "median": 0.1694,
+        "iqr": [
+          0.1543,
+          0.186
+        ]
+      },
+      "roi_drag_mm": {
+        "mean": 1.255,
+        "std": 0.5908,
+        "median": 1.03,
+        "iqr": [
+          0.945,
+          1.1125
+        ]
+      },
+      "hard_ok": 1.0,
+      "steps": {
+        "mean": 12.5,
+        "std": 4.5277,
+        "median": 12.0,
+        "iqr": [
+          9.25,
+          16.5
+        ]
+      },
+      "step_total_ms": {
+        "mean": 34.819,
+        "std": 4.5456,
+        "median": 33.65,
+        "iqr": [
+          31.72,
+          37.4375
+        ]
+      },
+      "sofa_ms": {
+        "mean": 6.759,
+        "std": 3.7595,
+        "median": 5.14,
+        "iqr": [
+          4.2975,
+          9.47
+        ]
+      },
+      "osqp_ms": {
+        "mean": 1.0728,
+        "std": 0.0943,
+        "median": 1.0515,
+        "iqr": [
+          1.0137,
+          1.0815
+        ]
+      },
+      "geom_ms": {
+        "mean": 26.668,
+        "std": 1.3948,
+        "median": 26.975,
+        "iqr": [
+          26.075,
+          27.155
+        ]
+      },
+      "min_clear_mm": {
+        "mean": 3.849,
+        "std": 2.0091,
+        "median": 4.1265,
+        "iqr": [
+          2.5082,
+          5.732
+        ]
+      },
+      "probe_sofa_ms": {
+        "mean": 47.11,
+        "std": 2.4265,
+        "median": 46.45,
+        "iqr": [
+          45.3,
+          48.975
+        ]
+      },
+      "success_060": 0.0,
+      "success_075": 0.0,
+      "success_085": 0.0
+    },
+    "B1|L_low|kappa=1.0|delta=30.0|C_adaptive_nocbf": {
+      "n": 10,
+      "V": {
+        "mean": 0.6823,
+        "std": 0.1235,
+        "median": 0.7158,
+        "iqr": [
+          0.6239,
+          0.7791
+        ]
+      },
+      "cover": {
+        "mean": 1.0,
+        "std": 0.0,
+        "median": 1.0,
+        "iqr": [
+          1.0,
+          1.0
+        ]
+      },
+      "F_final_N": {
+        "mean": 0.1442,
+        "std": 0.0269,
+        "median": 0.1537,
+        "iqr": [
+          0.1432,
+          0.1604
+        ]
+      },
+      "F_peak_N": {
+        "mean": 0.1653,
+        "std": 0.0209,
+        "median": 0.1598,
+        "iqr": [
+          0.1537,
+          0.1678
+        ]
+      },
+      "eps_max": {
+        "mean": 0.1985,
+        "std": 0.0401,
+        "median": 0.1893,
+        "iqr": [
+          0.1822,
+          0.2064
+        ]
+      },
+      "roi_drag_mm": {
+        "mean": 1.131,
+        "std": 0.3061,
+        "median": 1.03,
+        "iqr": [
+          0.9675,
+          1.075
+        ]
+      },
+      "hard_ok": 1.0,
+      "steps": {
+        "mean": 10.3,
+        "std": 5.6774,
+        "median": 9.5,
+        "iqr": [
+          6.5,
+          14.5
+        ]
+      },
+      "step_total_ms": {
+        "mean": 38.992,
+        "std": 5.0475,
+        "median": 40.15,
+        "iqr": [
+          33.83,
+          43.2975
+        ]
+      },
+      "sofa_ms": {
+        "mean": 10.386,
+        "std": 4.0103,
+        "median": 10.305,
+        "iqr": [
+          6.625,
+          12.89
+        ]
+      },
+      "osqp_ms": {
+        "mean": 0.6343,
+        "std": 0.0168,
+        "median": 0.629,
+        "iqr": [
+          0.6242,
+          0.6448
+        ]
+      },
+      "geom_ms": {
+        "mean": 27.656,
+        "std": 2.3378,
+        "median": 27.48,
+        "iqr": [
+          26.5775,
+          28.8525
+        ]
+      },
+      "min_clear_mm": {
+        "mean": 3.5228,
+        "std": 2.1853,
+        "median": 3.821,
+        "iqr": [
+          2.5082,
+          5.0983
+        ]
+      },
+      "probe_sofa_ms": {
+        "mean": 46.93,
+        "std": 2.6554,
+        "median": 46.45,
+        "iqr": [
+          45.4,
+          48.925
+        ]
+      },
+      "success_060": 0.0,
+      "success_075": 0.0,
+      "success_085": 0.0
+    },
+    "B1|L_low|kappa=1.0|delta=30.0|C_pareto": {
+      "n": 10,
+      "V": {
+        "mean": 0.6917,
+        "std": 0.1071,
+        "median": 0.7212,
+        "iqr": [
+          0.5991,
+          0.7763
+        ]
+      },
+      "cover": {
+        "mean": 0.9633,
+        "std": 0.0428,
+        "median": 0.9694,
+        "iqr": [
+          0.9388,
+          1.0
+        ]
+      },
+      "F_final_N": {
+        "mean": 0.0853,
+        "std": 0.0183,
+        "median": 0.0813,
+        "iqr": [
+          0.0738,
+          0.1026
+        ]
+      },
+      "F_peak_N": {
+        "mean": 0.1383,
+        "std": 0.038,
+        "median": 0.13,
+        "iqr": [
+          0.1146,
+          0.1642
+        ]
+      },
+      "eps_max": {
+        "mean": 0.1776,
+        "std": 0.0546,
+        "median": 0.1685,
+        "iqr": [
+          0.1389,
+          0.2169
+        ]
+      },
+      "roi_drag_mm": {
+        "mean": 1.179,
+        "std": 0.4537,
+        "median": 1.015,
+        "iqr": [
+          0.8625,
+          1.3025
+        ]
+      },
+      "hard_ok": 1.0,
+      "steps": {
+        "mean": 20.5,
+        "std": 4.9046,
+        "median": 23.5,
+        "iqr": [
+          17.25,
+          24.0
+        ]
+      },
+      "step_total_ms": {
+        "mean": 125.364,
+        "std": 41.9697,
+        "median": 122.15,
+        "iqr": [
+          96.53,
+          151.945
+        ]
+      },
+      "sofa_ms": {
+        "mean": 83.821,
+        "std": 38.4533,
+        "median": 81.64,
+        "iqr": [
+          56.2175,
+          107.415
+        ]
+      },
+      "osqp_ms": {
+        "mean": 0.676,
+        "std": 0.0485,
+        "median": 0.6895,
+        "iqr": [
+          0.674,
+          0.7055
+        ]
+      },
+      "geom_ms": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "min_clear_mm": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "probe_sofa_ms": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "success_060": 0.7,
+      "success_075": 0.4,
+      "success_085": 0.0
+    },
+    "B1|L_low|kappa=1.0|delta=30.0|C_pareto_3d": {
+      "n": 10,
+      "V": {
+        "mean": 0.7038,
+        "std": 0.0995,
+        "median": 0.7225,
+        "iqr": [
+          0.6384,
+          0.7786
+        ]
+      },
+      "cover": {
+        "mean": 0.9816,
+        "std": 0.0581,
+        "median": 1.0,
+        "iqr": [
+          1.0,
+          1.0
+        ]
+      },
+      "F_final_N": {
+        "mean": 0.0891,
+        "std": 0.0313,
+        "median": 0.0846,
+        "iqr": [
+          0.0654,
+          0.1005
+        ]
+      },
+      "F_peak_N": {
+        "mean": 0.1435,
+        "std": 0.0288,
+        "median": 0.139,
+        "iqr": [
+          0.1202,
+          0.1664
+        ]
+      },
+      "eps_max": {
+        "mean": 0.1721,
+        "std": 0.0317,
+        "median": 0.1764,
+        "iqr": [
+          0.1416,
+          0.1968
+        ]
+      },
+      "roi_drag_mm": {
+        "mean": 1.763,
+        "std": 0.4982,
+        "median": 1.745,
+        "iqr": [
+          1.355,
+          1.9925
+        ]
+      },
+      "hard_ok": 1.0,
+      "steps": {
+        "mean": 23.5,
+        "std": 1.5811,
+        "median": 24.0,
+        "iqr": [
+          24.0,
+          24.0
+        ]
+      },
+      "step_total_ms": {
+        "mean": 161.775,
+        "std": 42.8784,
+        "median": 160.995,
+        "iqr": [
+          131.6325,
+          200.9175
+        ]
+      },
+      "sofa_ms": {
+        "mean": 116.368,
+        "std": 38.9003,
+        "median": 115.165,
+        "iqr": [
+          89.0025,
+          151.81
+        ]
+      },
+      "osqp_ms": {
+        "mean": 0.697,
+        "std": 0.0304,
+        "median": 0.6955,
+        "iqr": [
+          0.6763,
+          0.7205
+        ]
+      },
+      "geom_ms": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "min_clear_mm": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "probe_sofa_ms": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "success_060": 0.8,
+      "success_075": 0.4,
+      "success_085": 0.0
+    },
+    "B1|U_left|kappa=1.0|delta=30.0|B_fixed": {
+      "n": 10,
+      "V": {
+        "mean": 0.7447,
+        "std": 0.161,
+        "median": 0.7899,
+        "iqr": [
+          0.6857,
+          0.8196
+        ]
+      },
+      "cover": {
+        "mean": 0.9796,
+        "std": 0.0645,
+        "median": 1.0,
+        "iqr": [
+          1.0,
+          1.0
+        ]
+      },
+      "F_final_N": {
+        "mean": 0.1014,
+        "std": 0.0264,
+        "median": 0.0869,
+        "iqr": [
+          0.0824,
+          0.1159
+        ]
+      },
+      "F_peak_N": {
+        "mean": 0.1063,
+        "std": 0.0262,
+        "median": 0.0912,
+        "iqr": [
+          0.0864,
+          0.1261
+        ]
+      },
+      "eps_max": {
+        "mean": 0.22,
+        "std": 0.0557,
+        "median": 0.2041,
+        "iqr": [
+          0.1964,
+          0.2107
+        ]
+      },
+      "roi_drag_mm": {
+        "mean": 2.201,
+        "std": 1.7571,
+        "median": 1.855,
+        "iqr": [
+          1.3025,
+          2.085
+        ]
+      },
+      "hard_ok": 0.9,
+      "steps": {
+        "mean": 3.3,
+        "std": 2.406,
+        "median": 3.0,
+        "iqr": [
+          2.0,
+          3.0
+        ]
+      },
+      "step_total_ms": {
+        "mean": 26.974,
+        "std": 1.122,
+        "median": 27.435,
+        "iqr": [
+          26.2125,
+          27.62
+        ]
+      },
+      "sofa_ms": {
+        "mean": 23.043,
+        "std": 1.1127,
+        "median": 23.535,
+        "iqr": [
+          22.3125,
+          23.59
+        ]
+      },
+      "osqp_ms": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "iqr": [
+          0.0,
+          0.0
+        ]
+      },
+      "geom_ms": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "min_clear_mm": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "probe_sofa_ms": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "success_060": 0.9,
+      "success_075": 0.6,
+      "success_085": 0.2
+    },
+    "B1|U_left|kappa=1.0|delta=30.0|B_serial_fair": {
+      "n": 10,
+      "V": {
+        "mean": 0.9272,
+        "std": 0.0087,
+        "median": 0.9222,
+        "iqr": [
+          0.9208,
+          0.9322
+        ]
+      },
+      "cover": {
+        "mean": 1.0,
+        "std": 0.0,
+        "median": 1.0,
+        "iqr": [
+          1.0,
+          1.0
+        ]
+      },
+      "F_final_N": {
+        "mean": 0.1014,
+        "std": 0.0264,
+        "median": 0.0869,
+        "iqr": [
+          0.0824,
+          0.1159
+        ]
+      },
+      "F_peak_N": {
+        "mean": 0.1063,
+        "std": 0.0262,
+        "median": 0.0912,
+        "iqr": [
+          0.0864,
+          0.1261
+        ]
+      },
+      "eps_max": {
+        "mean": 0.22,
+        "std": 0.0557,
+        "median": 0.2041,
+        "iqr": [
+          0.1964,
+          0.2107
+        ]
+      },
+      "roi_drag_mm": {
+        "mean": 2.201,
+        "std": 1.7571,
+        "median": 1.855,
+        "iqr": [
+          1.3025,
+          2.085
+        ]
+      },
+      "hard_ok": 0.9,
+      "steps": {
+        "mean": 7.6,
+        "std": 4.2999,
+        "median": 6.0,
+        "iqr": [
+          4.0,
+          10.25
+        ]
+      },
+      "step_total_ms": {
+        "mean": 27.406,
+        "std": 1.2416,
+        "median": 27.43,
+        "iqr": [
+          26.3675,
+          28.39
+        ]
+      },
+      "sofa_ms": {
+        "mean": 11.501,
+        "std": 5.3222,
+        "median": 13.005,
+        "iqr": [
+          6.9675,
+          16.2475
+        ]
+      },
+      "osqp_ms": {
+        "mean": 0.3014,
+        "std": 0.1288,
+        "median": 0.2845,
+        "iqr": [
+          0.1753,
+          0.431
+        ]
+      },
+      "geom_ms": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "min_clear_mm": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "probe_sofa_ms": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "success_060": 0.9,
+      "success_075": 0.9,
+      "success_085": 0.9
+    },
+    "B1|U_left|kappa=1.0|delta=30.0|C_adaptive_cbf": {
+      "n": 10,
+      "V": {
+        "mean": 0.8985,
+        "std": 0.0563,
+        "median": 0.9305,
+        "iqr": [
+          0.8722,
+          0.9331
+        ]
+      },
+      "cover": {
+        "mean": 1.0,
+        "std": 0.0,
+        "median": 1.0,
+        "iqr": [
+          1.0,
+          1.0
+        ]
+      },
+      "F_final_N": {
+        "mean": 0.0831,
+        "std": 0.014,
+        "median": 0.076,
+        "iqr": [
+          0.0732,
+          0.0925
+        ]
+      },
+      "F_peak_N": {
+        "mean": 0.1012,
+        "std": 0.0171,
+        "median": 0.0927,
+        "iqr": [
+          0.09,
+          0.1119
+        ]
+      },
+      "eps_max": {
+        "mean": 0.1901,
+        "std": 0.0118,
+        "median": 0.1895,
+        "iqr": [
+          0.1835,
+          0.1998
+        ]
+      },
+      "roi_drag_mm": {
+        "mean": 1.507,
+        "std": 0.4432,
+        "median": 1.655,
+        "iqr": [
+          1.1725,
+          1.71
+        ]
+      },
+      "hard_ok": 1.0,
+      "steps": {
+        "mean": 4.7,
+        "std": 2.5841,
+        "median": 4.0,
+        "iqr": [
+          3.0,
+          4.0
+        ]
+      },
+      "step_total_ms": {
+        "mean": 36.323,
+        "std": 3.743,
+        "median": 36.83,
+        "iqr": [
+          34.6675,
+          38.0975
+        ]
+      },
+      "sofa_ms": {
+        "mean": 9.246,
+        "std": 3.8865,
+        "median": 9.335,
+        "iqr": [
+          6.01,
+          11.495
+        ]
+      },
+      "osqp_ms": {
+        "mean": 0.9725,
+        "std": 0.067,
+        "median": 0.964,
+        "iqr": [
+          0.9338,
+          0.981
+        ]
+      },
+      "geom_ms": {
+        "mean": 25.796,
+        "std": 1.2053,
+        "median": 25.81,
+        "iqr": [
+          24.8475,
+          26.3625
+        ]
+      },
+      "min_clear_mm": {
+        "mean": 5.2714,
+        "std": 1.7223,
+        "median": 5.827,
+        "iqr": [
+          5.7033,
+          5.8905
+        ]
+      },
+      "probe_sofa_ms": {
+        "mean": 43.14,
+        "std": 1.1918,
+        "median": 43.15,
+        "iqr": [
+          42.15,
+          43.65
+        ]
+      },
+      "success_060": 0.0,
+      "success_075": 0.0,
+      "success_085": 0.0
+    },
+    "B1|U_left|kappa=1.0|delta=30.0|C_adaptive_nocbf": {
+      "n": 10,
+      "V": {
+        "mean": 0.8881,
+        "std": 0.1245,
+        "median": 0.9302,
+        "iqr": [
+          0.928,
+          0.9318
+        ]
+      },
+      "cover": {
+        "mean": 0.9571,
+        "std": 0.1355,
+        "median": 1.0,
+        "iqr": [
+          1.0,
+          1.0
+        ]
+      },
+      "F_final_N": {
+        "mean": 0.2177,
+        "std": 0.0931,
+        "median": 0.1885,
+        "iqr": [
+          0.1734,
+          0.2838
+        ]
+      },
+      "F_peak_N": {
+        "mean": 0.2605,
+        "std": 0.0842,
+        "median": 0.2519,
+        "iqr": [
+          0.1974,
+          0.2901
+        ]
+      },
+      "eps_max": {
+        "mean": 0.362,
+        "std": 0.1016,
+        "median": 0.377,
+        "iqr": [
+          0.2798,
+          0.4171
+        ]
+      },
+      "roi_drag_mm": {
+        "mean": 1.626,
+        "std": 0.1477,
+        "median": 1.69,
+        "iqr": [
+          1.555,
+          1.7175
+        ]
+      },
+      "hard_ok": 0.6,
+      "steps": {
+        "mean": 14.2,
+        "std": 9.4021,
+        "median": 12.5,
+        "iqr": [
+          5.25,
+          24.0
+        ]
+      },
+      "step_total_ms": {
+        "mean": 45.729,
+        "std": 6.7229,
+        "median": 49.4,
+        "iqr": [
+          44.0525,
+          50.24
+        ]
+      },
+      "sofa_ms": {
+        "mean": 18.651,
+        "std": 7.1035,
+        "median": 22.835,
+        "iqr": [
+          14.46,
+          23.975
+        ]
+      },
+      "osqp_ms": {
+        "mean": 0.5521,
+        "std": 0.0399,
+        "median": 0.553,
+        "iqr": [
+          0.529,
+          0.5753
+        ]
+      },
+      "geom_ms": {
+        "mean": 26.217,
+        "std": 1.7344,
+        "median": 25.595,
+        "iqr": [
+          25.22,
+          26.7975
+        ]
+      },
+      "min_clear_mm": {
+        "mean": 5.2471,
+        "std": 1.7496,
+        "median": 5.7925,
+        "iqr": [
+          5.6887,
+          5.8905
+        ]
+      },
+      "probe_sofa_ms": {
+        "mean": 43.26,
+        "std": 1.1443,
+        "median": 43.6,
+        "iqr": [
+          42.2,
+          43.85
+        ]
+      },
+      "success_060": 0.0,
+      "success_075": 0.0,
+      "success_085": 0.0
+    },
+    "B1|U_left|kappa=1.0|delta=30.0|C_pareto": {
+      "n": 10,
+      "V": {
+        "mean": 0.9204,
+        "std": 0.0261,
+        "median": 0.9305,
+        "iqr": [
+          0.9253,
+          0.9324
+        ]
+      },
+      "cover": {
+        "mean": 0.9918,
+        "std": 0.0143,
+        "median": 1.0,
+        "iqr": [
+          0.9847,
+          1.0
+        ]
+      },
+      "F_final_N": {
+        "mean": 0.079,
+        "std": 0.0217,
+        "median": 0.0778,
+        "iqr": [
+          0.0693,
+          0.097
+        ]
+      },
+      "F_peak_N": {
+        "mean": 0.114,
+        "std": 0.0179,
+        "median": 0.1071,
+        "iqr": [
+          0.1031,
+          0.1211
+        ]
+      },
+      "eps_max": {
+        "mean": 0.1766,
+        "std": 0.0256,
+        "median": 0.1696,
+        "iqr": [
+          0.1584,
+          0.1946
+        ]
+      },
+      "roi_drag_mm": {
+        "mean": 1.4,
+        "std": 0.1574,
+        "median": 1.425,
+        "iqr": [
+          1.28,
+          1.5275
+        ]
+      },
+      "hard_ok": 1.0,
+      "steps": {
+        "mean": 15.7,
+        "std": 4.6679,
+        "median": 16.0,
+        "iqr": [
+          14.0,
+          17.75
+        ]
+      },
+      "step_total_ms": {
+        "mean": 93.169,
+        "std": 34.6054,
+        "median": 95.725,
+        "iqr": [
+          61.97,
+          115.4575
+        ]
+      },
+      "sofa_ms": {
+        "mean": 56.75,
+        "std": 31.1332,
+        "median": 57.145,
+        "iqr": [
+          28.92,
+          74.125
+        ]
+      },
+      "osqp_ms": {
+        "mean": 0.6453,
+        "std": 0.0428,
+        "median": 0.646,
+        "iqr": [
+          0.6315,
+          0.6668
+        ]
+      },
+      "geom_ms": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "min_clear_mm": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "probe_sofa_ms": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "success_060": 1.0,
+      "success_075": 1.0,
+      "success_085": 1.0
+    },
+    "B1|U_left|kappa=1.0|delta=30.0|C_pareto_3d": {
+      "n": 10,
+      "V": {
+        "mean": 0.9018,
+        "std": 0.0547,
+        "median": 0.9314,
+        "iqr": [
+          0.8934,
+          0.9334
+        ]
+      },
+      "cover": {
+        "mean": 0.9898,
+        "std": 0.0173,
+        "median": 1.0,
+        "iqr": [
+          0.9847,
+          1.0
+        ]
+      },
+      "F_final_N": {
+        "mean": 0.0832,
+        "std": 0.02,
+        "median": 0.0825,
+        "iqr": [
+          0.0696,
+          0.0907
+        ]
+      },
+      "F_peak_N": {
+        "mean": 0.1278,
+        "std": 0.0293,
+        "median": 0.1288,
+        "iqr": [
+          0.1014,
+          0.1513
+        ]
+      },
+      "eps_max": {
+        "mean": 0.1879,
+        "std": 0.0247,
+        "median": 0.1892,
+        "iqr": [
+          0.175,
+          0.1992
+        ]
+      },
+      "roi_drag_mm": {
+        "mean": 1.683,
+        "std": 0.177,
+        "median": 1.62,
+        "iqr": [
+          1.56,
+          1.835
+        ]
+      },
+      "hard_ok": 1.0,
+      "steps": {
+        "mean": 13.0,
+        "std": 6.3596,
+        "median": 13.5,
+        "iqr": [
+          9.75,
+          17.0
+        ]
+      },
+      "step_total_ms": {
+        "mean": 98.434,
+        "std": 22.6495,
+        "median": 97.275,
+        "iqr": [
+          83.4675,
+          118.0275
+        ]
+      },
+      "sofa_ms": {
+        "mean": 60.177,
+        "std": 20.6278,
+        "median": 60.0,
+        "iqr": [
+          47.37,
+          75.315
+        ]
+      },
+      "osqp_ms": {
+        "mean": 0.6816,
+        "std": 0.0411,
+        "median": 0.685,
+        "iqr": [
+          0.662,
+          0.7023
+        ]
+      },
+      "geom_ms": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "min_clear_mm": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "probe_sofa_ms": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "success_060": 1.0,
+      "success_075": 1.0,
+      "success_085": 0.8
+    },
+    "B1|U_mid|kappa=1.0|delta=30.0|B_fixed": {
+      "n": 10,
+      "V": {
+        "mean": 0.8727,
+        "std": 0.0757,
+        "median": 0.8757,
+        "iqr": [
+          0.8329,
+          0.935
+        ]
+      },
+      "cover": {
+        "mean": 1.0,
+        "std": 0.0,
+        "median": 1.0,
+        "iqr": [
+          1.0,
+          1.0
+        ]
+      },
+      "F_final_N": {
+        "mean": 0.118,
+        "std": 0.0206,
+        "median": 0.128,
+        "iqr": [
+          0.1116,
+          0.1317
+        ]
+      },
+      "F_peak_N": {
+        "mean": 0.1308,
+        "std": 0.0301,
+        "median": 0.1346,
+        "iqr": [
+          0.1176,
+          0.1389
+        ]
+      },
+      "eps_max": {
+        "mean": 0.2005,
+        "std": 0.0153,
+        "median": 0.1971,
+        "iqr": [
+          0.1917,
+          0.2102
+        ]
+      },
+      "roi_drag_mm": {
+        "mean": 2.287,
+        "std": 0.9233,
+        "median": 1.96,
+        "iqr": [
+          1.7875,
+          2.3425
+        ]
+      },
+      "hard_ok": 1.0,
+      "steps": {
+        "mean": 3.4,
+        "std": 1.075,
+        "median": 3.0,
+        "iqr": [
+          3.0,
+          4.0
+        ]
+      },
+      "step_total_ms": {
+        "mean": 27.378,
+        "std": 1.606,
+        "median": 26.895,
+        "iqr": [
+          26.2025,
+          28.3625
+        ]
+      },
+      "sofa_ms": {
+        "mean": 23.235,
+        "std": 1.3833,
+        "median": 22.81,
+        "iqr": [
+          22.25,
+          24.3525
+        ]
+      },
+      "osqp_ms": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "iqr": [
+          0.0,
+          0.0
+        ]
+      },
+      "geom_ms": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "min_clear_mm": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "probe_sofa_ms": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "success_060": 1.0,
+      "success_075": 1.0,
+      "success_085": 0.6
+    },
+    "B1|U_mid|kappa=1.0|delta=30.0|B_serial_fair": {
+      "n": 10,
+      "V": {
+        "mean": 0.9596,
+        "std": 0.0112,
+        "median": 0.966,
+        "iqr": [
+          0.9538,
+          0.9671
+        ]
+      },
+      "cover": {
+        "mean": 1.0,
+        "std": 0.0,
+        "median": 1.0,
+        "iqr": [
+          1.0,
+          1.0
+        ]
+      },
+      "F_final_N": {
+        "mean": 0.118,
+        "std": 0.0206,
+        "median": 0.128,
+        "iqr": [
+          0.1116,
+          0.1317
+        ]
+      },
+      "F_peak_N": {
+        "mean": 0.1308,
+        "std": 0.0301,
+        "median": 0.1346,
+        "iqr": [
+          0.1176,
+          0.1389
+        ]
+      },
+      "eps_max": {
+        "mean": 0.2005,
+        "std": 0.0153,
+        "median": 0.1971,
+        "iqr": [
+          0.1917,
+          0.2102
+        ]
+      },
+      "roi_drag_mm": {
+        "mean": 2.287,
+        "std": 0.9233,
+        "median": 1.96,
+        "iqr": [
+          1.7875,
+          2.3425
+        ]
+      },
+      "hard_ok": 1.0,
+      "steps": {
+        "mean": 4.6,
+        "std": 1.075,
+        "median": 4.0,
+        "iqr": [
+          4.0,
+          5.75
+        ]
+      },
+      "step_total_ms": {
+        "mean": 27.205,
+        "std": 1.019,
+        "median": 26.69,
+        "iqr": [
+          26.4975,
+          28.0875
+        ]
+      },
+      "sofa_ms": {
+        "mean": 16.924,
+        "std": 2.5597,
+        "median": 16.8,
+        "iqr": [
+          16.2925,
+          18.3925
+        ]
+      },
+      "osqp_ms": {
+        "mean": 0.1882,
+        "std": 0.0656,
+        "median": 0.1765,
+        "iqr": [
+          0.1385,
+          0.213
+        ]
+      },
+      "geom_ms": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "min_clear_mm": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "probe_sofa_ms": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "success_060": 1.0,
+      "success_075": 1.0,
+      "success_085": 1.0
+    },
+    "B1|U_mid|kappa=1.0|delta=30.0|C_adaptive_cbf": {
+      "n": 10,
+      "V": {
+        "mean": 0.9522,
+        "std": 0.0107,
+        "median": 0.9518,
+        "iqr": [
+          0.9438,
+          0.9599
+        ]
+      },
+      "cover": {
+        "mean": 1.0,
+        "std": 0.0,
+        "median": 1.0,
+        "iqr": [
+          1.0,
+          1.0
+        ]
+      },
+      "F_final_N": {
+        "mean": 0.1001,
+        "std": 0.0178,
+        "median": 0.1021,
+        "iqr": [
+          0.0959,
+          0.1107
+        ]
+      },
+      "F_peak_N": {
+        "mean": 0.1327,
+        "std": 0.0398,
+        "median": 0.1275,
+        "iqr": [
+          0.1139,
+          0.1392
+        ]
+      },
+      "eps_max": {
+        "mean": 0.1929,
+        "std": 0.0239,
+        "median": 0.1825,
+        "iqr": [
+          0.1761,
+          0.2019
+        ]
+      },
+      "roi_drag_mm": {
+        "mean": 2.329,
+        "std": 0.8961,
+        "median": 2.035,
+        "iqr": [
+          1.805,
+          2.2475
+        ]
+      },
+      "hard_ok": 1.0,
+      "steps": {
+        "mean": 3.4,
+        "std": 1.2649,
+        "median": 3.0,
+        "iqr": [
+          2.25,
+          4.75
+        ]
+      },
+      "step_total_ms": {
+        "mean": 47.352,
+        "std": 5.2053,
+        "median": 48.71,
+        "iqr": [
+          44.0725,
+          51.535
+        ]
+      },
+      "sofa_ms": {
+        "mean": 19.644,
+        "std": 5.1726,
+        "median": 21.275,
+        "iqr": [
+          16.745,
+          23.06
+        ]
+      },
+      "osqp_ms": {
+        "mean": 1.0433,
+        "std": 0.1342,
+        "median": 0.999,
+        "iqr": [
+          0.945,
+          1.087
+        ]
+      },
+      "geom_ms": {
+        "mean": 26.341,
+        "std": 0.931,
+        "median": 26.465,
+        "iqr": [
+          25.6275,
+          26.7325
+        ]
+      },
+      "min_clear_mm": {
+        "mean": 5.0783,
+        "std": 1.5942,
+        "median": 5.6615,
+        "iqr": [
+          5.1762,
+          5.765
+        ]
+      },
+      "probe_sofa_ms": {
+        "mean": 45.24,
+        "std": 2.6103,
+        "median": 44.75,
+        "iqr": [
+          43.525,
+          46.325
+        ]
+      },
+      "success_060": 0.0,
+      "success_075": 0.0,
+      "success_085": 0.0
+    },
+    "B1|U_mid|kappa=1.0|delta=30.0|C_adaptive_nocbf": {
+      "n": 10,
+      "V": {
+        "mean": 0.8972,
+        "std": 0.1927,
+        "median": 0.9603,
+        "iqr": [
+          0.9505,
+          0.9644
+        ]
+      },
+      "cover": {
+        "mean": 0.9367,
+        "std": 0.2001,
+        "median": 1.0,
+        "iqr": [
+          1.0,
+          1.0
+        ]
+      },
+      "F_final_N": {
+        "mean": 0.2732,
+        "std": 0.1154,
+        "median": 0.2938,
+        "iqr": [
+          0.2054,
+          0.3053
+        ]
+      },
+      "F_peak_N": {
+        "mean": 0.3114,
+        "std": 0.0961,
+        "median": 0.3016,
+        "iqr": [
+          0.2418,
+          0.3445
+        ]
+      },
+      "eps_max": {
+        "mean": 0.368,
+        "std": 0.085,
+        "median": 0.3785,
+        "iqr": [
+          0.2927,
+          0.4208
+        ]
+      },
+      "roi_drag_mm": {
+        "mean": 2.072,
+        "std": 0.7679,
+        "median": 1.755,
+        "iqr": [
+          1.675,
+          2.095
+        ]
+      },
+      "hard_ok": 0.5,
+      "steps": {
+        "mean": 12.0,
+        "std": 8.5505,
+        "median": 7.5,
+        "iqr": [
+          6.0,
+          21.0
+        ]
+      },
+      "step_total_ms": {
+        "mean": 50.345,
+        "std": 3.9936,
+        "median": 51.485,
+        "iqr": [
+          48.7775,
+          53.1325
+        ]
+      },
+      "sofa_ms": {
+        "mean": 23.352,
+        "std": 3.5612,
+        "median": 25.03,
+        "iqr": [
+          21.7975,
+          25.3925
+        ]
+      },
+      "osqp_ms": {
+        "mean": 0.5918,
+        "std": 0.0666,
+        "median": 0.5705,
+        "iqr": [
+          0.5475,
+          0.6412
+        ]
+      },
+      "geom_ms": {
+        "mean": 26.086,
+        "std": 1.0575,
+        "median": 26.03,
+        "iqr": [
+          25.4375,
+          26.5125
+        ]
+      },
+      "min_clear_mm": {
+        "mean": 5.0571,
+        "std": 1.5362,
+        "median": 5.647,
+        "iqr": [
+          5.098,
+          5.7595
+        ]
+      },
+      "probe_sofa_ms": {
+        "mean": 44.9,
+        "std": 2.4801,
+        "median": 43.8,
+        "iqr": [
+          43.625,
+          46.35
+        ]
+      },
+      "success_060": 0.0,
+      "success_075": 0.0,
+      "success_085": 0.0
+    },
+    "B1|U_mid|kappa=1.0|delta=30.0|C_pareto": {
+      "n": 10,
+      "V": {
+        "mean": 0.9413,
+        "std": 0.0307,
+        "median": 0.9499,
+        "iqr": [
+          0.934,
+          0.9623
+        ]
+      },
+      "cover": {
+        "mean": 0.998,
+        "std": 0.0065,
+        "median": 1.0,
+        "iqr": [
+          1.0,
+          1.0
+        ]
+      },
+      "F_final_N": {
+        "mean": 0.0922,
+        "std": 0.0247,
+        "median": 0.0842,
+        "iqr": [
+          0.073,
+          0.1073
+        ]
+      },
+      "F_peak_N": {
+        "mean": 0.1273,
+        "std": 0.0314,
+        "median": 0.1305,
+        "iqr": [
+          0.1031,
+          0.1462
+        ]
+      },
+      "eps_max": {
+        "mean": 0.1746,
+        "std": 0.0311,
+        "median": 0.1765,
+        "iqr": [
+          0.1524,
+          0.1922
+        ]
+      },
+      "roi_drag_mm": {
+        "mean": 2.048,
+        "std": 0.8477,
+        "median": 1.755,
+        "iqr": [
+          1.585,
+          2.01
+        ]
+      },
+      "hard_ok": 1.0,
+      "steps": {
+        "mean": 7.7,
+        "std": 5.1001,
+        "median": 7.5,
+        "iqr": [
+          3.25,
+          11.5
+        ]
+      },
+      "step_total_ms": {
+        "mean": 99.836,
+        "std": 40.4912,
+        "median": 93.285,
+        "iqr": [
+          68.9525,
+          105.6875
+        ]
+      },
+      "sofa_ms": {
+        "mean": 65.449,
+        "std": 36.0115,
+        "median": 59.61,
+        "iqr": [
+          37.2575,
+          73.83
+        ]
+      },
+      "osqp_ms": {
+        "mean": 0.6599,
+        "std": 0.0421,
+        "median": 0.667,
+        "iqr": [
+          0.6227,
+          0.6945
+        ]
+      },
+      "geom_ms": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "min_clear_mm": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "probe_sofa_ms": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "success_060": 1.0,
+      "success_075": 1.0,
+      "success_085": 1.0
+    },
+    "B1|U_mid|kappa=1.0|delta=30.0|C_pareto_3d": {
+      "n": 10,
+      "V": {
+        "mean": 0.9478,
+        "std": 0.0187,
+        "median": 0.9504,
+        "iqr": [
+          0.9405,
+          0.9638
+        ]
+      },
+      "cover": {
+        "mean": 0.998,
+        "std": 0.0065,
+        "median": 1.0,
+        "iqr": [
+          1.0,
+          1.0
+        ]
+      },
+      "F_final_N": {
+        "mean": 0.1071,
+        "std": 0.0399,
+        "median": 0.1017,
+        "iqr": [
+          0.0849,
+          0.1331
+        ]
+      },
+      "F_peak_N": {
+        "mean": 0.1441,
+        "std": 0.0338,
+        "median": 0.1396,
+        "iqr": [
+          0.1264,
+          0.1586
+        ]
+      },
+      "eps_max": {
+        "mean": 0.1987,
+        "std": 0.0465,
+        "median": 0.1825,
+        "iqr": [
+          0.1727,
+          0.218
+        ]
+      },
+      "roi_drag_mm": {
+        "mean": 2.641,
+        "std": 0.6462,
+        "median": 2.63,
+        "iqr": [
+          2.19,
+          2.895
+        ]
+      },
+      "hard_ok": 1.0,
+      "steps": {
+        "mean": 7.6,
+        "std": 7.6333,
+        "median": 5.0,
+        "iqr": [
+          2.0,
+          9.0
+        ]
+      },
+      "step_total_ms": {
+        "mean": 134.436,
+        "std": 15.1737,
+        "median": 128.12,
+        "iqr": [
+          123.0475,
+          139.6175
+        ]
+      },
+      "sofa_ms": {
+        "mean": 96.061,
+        "std": 11.8224,
+        "median": 91.83,
+        "iqr": [
+          87.415,
+          101.2325
+        ]
+      },
+      "osqp_ms": {
+        "mean": 0.7001,
+        "std": 0.0257,
+        "median": 0.6975,
+        "iqr": [
+          0.6788,
+          0.7072
+        ]
+      },
+      "geom_ms": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "min_clear_mm": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "probe_sofa_ms": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "success_060": 1.0,
+      "success_075": 1.0,
+      "success_085": 1.0
+    },
+    "B1|U_right|kappa=1.0|delta=30.0|B_fixed": {
+      "n": 10,
+      "V": {
+        "mean": 0.8964,
+        "std": 0.0517,
+        "median": 0.9048,
+        "iqr": [
+          0.8632,
+          0.9413
+        ]
+      },
+      "cover": {
+        "mean": 1.0,
+        "std": 0.0,
+        "median": 1.0,
+        "iqr": [
+          1.0,
+          1.0
+        ]
+      },
+      "F_final_N": {
+        "mean": 0.1133,
+        "std": 0.0186,
+        "median": 0.1159,
+        "iqr": [
+          0.1116,
+          0.1268
+        ]
+      },
+      "F_peak_N": {
+        "mean": 0.1366,
+        "std": 0.0317,
+        "median": 0.1366,
+        "iqr": [
+          0.1296,
+          0.1603
+        ]
+      },
+      "eps_max": {
+        "mean": 0.2101,
+        "std": 0.0144,
+        "median": 0.2091,
+        "iqr": [
+          0.2001,
+          0.2191
+        ]
+      },
+      "roi_drag_mm": {
+        "mean": 2.877,
+        "std": 1.1671,
+        "median": 2.47,
+        "iqr": [
+          2.0225,
+          3.7
+        ]
+      },
+      "hard_ok": 1.0,
+      "steps": {
+        "mean": 3.7,
+        "std": 0.6749,
+        "median": 4.0,
+        "iqr": [
+          3.0,
+          4.0
+        ]
+      },
+      "step_total_ms": {
+        "mean": 26.742,
+        "std": 1.5227,
+        "median": 26.73,
+        "iqr": [
+          25.36,
+          27.9725
+        ]
+      },
+      "sofa_ms": {
+        "mean": 22.84,
+        "std": 1.4725,
+        "median": 22.795,
+        "iqr": [
+          21.535,
+          24.065
+        ]
+      },
+      "osqp_ms": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "iqr": [
+          0.0,
+          0.0
+        ]
+      },
+      "geom_ms": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "min_clear_mm": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "probe_sofa_ms": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "success_060": 1.0,
+      "success_075": 1.0,
+      "success_085": 0.8
+    },
+    "B1|U_right|kappa=1.0|delta=30.0|B_serial_fair": {
+      "n": 10,
+      "V": {
+        "mean": 0.9682,
+        "std": 0.0075,
+        "median": 0.9703,
+        "iqr": [
+          0.9662,
+          0.9723
+        ]
+      },
+      "cover": {
+        "mean": 1.0,
+        "std": 0.0,
+        "median": 1.0,
+        "iqr": [
+          1.0,
+          1.0
+        ]
+      },
+      "F_final_N": {
+        "mean": 0.1133,
+        "std": 0.0186,
+        "median": 0.1159,
+        "iqr": [
+          0.1116,
+          0.1268
+        ]
+      },
+      "F_peak_N": {
+        "mean": 0.1366,
+        "std": 0.0317,
+        "median": 0.1366,
+        "iqr": [
+          0.1296,
+          0.1603
+        ]
+      },
+      "eps_max": {
+        "mean": 0.2101,
+        "std": 0.0144,
+        "median": 0.2091,
+        "iqr": [
+          0.2001,
+          0.2191
+        ]
+      },
+      "roi_drag_mm": {
+        "mean": 2.877,
+        "std": 1.1671,
+        "median": 2.47,
+        "iqr": [
+          2.0225,
+          3.7
+        ]
+      },
+      "hard_ok": 1.0,
+      "steps": {
+        "mean": 4.7,
+        "std": 0.6749,
+        "median": 5.0,
+        "iqr": [
+          4.0,
+          5.0
+        ]
+      },
+      "step_total_ms": {
+        "mean": 27.09,
+        "std": 1.1902,
+        "median": 27.22,
+        "iqr": [
+          26.205,
+          27.9075
+        ]
+      },
+      "sofa_ms": {
+        "mean": 18.15,
+        "std": 1.6111,
+        "median": 17.83,
+        "iqr": [
+          17.645,
+          19.2175
+        ]
+      },
+      "osqp_ms": {
+        "mean": 0.1566,
+        "std": 0.0301,
+        "median": 0.1645,
+        "iqr": [
+          0.1315,
+          0.1787
+        ]
+      },
+      "geom_ms": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "min_clear_mm": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "probe_sofa_ms": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "success_060": 1.0,
+      "success_075": 1.0,
+      "success_085": 1.0
+    },
+    "B1|U_right|kappa=1.0|delta=30.0|C_adaptive_cbf": {
+      "n": 10,
+      "V": {
+        "mean": 0.9531,
+        "std": 0.0144,
+        "median": 0.9524,
+        "iqr": [
+          0.9426,
+          0.9666
+        ]
+      },
+      "cover": {
+        "mean": 1.0,
+        "std": 0.0,
+        "median": 1.0,
+        "iqr": [
+          1.0,
+          1.0
+        ]
+      },
+      "F_final_N": {
+        "mean": 0.1015,
+        "std": 0.0393,
+        "median": 0.0941,
+        "iqr": [
+          0.0906,
+          0.0974
+        ]
+      },
+      "F_peak_N": {
+        "mean": 0.1477,
+        "std": 0.0443,
+        "median": 0.137,
+        "iqr": [
+          0.1295,
+          0.1881
+        ]
+      },
+      "eps_max": {
+        "mean": 0.2029,
+        "std": 0.0274,
+        "median": 0.1925,
+        "iqr": [
+          0.1805,
+          0.222
+        ]
+      },
+      "roi_drag_mm": {
+        "mean": 2.804,
+        "std": 1.0282,
+        "median": 2.325,
+        "iqr": [
+          2.1875,
+          3.1775
+        ]
+      },
+      "hard_ok": 1.0,
+      "steps": {
+        "mean": 3.0,
+        "std": 0.6667,
+        "median": 3.0,
+        "iqr": [
+          3.0,
+          3.0
+        ]
+      },
+      "step_total_ms": {
+        "mean": 48.552,
+        "std": 1.9709,
+        "median": 47.44,
+        "iqr": [
+          47.2375,
+          50.1125
+        ]
+      },
+      "sofa_ms": {
+        "mean": 22.009,
+        "std": 1.7884,
+        "median": 21.89,
+        "iqr": [
+          20.6575,
+          23.2075
+        ]
+      },
+      "osqp_ms": {
+        "mean": 0.9798,
+        "std": 0.0698,
+        "median": 0.974,
+        "iqr": [
+          0.9585,
+          0.9932
+        ]
+      },
+      "geom_ms": {
+        "mean": 25.248,
+        "std": 0.9798,
+        "median": 25.05,
+        "iqr": [
+          24.535,
+          26.0325
+        ]
+      },
+      "min_clear_mm": {
+        "mean": 5.0021,
+        "std": 1.3637,
+        "median": 5.661,
+        "iqr": [
+          4.8673,
+          5.6647
+        ]
+      },
+      "probe_sofa_ms": {
+        "mean": 43.85,
+        "std": 1.6133,
+        "median": 43.0,
+        "iqr": [
+          42.8,
+          45.225
+        ]
+      },
+      "success_060": 0.0,
+      "success_075": 0.0,
+      "success_085": 0.0
+    },
+    "B1|U_right|kappa=1.0|delta=30.0|C_adaptive_nocbf": {
+      "n": 10,
+      "V": {
+        "mean": 0.7035,
+        "std": 0.3136,
+        "median": 0.8835,
+        "iqr": [
+          0.4196,
+          0.9579
+        ]
+      },
+      "cover": {
+        "mean": 0.7327,
+        "std": 0.327,
+        "median": 0.9285,
+        "iqr": [
+          0.4337,
+          1.0
+        ]
+      },
+      "F_final_N": {
+        "mean": 0.3387,
+        "std": 0.1009,
+        "median": 0.3232,
+        "iqr": [
+          0.2602,
+          0.3987
+        ]
+      },
+      "F_peak_N": {
+        "mean": 0.3697,
+        "std": 0.1097,
+        "median": 0.3755,
+        "iqr": [
+          0.2735,
+          0.4572
+        ]
+      },
+      "eps_max": {
+        "mean": 0.4643,
+        "std": 0.1237,
+        "median": 0.4888,
+        "iqr": [
+          0.408,
+          0.5441
+        ]
+      },
+      "roi_drag_mm": {
+        "mean": 2.38,
+        "std": 0.7857,
+        "median": 1.955,
+        "iqr": [
+          1.9125,
+          2.48
+        ]
+      },
+      "hard_ok": 0.2,
+      "steps": {
+        "mean": 16.2,
+        "std": 10.1631,
+        "median": 24.0,
+        "iqr": [
+          6.25,
+          24.0
+        ]
+      },
+      "step_total_ms": {
+        "mean": 47.274,
+        "std": 4.0719,
+        "median": 49.74,
+        "iqr": [
+          43.7225,
+          49.8275
+        ]
+      },
+      "sofa_ms": {
+        "mean": 20.791,
+        "std": 3.9866,
+        "median": 23.0,
+        "iqr": [
+          17.2325,
+          23.3875
+        ]
+      },
+      "osqp_ms": {
+        "mean": 0.5709,
+        "std": 0.0665,
+        "median": 0.565,
+        "iqr": [
+          0.5235,
+          0.5982
+        ]
+      },
+      "geom_ms": {
+        "mean": 25.603,
+        "std": 0.3468,
+        "median": 25.57,
+        "iqr": [
+          25.36,
+          25.675
+        ]
+      },
+      "min_clear_mm": {
+        "mean": 5.0114,
+        "std": 1.3355,
+        "median": 5.661,
+        "iqr": [
+          4.8673,
+          5.6647
+        ]
+      },
+      "probe_sofa_ms": {
+        "mean": 43.93,
+        "std": 1.6473,
+        "median": 43.05,
+        "iqr": [
+          42.85,
+          45.2
+        ]
+      },
+      "success_060": 0.0,
+      "success_075": 0.0,
+      "success_085": 0.0
+    },
+    "B1|U_right|kappa=1.0|delta=30.0|C_pareto": {
+      "n": 10,
+      "V": {
+        "mean": 0.9468,
+        "std": 0.0286,
+        "median": 0.9467,
+        "iqr": [
+          0.9343,
+          0.9704
+        ]
+      },
+      "cover": {
+        "mean": 0.9939,
+        "std": 0.0138,
+        "median": 1.0,
+        "iqr": [
+          1.0,
+          1.0
+        ]
+      },
+      "F_final_N": {
+        "mean": 0.106,
+        "std": 0.0402,
+        "median": 0.0955,
+        "iqr": [
+          0.0831,
+          0.1163
+        ]
+      },
+      "F_peak_N": {
+        "mean": 0.1446,
+        "std": 0.0355,
+        "median": 0.1386,
+        "iqr": [
+          0.1349,
+          0.1696
+        ]
+      },
+      "eps_max": {
+        "mean": 0.1959,
+        "std": 0.0295,
+        "median": 0.1891,
+        "iqr": [
+          0.1688,
+          0.2159
+        ]
+      },
+      "roi_drag_mm": {
+        "mean": 2.42,
+        "std": 0.8417,
+        "median": 2.15,
+        "iqr": [
+          1.765,
+          2.79
+        ]
+      },
+      "hard_ok": 1.0,
+      "steps": {
+        "mean": 13.5,
+        "std": 5.6814,
+        "median": 12.0,
+        "iqr": [
+          10.0,
+          17.25
+        ]
+      },
+      "step_total_ms": {
+        "mean": 135.261,
+        "std": 41.3441,
+        "median": 156.79,
+        "iqr": [
+          114.7725,
+          158.535
+        ]
+      },
+      "sofa_ms": {
+        "mean": 94.218,
+        "std": 36.8086,
+        "median": 113.885,
+        "iqr": [
+          77.04,
+          115.31
+        ]
+      },
+      "osqp_ms": {
+        "mean": 0.6959,
+        "std": 0.0441,
+        "median": 0.6955,
+        "iqr": [
+          0.6857,
+          0.731
+        ]
+      },
+      "geom_ms": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "min_clear_mm": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "probe_sofa_ms": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "success_060": 1.0,
+      "success_075": 1.0,
+      "success_085": 1.0
+    },
+    "B1|U_right|kappa=1.0|delta=30.0|C_pareto_3d": {
+      "n": 10,
+      "V": {
+        "mean": 0.9416,
+        "std": 0.0243,
+        "median": 0.9421,
+        "iqr": [
+          0.9333,
+          0.9576
+        ]
+      },
+      "cover": {
+        "mean": 0.9959,
+        "std": 0.0086,
+        "median": 1.0,
+        "iqr": [
+          1.0,
+          1.0
+        ]
+      },
+      "F_final_N": {
+        "mean": 0.107,
+        "std": 0.0236,
+        "median": 0.1027,
+        "iqr": [
+          0.0989,
+          0.1164
+        ]
+      },
+      "F_peak_N": {
+        "mean": 0.1517,
+        "std": 0.0487,
+        "median": 0.1418,
+        "iqr": [
+          0.134,
+          0.147
+        ]
+      },
+      "eps_max": {
+        "mean": 0.2069,
+        "std": 0.0538,
+        "median": 0.1953,
+        "iqr": [
+          0.1673,
+          0.224
+        ]
+      },
+      "roi_drag_mm": {
+        "mean": 2.633,
+        "std": 0.8439,
+        "median": 2.27,
+        "iqr": [
+          2.05,
+          3.07
+        ]
+      },
+      "hard_ok": 1.0,
+      "steps": {
+        "mean": 11.2,
+        "std": 4.3153,
+        "median": 10.0,
+        "iqr": [
+          9.25,
+          12.5
+        ]
+      },
+      "step_total_ms": {
+        "mean": 146.342,
+        "std": 25.5583,
+        "median": 146.625,
+        "iqr": [
+          129.4375,
+          169.3075
+        ]
+      },
+      "sofa_ms": {
+        "mean": 103.202,
+        "std": 21.6424,
+        "median": 103.095,
+        "iqr": [
+          88.7425,
+          123.8
+        ]
+      },
+      "osqp_ms": {
+        "mean": 0.6986,
+        "std": 0.0405,
+        "median": 0.698,
+        "iqr": [
+          0.685,
+          0.7185
+        ]
+      },
+      "geom_ms": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "min_clear_mm": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "probe_sofa_ms": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "success_060": 1.0,
+      "success_075": 1.0,
+      "success_085": 1.0
+    },
+    "B2|L_low|kappa=1.0|delta=30.0|B_fixed": {
+      "n": 10,
+      "V": {
+        "mean": 0.2546,
+        "std": 0.2116,
+        "median": 0.2202,
+        "iqr": [
+          0.073,
+          0.402
+        ]
+      },
+      "cover": {
+        "mean": 0.6467,
+        "std": 0.3385,
+        "median": 0.8,
+        "iqr": [
+          0.3334,
+          0.8667
+        ]
+      },
+      "F_final_N": {
+        "mean": 1.1542,
+        "std": 0.3707,
+        "median": 1.1583,
+        "iqr": [
+          0.8631,
+          1.5063
+        ]
+      },
+      "F_peak_N": {
+        "mean": 1.1542,
+        "std": 0.3707,
+        "median": 1.1583,
+        "iqr": [
+          0.8631,
+          1.5063
+        ]
+      },
+      "eps_max": {
+        "mean": 0.5054,
+        "std": 0.0728,
+        "median": 0.534,
+        "iqr": [
+          0.4546,
+          0.5551
+        ]
+      },
+      "roi_drag_mm": {
+        "mean": 3.181,
+        "std": 1.4476,
+        "median": 2.925,
+        "iqr": [
+          1.9575,
+          4.18
+        ]
+      },
+      "hard_ok": 0.7,
+      "steps": {
+        "mean": 5.2,
+        "std": 1.3984,
+        "median": 5.5,
+        "iqr": [
+          4.0,
+          6.0
+        ]
+      },
+      "step_total_ms": {
+        "mean": 54.672,
+        "std": 3.154,
+        "median": 54.45,
+        "iqr": [
+          52.7525,
+          56.1825
+        ]
+      },
+      "sofa_ms": {
+        "mean": 52.549,
+        "std": 3.1536,
+        "median": 52.31,
+        "iqr": [
+          50.6525,
+          54.015
+        ]
+      },
+      "osqp_ms": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "iqr": [
+          0.0,
+          0.0
+        ]
+      },
+      "geom_ms": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "min_clear_mm": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "probe_sofa_ms": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "success_060": 0.0,
+      "success_075": 0.0,
+      "success_085": 0.0
+    },
+    "B2|L_low|kappa=1.0|delta=30.0|B_serial_fair": {
+      "n": 10,
+      "V": {
+        "mean": 0.6597,
+        "std": 0.0318,
+        "median": 0.6544,
+        "iqr": [
+          0.645,
+          0.6786
+        ]
+      },
+      "cover": {
+        "mean": 0.9933,
+        "std": 0.0211,
+        "median": 1.0,
+        "iqr": [
+          1.0,
+          1.0
+        ]
+      },
+      "F_final_N": {
+        "mean": 1.1542,
+        "std": 0.3707,
+        "median": 1.1583,
+        "iqr": [
+          0.8631,
+          1.5063
+        ]
+      },
+      "F_peak_N": {
+        "mean": 1.1542,
+        "std": 0.3707,
+        "median": 1.1583,
+        "iqr": [
+          0.8631,
+          1.5063
+        ]
+      },
+      "eps_max": {
+        "mean": 0.5054,
+        "std": 0.0728,
+        "median": 0.534,
+        "iqr": [
+          0.4546,
+          0.5551
+        ]
+      },
+      "roi_drag_mm": {
+        "mean": 3.181,
+        "std": 1.4476,
+        "median": 2.925,
+        "iqr": [
+          1.9575,
+          4.18
+        ]
+      },
+      "hard_ok": 0.7,
+      "steps": {
+        "mean": 8.3,
+        "std": 2.2632,
+        "median": 8.5,
+        "iqr": [
+          7.0,
+          9.0
+        ]
+      },
+      "step_total_ms": {
+        "mean": 40.478,
+        "std": 3.7319,
+        "median": 41.715,
+        "iqr": [
+          39.565,
+          42.3275
+        ]
+      },
+      "sofa_ms": {
+        "mean": 33.332,
+        "std": 6.4228,
+        "median": 35.085,
+        "iqr": [
+          33.3225,
+          36.22
+        ]
+      },
+      "osqp_ms": {
+        "mean": 0.2238,
+        "std": 0.0793,
+        "median": 0.1955,
+        "iqr": [
+          0.172,
+          0.2465
+        ]
+      },
+      "geom_ms": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "min_clear_mm": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "probe_sofa_ms": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "success_060": 0.7,
+      "success_075": 0.0,
+      "success_085": 0.0
+    },
+    "B2|L_low|kappa=1.0|delta=30.0|C_adaptive_cbf": {
+      "n": 10,
+      "V": {
+        "mean": 0.6667,
+        "std": 0.0456,
+        "median": 0.6841,
+        "iqr": [
+          0.6611,
+          0.6977
+        ]
+      },
+      "cover": {
+        "mean": 1.0,
+        "std": 0.0,
+        "median": 1.0,
+        "iqr": [
+          1.0,
+          1.0
+        ]
+      },
+      "F_final_N": {
+        "mean": 0.9521,
+        "std": 0.287,
+        "median": 0.8996,
+        "iqr": [
+          0.6979,
+          1.2037
+        ]
+      },
+      "F_peak_N": {
+        "mean": 0.9521,
+        "std": 0.287,
+        "median": 0.8996,
+        "iqr": [
+          0.6979,
+          1.2037
+        ]
+      },
+      "eps_max": {
+        "mean": 0.4322,
+        "std": 0.0845,
+        "median": 0.4217,
+        "iqr": [
+          0.3811,
+          0.4973
+        ]
+      },
+      "roi_drag_mm": {
+        "mean": 2.003,
+        "std": 0.8533,
+        "median": 1.94,
+        "iqr": [
+          1.455,
+          2.1525
+        ]
+      },
+      "hard_ok": 1.0,
+      "steps": {
+        "mean": 12.8,
+        "std": 5.9404,
+        "median": 10.0,
+        "iqr": [
+          9.25,
+          14.25
+        ]
+      },
+      "step_total_ms": {
+        "mean": 41.433,
+        "std": 8.1802,
+        "median": 39.215,
+        "iqr": [
+          34.975,
+          46.385
+        ]
+      },
+      "sofa_ms": {
+        "mean": 26.233,
+        "std": 7.9259,
+        "median": 24.24,
+        "iqr": [
+          19.9675,
+          31.08
+        ]
+      },
+      "osqp_ms": {
+        "mean": 0.9807,
+        "std": 0.0462,
+        "median": 0.962,
+        "iqr": [
+          0.951,
+          1.0077
+        ]
+      },
+      "geom_ms": {
+        "mean": 14.108,
+        "std": 0.6552,
+        "median": 14.125,
+        "iqr": [
+          13.7,
+          14.4825
+        ]
+      },
+      "min_clear_mm": {
+        "mean": 1.5744,
+        "std": 1.0454,
+        "median": 1.4865,
+        "iqr": [
+          1.318,
+          1.6793
+        ]
+      },
+      "probe_sofa_ms": {
+        "mean": 81.73,
+        "std": 7.8262,
+        "median": 79.65,
+        "iqr": [
+          75.875,
+          88.875
+        ]
+      },
+      "success_060": 0.0,
+      "success_075": 0.0,
+      "success_085": 0.0
+    },
+    "B2|L_low|kappa=1.0|delta=30.0|C_adaptive_nocbf": {
+      "n": 10,
+      "V": {
+        "mean": 0.7021,
+        "std": 0.0446,
+        "median": 0.7023,
+        "iqr": [
+          0.6936,
+          0.7132
+        ]
+      },
+      "cover": {
+        "mean": 0.9667,
+        "std": 0.0648,
+        "median": 1.0,
+        "iqr": [
+          0.95,
+          1.0
+        ]
+      },
+      "F_final_N": {
+        "mean": 1.4307,
+        "std": 0.5832,
+        "median": 1.3024,
+        "iqr": [
+          1.0069,
+          1.6557
+        ]
+      },
+      "F_peak_N": {
+        "mean": 1.4826,
+        "std": 0.6346,
+        "median": 1.3186,
+        "iqr": [
+          1.0069,
+          1.7057
+        ]
+      },
+      "eps_max": {
+        "mean": 0.5231,
+        "std": 0.2238,
+        "median": 0.4517,
+        "iqr": [
+          0.3402,
+          0.6784
+        ]
+      },
+      "roi_drag_mm": {
+        "mean": 2.742,
+        "std": 2.1975,
+        "median": 2.46,
+        "iqr": [
+          1.26,
+          2.9275
+        ]
+      },
+      "hard_ok": 0.7,
+      "steps": {
+        "mean": 21.9,
+        "std": 12.6969,
+        "median": 18.0,
+        "iqr": [
+          11.0,
+          36.0
+        ]
+      },
+      "step_total_ms": {
+        "mean": 48.636,
+        "std": 11.0081,
+        "median": 45.635,
+        "iqr": [
+          40.9225,
+          59.5775
+        ]
+      },
+      "sofa_ms": {
+        "mean": 34.2,
+        "std": 11.0013,
+        "median": 30.865,
+        "iqr": [
+          26.35,
+          45.17
+        ]
+      },
+      "osqp_ms": {
+        "mean": 0.575,
+        "std": 0.0598,
+        "median": 0.5725,
+        "iqr": [
+          0.5435,
+          0.6085
+        ]
+      },
+      "geom_ms": {
+        "mean": 13.75,
+        "std": 0.2276,
+        "median": 13.72,
+        "iqr": [
+          13.6425,
+          13.925
+        ]
+      },
+      "min_clear_mm": {
+        "mean": 1.6398,
+        "std": 1.0805,
+        "median": 1.4865,
+        "iqr": [
+          1.318,
+          1.6793
+        ]
+      },
+      "probe_sofa_ms": {
+        "mean": 82.24,
+        "std": 7.6435,
+        "median": 80.45,
+        "iqr": [
+          77.125,
+          88.775
+        ]
+      },
+      "success_060": 0.0,
+      "success_075": 0.0,
+      "success_085": 0.0
+    },
+    "B2|L_low|kappa=1.0|delta=30.0|C_pareto": {
+      "n": 10,
+      "V": {
+        "mean": 0.5694,
+        "std": 0.0568,
+        "median": 0.5761,
+        "iqr": [
+          0.534,
+          0.5981
+        ]
+      },
+      "cover": {
+        "mean": 0.8733,
+        "std": 0.0858,
+        "median": 0.8667,
+        "iqr": [
+          0.8167,
+          0.9166
+        ]
+      },
+      "F_final_N": {
+        "mean": 0.8992,
+        "std": 0.1739,
+        "median": 0.9215,
+        "iqr": [
+          0.7389,
+          0.984
+        ]
+      },
+      "F_peak_N": {
+        "mean": 0.9636,
+        "std": 0.2229,
+        "median": 0.9496,
+        "iqr": [
+          0.797,
+          1.0454
+        ]
+      },
+      "eps_max": {
+        "mean": 0.3449,
+        "std": 0.0966,
+        "median": 0.329,
+        "iqr": [
+          0.2644,
+          0.4174
+        ]
+      },
+      "roi_drag_mm": {
+        "mean": 1.193,
+        "std": 1.146,
+        "median": 0.775,
+        "iqr": [
+          0.495,
+          1.1325
+        ]
+      },
+      "hard_ok": 1.0,
+      "steps": {
+        "mean": 19.0,
+        "std": 4.9216,
+        "median": 22.0,
+        "iqr": [
+          16.0,
+          22.0
+        ]
+      },
+      "step_total_ms": {
+        "mean": 236.073,
+        "std": 51.7012,
+        "median": 258.24,
+        "iqr": [
+          232.245,
+          267.3475
+        ]
+      },
+      "sofa_ms": {
+        "mean": 206.778,
+        "std": 49.0557,
+        "median": 228.615,
+        "iqr": [
+          204.14,
+          235.49
+        ]
+      },
+      "osqp_ms": {
+        "mean": 0.7133,
+        "std": 0.0256,
+        "median": 0.718,
+        "iqr": [
+          0.703,
+          0.7277
+        ]
+      },
+      "geom_ms": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "min_clear_mm": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "probe_sofa_ms": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "success_060": 0.3,
+      "success_075": 0.0,
+      "success_085": 0.0
+    },
+    "B2|L_low|kappa=1.0|delta=30.0|C_pareto_3d": {
+      "n": 10,
+      "V": {
+        "mean": 0.5976,
+        "std": 0.0336,
+        "median": 0.5881,
+        "iqr": [
+          0.5785,
+          0.619
+        ]
+      },
+      "cover": {
+        "mean": 0.86,
+        "std": 0.0584,
+        "median": 0.8667,
+        "iqr": [
+          0.8167,
+          0.8667
+        ]
+      },
+      "F_final_N": {
+        "mean": 0.772,
+        "std": 0.2304,
+        "median": 0.7471,
+        "iqr": [
+          0.6739,
+          0.8666
+        ]
+      },
+      "F_peak_N": {
+        "mean": 0.9237,
+        "std": 0.1791,
+        "median": 0.8428,
+        "iqr": [
+          0.8118,
+          1.0001
+        ]
+      },
+      "eps_max": {
+        "mean": 0.3317,
+        "std": 0.0698,
+        "median": 0.3403,
+        "iqr": [
+          0.2684,
+          0.3818
+        ]
+      },
+      "roi_drag_mm": {
+        "mean": 2.462,
+        "std": 1.8562,
+        "median": 1.78,
+        "iqr": [
+          0.9825,
+          4.1375
+        ]
+      },
+      "hard_ok": 1.0,
+      "steps": {
+        "mean": 21.6,
+        "std": 1.2649,
+        "median": 22.0,
+        "iqr": [
+          22.0,
+          22.0
+        ]
+      },
+      "step_total_ms": {
+        "mean": 283.275,
+        "std": 28.3066,
+        "median": 287.695,
+        "iqr": [
+          272.0125,
+          296.03
+        ]
+      },
+      "sofa_ms": {
+        "mean": 249.897,
+        "std": 27.0572,
+        "median": 254.105,
+        "iqr": [
+          238.16,
+          262.2675
+        ]
+      },
+      "osqp_ms": {
+        "mean": 0.7263,
+        "std": 0.0183,
+        "median": 0.725,
+        "iqr": [
+          0.7177,
+          0.7398
+        ]
+      },
+      "geom_ms": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "min_clear_mm": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "probe_sofa_ms": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "success_060": 0.3,
+      "success_075": 0.0,
+      "success_085": 0.0
+    },
+    "B2|U_mid|kappa=1.0|delta=30.0|B_fixed": {
+      "n": 10,
+      "V": {
+        "mean": 0.7317,
+        "std": 0.2975,
+        "median": 0.862,
+        "iqr": [
+          0.6599,
+          0.9416
+        ]
+      },
+      "cover": {
+        "mean": 0.84,
+        "std": 0.3239,
+        "median": 1.0,
+        "iqr": [
+          0.95,
+          1.0
+        ]
+      },
+      "F_final_N": {
+        "mean": 1.0391,
+        "std": 0.2564,
+        "median": 1.003,
+        "iqr": [
+          0.8667,
+          1.1637
+        ]
+      },
+      "F_peak_N": {
+        "mean": 1.0391,
+        "std": 0.2564,
+        "median": 1.003,
+        "iqr": [
+          0.8667,
+          1.1637
+        ]
+      },
+      "eps_max": {
+        "mean": 0.5237,
+        "std": 0.0535,
+        "median": 0.5228,
+        "iqr": [
+          0.5,
+          0.5625
+        ]
+      },
+      "roi_drag_mm": {
+        "mean": 2.707,
+        "std": 0.8672,
+        "median": 2.565,
+        "iqr": [
+          2.2625,
+          2.945
+        ]
+      },
+      "hard_ok": 1.0,
+      "steps": {
+        "mean": 5.2,
+        "std": 0.7888,
+        "median": 5.0,
+        "iqr": [
+          5.0,
+          6.0
+        ]
+      },
+      "step_total_ms": {
+        "mean": 52.722,
+        "std": 2.9176,
+        "median": 52.78,
+        "iqr": [
+          49.91,
+          55.165
+        ]
+      },
+      "sofa_ms": {
+        "mean": 50.606,
+        "std": 2.8869,
+        "median": 50.69,
+        "iqr": [
+          47.8325,
+          52.9975
+        ]
+      },
+      "osqp_ms": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "iqr": [
+          0.0,
+          0.0
+        ]
+      },
+      "geom_ms": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "min_clear_mm": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "probe_sofa_ms": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "success_060": 0.8,
+      "success_075": 0.6,
+      "success_085": 0.5
+    },
+    "B2|U_mid|kappa=1.0|delta=30.0|B_serial_fair": {
+      "n": 10,
+      "V": {
+        "mean": 0.8417,
+        "std": 0.1675,
+        "median": 0.9516,
+        "iqr": [
+          0.7142,
+          0.9554
+        ]
+      },
+      "cover": {
+        "mean": 0.9333,
+        "std": 0.1333,
+        "median": 1.0,
+        "iqr": [
+          0.95,
+          1.0
+        ]
+      },
+      "F_final_N": {
+        "mean": 1.0391,
+        "std": 0.2564,
+        "median": 1.003,
+        "iqr": [
+          0.8667,
+          1.1637
+        ]
+      },
+      "F_peak_N": {
+        "mean": 1.0391,
+        "std": 0.2564,
+        "median": 1.003,
+        "iqr": [
+          0.8667,
+          1.1637
+        ]
+      },
+      "eps_max": {
+        "mean": 0.5237,
+        "std": 0.0535,
+        "median": 0.5228,
+        "iqr": [
+          0.5,
+          0.5625
+        ]
+      },
+      "roi_drag_mm": {
+        "mean": 2.707,
+        "std": 0.8672,
+        "median": 2.565,
+        "iqr": [
+          2.2625,
+          2.945
+        ]
+      },
+      "hard_ok": 1.0,
+      "steps": {
+        "mean": 7.5,
+        "std": 1.9579,
+        "median": 7.0,
+        "iqr": [
+          6.25,
+          7.0
+        ]
+      },
+      "step_total_ms": {
+        "mean": 42.44,
+        "std": 5.6027,
+        "median": 44.02,
+        "iqr": [
+          39.9,
+          45.9
+        ]
+      },
+      "sofa_ms": {
+        "mean": 36.4,
+        "std": 8.2502,
+        "median": 39.79,
+        "iqr": [
+          31.81,
+          41.6525
+        ]
+      },
+      "osqp_ms": {
+        "mean": 0.1784,
+        "std": 0.1028,
+        "median": 0.1385,
+        "iqr": [
+          0.1023,
+          0.2275
+        ]
+      },
+      "geom_ms": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "min_clear_mm": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "probe_sofa_ms": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "success_060": 0.9,
+      "success_075": 0.7,
+      "success_085": 0.6
+    },
+    "B2|U_mid|kappa=1.0|delta=30.0|C_adaptive_cbf": {
+      "n": 10,
+      "V": {
+        "mean": 0.8264,
+        "std": 0.2049,
+        "median": 0.9538,
+        "iqr": [
+          0.715,
+          0.961
+        ]
+      },
+      "cover": {
+        "mean": 0.88,
+        "std": 0.215,
+        "median": 1.0,
+        "iqr": [
+          0.85,
+          1.0
+        ]
+      },
+      "F_final_N": {
+        "mean": 1.1357,
+        "std": 0.1951,
+        "median": 1.0558,
+        "iqr": [
+          1.0072,
+          1.295
+        ]
+      },
+      "F_peak_N": {
+        "mean": 1.145,
+        "std": 0.1855,
+        "median": 1.0558,
+        "iqr": [
+          1.0089,
+          1.295
+        ]
+      },
+      "eps_max": {
+        "mean": 0.4905,
+        "std": 0.0687,
+        "median": 0.467,
+        "iqr": [
+          0.4495,
+          0.5621
+        ]
+      },
+      "roi_drag_mm": {
+        "mean": 2.289,
+        "std": 0.4856,
+        "median": 2.11,
+        "iqr": [
+          2.0225,
+          2.505
+        ]
+      },
+      "hard_ok": 1.0,
+      "steps": {
+        "mean": 15.9,
+        "std": 13.884,
+        "median": 7.0,
+        "iqr": [
+          7.0,
+          29.25
+        ]
+      },
+      "step_total_ms": {
+        "mean": 53.506,
+        "std": 9.4533,
+        "median": 57.6,
+        "iqr": [
+          49.4375,
+          59.245
+        ]
+      },
+      "sofa_ms": {
+        "mean": 38.904,
+        "std": 9.8283,
+        "median": 43.215,
+        "iqr": [
+          34.58,
+          45.0425
+        ]
+      },
+      "osqp_ms": {
+        "mean": 0.9594,
+        "std": 0.0673,
+        "median": 0.9395,
+        "iqr": [
+          0.9185,
+          1.0097
+        ]
+      },
+      "geom_ms": {
+        "mean": 13.531,
+        "std": 0.4076,
+        "median": 13.45,
+        "iqr": [
+          13.42,
+          13.8175
+        ]
+      },
+      "min_clear_mm": {
+        "mean": 1.6481,
+        "std": 1.2395,
+        "median": 1.5655,
+        "iqr": [
+          0.5065,
+          2.6378
+        ]
+      },
+      "probe_sofa_ms": {
+        "mean": 81.53,
+        "std": 9.3008,
+        "median": 81.1,
+        "iqr": [
+          75.925,
+          90.1
+        ]
+      },
+      "success_060": 0.0,
+      "success_075": 0.0,
+      "success_085": 0.0
+    },
+    "B2|U_mid|kappa=1.0|delta=30.0|C_adaptive_nocbf": {
+      "n": 10,
+      "V": {
+        "mean": 0.858,
+        "std": 0.1337,
+        "median": 0.928,
+        "iqr": [
+          0.7838,
+          0.9569
+        ]
+      },
+      "cover": {
+        "mean": 0.8933,
+        "std": 0.1412,
+        "median": 0.9667,
+        "iqr": [
+          0.8167,
+          1.0
+        ]
+      },
+      "F_final_N": {
+        "mean": 2.0323,
+        "std": 0.5184,
+        "median": 2.1355,
+        "iqr": [
+          1.5135,
+          2.4381
+        ]
+      },
+      "F_peak_N": {
+        "mean": 2.1797,
+        "std": 0.4043,
+        "median": 2.2635,
+        "iqr": [
+          1.9545,
+          2.4381
+        ]
+      },
+      "eps_max": {
+        "mean": 0.7331,
+        "std": 0.1644,
+        "median": 0.7797,
+        "iqr": [
+          0.5921,
+          0.8656
+        ]
+      },
+      "roi_drag_mm": {
+        "mean": 2.885,
+        "std": 2.5949,
+        "median": 2.005,
+        "iqr": [
+          0.82,
+          4.005
+        ]
+      },
+      "hard_ok": 0.3,
+      "steps": {
+        "mean": 31.3,
+        "std": 8.5512,
+        "median": 35.5,
+        "iqr": [
+          29.5,
+          36.0
+        ]
+      },
+      "step_total_ms": {
+        "mean": 45.146,
+        "std": 11.7484,
+        "median": 47.93,
+        "iqr": [
+          33.445,
+          55.62
+        ]
+      },
+      "sofa_ms": {
+        "mean": 30.897,
+        "std": 11.6896,
+        "median": 33.555,
+        "iqr": [
+          19.255,
+          41.3075
+        ]
+      },
+      "osqp_ms": {
+        "mean": 0.541,
+        "std": 0.0359,
+        "median": 0.541,
+        "iqr": [
+          0.5195,
+          0.5443
+        ]
+      },
+      "geom_ms": {
+        "mean": 13.602,
+        "std": 0.276,
+        "median": 13.64,
+        "iqr": [
+          13.4725,
+          13.805
+        ]
+      },
+      "min_clear_mm": {
+        "mean": 1.5622,
+        "std": 1.1529,
+        "median": 1.5655,
+        "iqr": [
+          0.5065,
+          2.1938
+        ]
+      },
+      "probe_sofa_ms": {
+        "mean": 81.22,
+        "std": 9.7295,
+        "median": 80.75,
+        "iqr": [
+          75.075,
+          89.9
+        ]
+      },
+      "success_060": 0.0,
+      "success_075": 0.0,
+      "success_085": 0.0
+    },
+    "B2|U_mid|kappa=1.0|delta=30.0|C_pareto": {
+      "n": 10,
+      "V": {
+        "mean": 0.7638,
+        "std": 0.1753,
+        "median": 0.8212,
+        "iqr": [
+          0.6954,
+          0.9071
+        ]
+      },
+      "cover": {
+        "mean": 0.8733,
+        "std": 0.1386,
+        "median": 0.9,
+        "iqr": [
+          0.8,
+          1.0
+        ]
+      },
+      "F_final_N": {
+        "mean": 0.971,
+        "std": 0.2727,
+        "median": 0.9642,
+        "iqr": [
+          0.8761,
+          1.0302
+        ]
+      },
+      "F_peak_N": {
+        "mean": 1.0908,
+        "std": 0.1949,
+        "median": 1.0751,
+        "iqr": [
+          0.9897,
+          1.1664
+        ]
+      },
+      "eps_max": {
+        "mean": 0.4372,
+        "std": 0.0728,
+        "median": 0.4125,
+        "iqr": [
+          0.3954,
+          0.4382
+        ]
+      },
+      "roi_drag_mm": {
+        "mean": 2.91,
+        "std": 3.3269,
+        "median": 1.645,
+        "iqr": [
+          1.21,
+          2.26
+        ]
+      },
+      "hard_ok": 1.0,
+      "steps": {
+        "mean": 17.3,
+        "std": 6.5158,
+        "median": 22.0,
+        "iqr": [
+          12.0,
+          22.0
+        ]
+      },
+      "step_total_ms": {
+        "mean": 238.92,
+        "std": 56.6527,
+        "median": 216.32,
+        "iqr": [
+          207.275,
+          256.2325
+        ]
+      },
+      "sofa_ms": {
+        "mean": 209.939,
+        "std": 53.2793,
+        "median": 187.955,
+        "iqr": [
+          180.3825,
+          226.6625
+        ]
+      },
+      "osqp_ms": {
+        "mean": 0.7162,
+        "std": 0.0188,
+        "median": 0.714,
+        "iqr": [
+          0.7092,
+          0.727
+        ]
+      },
+      "geom_ms": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "min_clear_mm": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "probe_sofa_ms": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "success_060": 0.8,
+      "success_075": 0.6,
+      "success_085": 0.5
+    },
+    "B2|U_mid|kappa=1.0|delta=30.0|C_pareto_3d": {
+      "n": 10,
+      "V": {
+        "mean": 0.7369,
+        "std": 0.1657,
+        "median": 0.6937,
+        "iqr": [
+          0.618,
+          0.9079
+        ]
+      },
+      "cover": {
+        "mean": 0.9,
+        "std": 0.1379,
+        "median": 0.9667,
+        "iqr": [
+          0.8667,
+          1.0
+        ]
+      },
+      "F_final_N": {
+        "mean": 0.8421,
+        "std": 0.2165,
+        "median": 0.8453,
+        "iqr": [
+          0.7168,
+          0.9838
+        ]
+      },
+      "F_peak_N": {
+        "mean": 1.0866,
+        "std": 0.2046,
+        "median": 1.048,
+        "iqr": [
+          0.9903,
+          1.222
+        ]
+      },
+      "eps_max": {
+        "mean": 0.4476,
+        "std": 0.0832,
+        "median": 0.4139,
+        "iqr": [
+          0.404,
+          0.4913
+        ]
+      },
+      "roi_drag_mm": {
+        "mean": 3.721,
+        "std": 2.8668,
+        "median": 1.78,
+        "iqr": [
+          1.6,
+          5.9975
+        ]
+      },
+      "hard_ok": 1.0,
+      "steps": {
+        "mean": 17.2,
+        "std": 5.9029,
+        "median": 19.0,
+        "iqr": [
+          15.0,
+          22.0
+        ]
+      },
+      "step_total_ms": {
+        "mean": 257.995,
+        "std": 36.2978,
+        "median": 260.0,
+        "iqr": [
+          231.905,
+          279.99
+        ]
+      },
+      "sofa_ms": {
+        "mean": 226.587,
+        "std": 33.713,
+        "median": 227.76,
+        "iqr": [
+          202.6475,
+          248.6175
+        ]
+      },
+      "osqp_ms": {
+        "mean": 0.716,
+        "std": 0.0298,
+        "median": 0.7115,
+        "iqr": [
+          0.6905,
+          0.731
+        ]
+      },
+      "geom_ms": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "min_clear_mm": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "probe_sofa_ms": {
+        "mean": NaN,
+        "std": NaN,
+        "median": NaN,
+        "iqr": [
+          NaN,
+          NaN
+        ]
+      },
+      "success_060": 0.8,
+      "success_075": 0.4,
+      "success_085": 0.4
+    }
+  },
+  "tests": {
+    "B1|L_low|C_adaptive_cbf_vs_B_fixed": {
+      "n_pairs": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "V": {
+        "n": 10,
+        "p": 0.001953,
+        "statistic": 0.0,
+        "median_diff": 0.5978,
+        "rank_biserial": 1.0
+      },
+      "F_final_N": {
+        "n": 10,
+        "p": 0.037109,
+        "statistic": 7.0,
+        "median_diff": -0.0149,
+        "rank_biserial": -0.7455
+      },
+      "eps_max": {
+        "n": 10,
+        "p": 0.005859,
+        "statistic": 2.0,
+        "median_diff": -0.1491,
+        "rank_biserial": -0.9273
+      },
+      "cover": {
+        "n": 10,
+        "p": 0.03125,
+        "statistic": 0.0,
+        "median_diff": 0.8164,
+        "rank_biserial": 1.0
+      },
+      "step_total_ms": {
+        "n": 10,
+        "p": 0.003906,
+        "statistic": 1.0,
+        "median_diff": 6.345,
+        "rank_biserial": 0.9636
+      }
+    },
+    "B1|L_low|C_adaptive_cbf_vs_B_serial_fair": {
+      "n_pairs": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "V": {
+        "n": 10,
+        "p": 0.003906,
+        "statistic": 1.0,
+        "median_diff": 0.2339,
+        "rank_biserial": 0.9636
+      },
+      "F_final_N": {
+        "n": 10,
+        "p": 0.037109,
+        "statistic": 7.0,
+        "median_diff": -0.0149,
+        "rank_biserial": -0.7455
+      },
+      "eps_max": {
+        "n": 10,
+        "p": 0.005859,
+        "statistic": 2.0,
+        "median_diff": -0.1491,
+        "rank_biserial": -0.9273
+      },
+      "cover": {
+        "n": 10,
+        "p": 0.015625,
+        "statistic": 0.0,
+        "median_diff": 0.102,
+        "rank_biserial": 1.0
+      },
+      "step_total_ms": {
+        "n": 10,
+        "p": 0.048828,
+        "statistic": 8.0,
+        "median_diff": 3.465,
+        "rank_biserial": 0.7091
+      }
+    },
+    "B1|L_low|C_adaptive_cbf_vs_C_pareto": {
+      "n_pairs": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "V": {
+        "n": 10,
+        "p": 0.275391,
+        "statistic": 16.0,
+        "median_diff": 0.0375,
+        "rank_biserial": 0.4182
+      },
+      "F_final_N": {
+        "n": 10,
+        "p": 0.013672,
+        "statistic": 4.0,
+        "median_diff": 0.0251,
+        "rank_biserial": 0.8545
+      },
+      "eps_max": {
+        "n": 10,
+        "p": 0.921875,
+        "statistic": 26.0,
+        "median_diff": 0.0095,
+        "rank_biserial": 0.0545
+      },
+      "cover": {
+        "n": 10,
+        "p": 0.0625,
+        "statistic": 0.0,
+        "median_diff": 0.0306,
+        "rank_biserial": 1.0
+      },
+      "step_total_ms": {
+        "n": 10,
+        "p": 0.001953,
+        "statistic": 0.0,
+        "median_diff": -83.53,
+        "rank_biserial": -1.0
+      }
+    },
+    "B1|L_low|C_adaptive_cbf_vs_C_adaptive_nocbf": {
+      "n_pairs": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "V": {
+        "n": 10,
+        "p": 0.048828,
+        "statistic": 8.0,
+        "median_diff": 0.0118,
+        "rank_biserial": 0.7091
+      },
+      "F_final_N": {
+        "n": 10,
+        "p": 0.130859,
+        "statistic": 12.0,
+        "median_diff": -0.0453,
+        "rank_biserial": -0.5636
+      },
+      "eps_max": {
+        "n": 10,
+        "p": 0.019531,
+        "statistic": 3.0,
+        "median_diff": -0.0279,
+        "rank_biserial": -0.8148
+      },
+      "cover": {
+        "n": 10,
+        "p": 1.0,
+        "median_diff": 0.0,
+        "rank_biserial": 0.0
+      },
+      "step_total_ms": {
+        "n": 10,
+        "p": 0.019531,
+        "statistic": 5.0,
+        "median_diff": -2.77,
+        "rank_biserial": -0.8182
+      }
+    },
+    "B1|U_left|C_adaptive_cbf_vs_B_fixed": {
+      "n_pairs": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "V": {
+        "n": 10,
+        "p": 0.013672,
+        "statistic": 4.0,
+        "median_diff": 0.0901,
+        "rank_biserial": 0.8545
+      },
+      "F_final_N": {
+        "n": 10,
+        "p": 0.001953,
+        "statistic": 0.0,
+        "median_diff": -0.0094,
+        "rank_biserial": -1.0
+      },
+      "eps_max": {
+        "n": 10,
+        "p": 0.001953,
+        "statistic": 0.0,
+        "median_diff": -0.0151,
+        "rank_biserial": -1.0
+      },
+      "cover": {
+        "n": 10,
+        "p": 1.0,
+        "statistic": 0.0,
+        "median_diff": 0.0,
+        "rank_biserial": 1.0
+      },
+      "step_total_ms": {
+        "n": 10,
+        "p": 0.001953,
+        "statistic": 0.0,
+        "median_diff": 9.175,
+        "rank_biserial": 1.0
+      }
+    },
+    "B1|U_left|C_adaptive_cbf_vs_B_serial_fair": {
+      "n_pairs": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "V": {
+        "n": 10,
+        "p": 0.431641,
+        "statistic": 19.0,
+        "median_diff": -0.0045,
+        "rank_biserial": -0.3091
+      },
+      "F_final_N": {
+        "n": 10,
+        "p": 0.001953,
+        "statistic": 0.0,
+        "median_diff": -0.0094,
+        "rank_biserial": -1.0
+      },
+      "eps_max": {
+        "n": 10,
+        "p": 0.001953,
+        "statistic": 0.0,
+        "median_diff": -0.0151,
+        "rank_biserial": -1.0
+      },
+      "cover": {
+        "n": 10,
+        "p": 1.0,
+        "median_diff": 0.0,
+        "rank_biserial": 0.0
+      },
+      "step_total_ms": {
+        "n": 10,
+        "p": 0.001953,
+        "statistic": 0.0,
+        "median_diff": 7.79,
+        "rank_biserial": 1.0
+      }
+    },
+    "B1|U_left|C_adaptive_cbf_vs_C_pareto": {
+      "n_pairs": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "V": {
+        "n": 10,
+        "p": 0.921875,
+        "statistic": 26.0,
+        "median_diff": 0.0011,
+        "rank_biserial": -0.0545
+      },
+      "F_final_N": {
+        "n": 10,
+        "p": 0.431641,
+        "statistic": 19.0,
+        "median_diff": 0.0054,
+        "rank_biserial": 0.3091
+      },
+      "eps_max": {
+        "n": 10,
+        "p": 0.037109,
+        "statistic": 7.0,
+        "median_diff": 0.017,
+        "rank_biserial": 0.7455
+      },
+      "cover": {
+        "n": 10,
+        "p": 0.25,
+        "statistic": 0.0,
+        "median_diff": 0.0,
+        "rank_biserial": 1.0
+      },
+      "step_total_ms": {
+        "n": 10,
+        "p": 0.001953,
+        "statistic": 0.0,
+        "median_diff": -58.305,
+        "rank_biserial": -1.0
+      }
+    },
+    "B1|U_left|C_adaptive_cbf_vs_C_adaptive_nocbf": {
+      "n_pairs": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "V": {
+        "n": 10,
+        "p": 0.845703,
+        "statistic": 25.0,
+        "median_diff": -0.0002,
+        "rank_biserial": -0.0909
+      },
+      "F_final_N": {
+        "n": 10,
+        "p": 0.001953,
+        "statistic": 0.0,
+        "median_diff": -0.0986,
+        "rank_biserial": -1.0
+      },
+      "eps_max": {
+        "n": 10,
+        "p": 0.001953,
+        "statistic": 0.0,
+        "median_diff": -0.1905,
+        "rank_biserial": -1.0
+      },
+      "cover": {
+        "n": 10,
+        "p": 1.0,
+        "statistic": 0.0,
+        "median_diff": 0.0,
+        "rank_biserial": 1.0
+      },
+      "step_total_ms": {
+        "n": 10,
+        "p": 0.005859,
+        "statistic": 2.0,
+        "median_diff": -10.68,
+        "rank_biserial": -0.9273
+      }
+    },
+    "B1|U_mid|C_adaptive_cbf_vs_B_fixed": {
+      "n_pairs": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "V": {
+        "n": 10,
+        "p": 0.003906,
+        "statistic": 1.0,
+        "median_diff": 0.0812,
+        "rank_biserial": 0.9636
+      },
+      "F_final_N": {
+        "n": 10,
+        "p": 0.001953,
+        "statistic": 0.0,
+        "median_diff": -0.017,
+        "rank_biserial": -1.0
+      },
+      "eps_max": {
+        "n": 10,
+        "p": 0.105469,
+        "statistic": 11.0,
+        "median_diff": -0.0081,
+        "rank_biserial": -0.6
+      },
+      "cover": {
+        "n": 10,
+        "p": 1.0,
+        "median_diff": 0.0,
+        "rank_biserial": 0.0
+      },
+      "step_total_ms": {
+        "n": 10,
+        "p": 0.001953,
+        "statistic": 0.0,
+        "median_diff": 22.45,
+        "rank_biserial": 1.0
+      }
+    },
+    "B1|U_mid|C_adaptive_cbf_vs_B_serial_fair": {
+      "n_pairs": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "V": {
+        "n": 10,
+        "p": 0.064453,
+        "statistic": 9.0,
+        "median_diff": -0.0044,
+        "rank_biserial": -0.6727
+      },
+      "F_final_N": {
+        "n": 10,
+        "p": 0.001953,
+        "statistic": 0.0,
+        "median_diff": -0.017,
+        "rank_biserial": -1.0
+      },
+      "eps_max": {
+        "n": 10,
+        "p": 0.105469,
+        "statistic": 11.0,
+        "median_diff": -0.0081,
+        "rank_biserial": -0.6
+      },
+      "cover": {
+        "n": 10,
+        "p": 1.0,
+        "median_diff": 0.0,
+        "rank_biserial": 0.0
+      },
+      "step_total_ms": {
+        "n": 10,
+        "p": 0.001953,
+        "statistic": 0.0,
+        "median_diff": 22.34,
+        "rank_biserial": 1.0
+      }
+    },
+    "B1|U_mid|C_adaptive_cbf_vs_C_pareto": {
+      "n_pairs": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "V": {
+        "n": 10,
+        "p": 0.556641,
+        "statistic": 21.0,
+        "median_diff": 0.0062,
+        "rank_biserial": 0.2364
+      },
+      "F_final_N": {
+        "n": 10,
+        "p": 0.275391,
+        "statistic": 16.0,
+        "median_diff": 0.0086,
+        "rank_biserial": 0.4182
+      },
+      "eps_max": {
+        "n": 10,
+        "p": 0.005859,
+        "statistic": 2.0,
+        "median_diff": 0.0121,
+        "rank_biserial": 0.9273
+      },
+      "cover": {
+        "n": 10,
+        "p": 1.0,
+        "statistic": 0.0,
+        "median_diff": 0.0,
+        "rank_biserial": 1.0
+      },
+      "step_total_ms": {
+        "n": 10,
+        "p": 0.001953,
+        "statistic": 0.0,
+        "median_diff": -45.105,
+        "rank_biserial": -1.0
+      }
+    },
+    "B1|U_mid|C_adaptive_cbf_vs_C_adaptive_nocbf": {
+      "n_pairs": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "V": {
+        "n": 10,
+        "p": 0.220703,
+        "statistic": 15.0,
+        "median_diff": -0.0057,
+        "rank_biserial": -0.4545
+      },
+      "F_final_N": {
+        "n": 10,
+        "p": 0.003906,
+        "statistic": 1.0,
+        "median_diff": -0.1845,
+        "rank_biserial": -0.9636
+      },
+      "eps_max": {
+        "n": 10,
+        "p": 0.001953,
+        "statistic": 0.0,
+        "median_diff": -0.1861,
+        "rank_biserial": -1.0
+      },
+      "cover": {
+        "n": 10,
+        "p": 1.0,
+        "statistic": 0.0,
+        "median_diff": 0.0,
+        "rank_biserial": 1.0
+      },
+      "step_total_ms": {
+        "n": 10,
+        "p": 0.130859,
+        "statistic": 12.0,
+        "median_diff": -2.095,
+        "rank_biserial": -0.5636
+      }
+    },
+    "B1|U_right|C_adaptive_cbf_vs_B_fixed": {
+      "n_pairs": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "V": {
+        "n": 10,
+        "p": 0.001953,
+        "statistic": 0.0,
+        "median_diff": 0.0394,
+        "rank_biserial": 1.0
+      },
+      "F_final_N": {
+        "n": 10,
+        "p": 0.078125,
+        "statistic": 10.0,
+        "median_diff": -0.021,
+        "rank_biserial": -0.6364
+      },
+      "eps_max": {
+        "n": 10,
+        "p": 0.416016,
+        "statistic": 19.0,
+        "median_diff": -0.0149,
+        "rank_biserial": -0.3091
+      },
+      "cover": {
+        "n": 10,
+        "p": 1.0,
+        "median_diff": 0.0,
+        "rank_biserial": 0.0
+      },
+      "step_total_ms": {
+        "n": 10,
+        "p": 0.001953,
+        "statistic": 0.0,
+        "median_diff": 21.995,
+        "rank_biserial": 1.0
+      }
+    },
+    "B1|U_right|C_adaptive_cbf_vs_B_serial_fair": {
+      "n_pairs": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "V": {
+        "n": 10,
+        "p": 0.001953,
+        "statistic": 0.0,
+        "median_diff": -0.0105,
+        "rank_biserial": -1.0
+      },
+      "F_final_N": {
+        "n": 10,
+        "p": 0.078125,
+        "statistic": 10.0,
+        "median_diff": -0.021,
+        "rank_biserial": -0.6364
+      },
+      "eps_max": {
+        "n": 10,
+        "p": 0.416016,
+        "statistic": 19.0,
+        "median_diff": -0.0149,
+        "rank_biserial": -0.3091
+      },
+      "cover": {
+        "n": 10,
+        "p": 1.0,
+        "median_diff": 0.0,
+        "rank_biserial": 0.0
+      },
+      "step_total_ms": {
+        "n": 10,
+        "p": 0.001953,
+        "statistic": 0.0,
+        "median_diff": 21.385,
+        "rank_biserial": 1.0
+      }
+    },
+    "B1|U_right|C_adaptive_cbf_vs_C_pareto": {
+      "n_pairs": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "V": {
+        "n": 10,
+        "p": 0.556641,
+        "statistic": 21.0,
+        "median_diff": 0.008,
+        "rank_biserial": 0.2364
+      },
+      "F_final_N": {
+        "n": 10,
+        "p": 0.625,
+        "statistic": 22.0,
+        "median_diff": 0.0007,
+        "rank_biserial": -0.2
+      },
+      "eps_max": {
+        "n": 10,
+        "p": 0.365234,
+        "statistic": 18.0,
+        "median_diff": 0.0107,
+        "rank_biserial": 0.3455
+      },
+      "cover": {
+        "n": 10,
+        "p": 0.5,
+        "statistic": 0.0,
+        "median_diff": 0.0,
+        "rank_biserial": 1.0
+      },
+      "step_total_ms": {
+        "n": 10,
+        "p": 0.003906,
+        "statistic": 1.0,
+        "median_diff": -107.48,
+        "rank_biserial": -0.9636
+      }
+    },
+    "B1|U_right|C_adaptive_cbf_vs_C_adaptive_nocbf": {
+      "n_pairs": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "V": {
+        "n": 10,
+        "p": 0.083984,
+        "statistic": 10.0,
+        "median_diff": 0.0567,
+        "rank_biserial": 0.6364
+      },
+      "F_final_N": {
+        "n": 10,
+        "p": 0.001953,
+        "statistic": 0.0,
+        "median_diff": -0.2392,
+        "rank_biserial": -1.0
+      },
+      "eps_max": {
+        "n": 10,
+        "p": 0.001953,
+        "statistic": 0.0,
+        "median_diff": -0.3104,
+        "rank_biserial": -1.0
+      },
+      "cover": {
+        "n": 10,
+        "p": 0.0625,
+        "statistic": 0.0,
+        "median_diff": 0.0715,
+        "rank_biserial": 1.0
+      },
+      "step_total_ms": {
+        "n": 10,
+        "p": 0.845703,
+        "statistic": 25.0,
+        "median_diff": -1.02,
+        "rank_biserial": 0.0909
+      }
+    },
+    "B2|L_low|C_adaptive_cbf_vs_B_fixed": {
+      "n_pairs": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "V": {
+        "n": 10,
+        "p": 0.001953,
+        "statistic": 0.0,
+        "median_diff": 0.483,
+        "rank_biserial": 1.0
+      },
+      "F_final_N": {
+        "n": 10,
+        "p": 0.027344,
+        "statistic": 6.0,
+        "median_diff": -0.1783,
+        "rank_biserial": -0.7818
+      },
+      "eps_max": {
+        "n": 10,
+        "p": 0.001953,
+        "statistic": 0.0,
+        "median_diff": -0.0726,
+        "rank_biserial": -1.0
+      },
+      "cover": {
+        "n": 10,
+        "p": 0.007812,
+        "statistic": 0.0,
+        "median_diff": 0.2,
+        "rank_biserial": 1.0
+      },
+      "step_total_ms": {
+        "n": 10,
+        "p": 0.003906,
+        "statistic": 1.0,
+        "median_diff": -14.035,
+        "rank_biserial": -0.9636
+      }
+    },
+    "B2|L_low|C_adaptive_cbf_vs_B_serial_fair": {
+      "n_pairs": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "V": {
+        "n": 10,
+        "p": 0.556641,
+        "statistic": 21.0,
+        "median_diff": 0.0184,
+        "rank_biserial": 0.2364
+      },
+      "F_final_N": {
+        "n": 10,
+        "p": 0.027344,
+        "statistic": 6.0,
+        "median_diff": -0.1783,
+        "rank_biserial": -0.7818
+      },
+      "eps_max": {
+        "n": 10,
+        "p": 0.001953,
+        "statistic": 0.0,
+        "median_diff": -0.0726,
+        "rank_biserial": -1.0
+      },
+      "cover": {
+        "n": 10,
+        "p": 1.0,
+        "statistic": 0.0,
+        "median_diff": 0.0,
+        "rank_biserial": 1.0
+      },
+      "step_total_ms": {
+        "n": 10,
+        "p": 0.921875,
+        "statistic": 26.0,
+        "median_diff": -2.5,
+        "rank_biserial": -0.0545
+      }
+    },
+    "B2|L_low|C_adaptive_cbf_vs_C_pareto": {
+      "n_pairs": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "V": {
+        "n": 10,
+        "p": 0.001953,
+        "statistic": 0.0,
+        "median_diff": 0.0887,
+        "rank_biserial": 1.0
+      },
+      "F_final_N": {
+        "n": 10,
+        "p": 0.921875,
+        "statistic": 26.0,
+        "median_diff": -0.0234,
+        "rank_biserial": -0.0545
+      },
+      "eps_max": {
+        "n": 10,
+        "p": 0.005859,
+        "statistic": 2.0,
+        "median_diff": 0.0961,
+        "rank_biserial": 0.9273
+      },
+      "cover": {
+        "n": 10,
+        "p": 0.007812,
+        "statistic": 0.0,
+        "median_diff": 0.1333,
+        "rank_biserial": 1.0
+      },
+      "step_total_ms": {
+        "n": 10,
+        "p": 0.001953,
+        "statistic": 0.0,
+        "median_diff": -209.145,
+        "rank_biserial": -1.0
+      }
+    },
+    "B2|L_low|C_adaptive_cbf_vs_C_adaptive_nocbf": {
+      "n_pairs": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "V": {
+        "n": 10,
+        "p": 0.009766,
+        "statistic": 3.0,
+        "median_diff": -0.0293,
+        "rank_biserial": -0.8909
+      },
+      "F_final_N": {
+        "n": 10,
+        "p": 0.009766,
+        "statistic": 3.0,
+        "median_diff": -0.4584,
+        "rank_biserial": -0.8909
+      },
+      "eps_max": {
+        "n": 10,
+        "p": 0.322266,
+        "statistic": 17.0,
+        "median_diff": -0.0242,
+        "rank_biserial": -0.3818
+      },
+      "cover": {
+        "n": 10,
+        "p": 0.25,
+        "statistic": 0.0,
+        "median_diff": 0.0,
+        "rank_biserial": 1.0
+      },
+      "step_total_ms": {
+        "n": 10,
+        "p": 0.048828,
+        "statistic": 8.0,
+        "median_diff": -5.195,
+        "rank_biserial": -0.7091
+      }
+    },
+    "B2|U_mid|C_adaptive_cbf_vs_B_fixed": {
+      "n_pairs": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "V": {
+        "n": 10,
+        "p": 0.013672,
+        "statistic": 4.0,
+        "median_diff": 0.0599,
+        "rank_biserial": 0.8545
+      },
+      "F_final_N": {
+        "n": 10,
+        "p": 0.037109,
+        "statistic": 7.0,
+        "median_diff": 0.0999,
+        "rank_biserial": 0.7455
+      },
+      "eps_max": {
+        "n": 10,
+        "p": 0.048828,
+        "statistic": 8.0,
+        "median_diff": -0.043,
+        "rank_biserial": -0.7091
+      },
+      "cover": {
+        "n": 10,
+        "p": 0.5,
+        "statistic": 1.0,
+        "median_diff": 0.0,
+        "rank_biserial": 0.4074
+      },
+      "step_total_ms": {
+        "n": 10,
+        "p": 1.0,
+        "statistic": 27.0,
+        "median_diff": 6.655,
+        "rank_biserial": 0.0182
+      }
+    },
+    "B2|U_mid|C_adaptive_cbf_vs_B_serial_fair": {
+      "n_pairs": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "V": {
+        "n": 10,
+        "p": 0.431641,
+        "statistic": 19.0,
+        "median_diff": -0.0042,
+        "rank_biserial": -0.3091
+      },
+      "F_final_N": {
+        "n": 10,
+        "p": 0.037109,
+        "statistic": 7.0,
+        "median_diff": 0.0999,
+        "rank_biserial": 0.7455
+      },
+      "eps_max": {
+        "n": 10,
+        "p": 0.048828,
+        "statistic": 8.0,
+        "median_diff": -0.043,
+        "rank_biserial": -0.7091
+      },
+      "cover": {
+        "n": 10,
+        "p": 0.25,
+        "statistic": 0.0,
+        "median_diff": 0.0,
+        "rank_biserial": -1.0
+      },
+      "step_total_ms": {
+        "n": 10,
+        "p": 0.003906,
+        "statistic": 1.0,
+        "median_diff": 12.445,
+        "rank_biserial": 0.9636
+      }
+    },
+    "B2|U_mid|C_adaptive_cbf_vs_C_pareto": {
+      "n_pairs": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "V": {
+        "n": 10,
+        "p": 0.083984,
+        "statistic": 10.0,
+        "median_diff": 0.0702,
+        "rank_biserial": 0.6364
+      },
+      "F_final_N": {
+        "n": 10,
+        "p": 0.064453,
+        "statistic": 9.0,
+        "median_diff": 0.1227,
+        "rank_biserial": 0.6727
+      },
+      "eps_max": {
+        "n": 10,
+        "p": 0.009766,
+        "statistic": 3.0,
+        "median_diff": 0.0411,
+        "rank_biserial": 0.8909
+      },
+      "cover": {
+        "n": 10,
+        "p": 0.875,
+        "statistic": 4.0,
+        "median_diff": 0.0,
+        "rank_biserial": 0.4118
+      },
+      "step_total_ms": {
+        "n": 10,
+        "p": 0.001953,
+        "statistic": 0.0,
+        "median_diff": -169.28,
+        "rank_biserial": -1.0
+      }
+    },
+    "B2|U_mid|C_adaptive_cbf_vs_C_adaptive_nocbf": {
+      "n_pairs": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "V": {
+        "n": 10,
+        "p": 0.431641,
+        "statistic": 19.0,
+        "median_diff": -0.0076,
+        "rank_biserial": -0.3091
+      },
+      "F_final_N": {
+        "n": 10,
+        "p": 0.001953,
+        "statistic": 0.0,
+        "median_diff": -1.0046,
+        "rank_biserial": -1.0
+      },
+      "eps_max": {
+        "n": 10,
+        "p": 0.001953,
+        "statistic": 0.0,
+        "median_diff": -0.2996,
+        "rank_biserial": -1.0
+      },
+      "cover": {
+        "n": 10,
+        "p": 0.8125,
+        "statistic": 6.0,
+        "median_diff": 0.0,
+        "rank_biserial": 0.05
+      },
+      "step_total_ms": {
+        "n": 10,
+        "p": 0.001953,
+        "statistic": 0.0,
+        "median_diff": 5.43,
+        "rank_biserial": 1.0
+      }
+    }
+  },
+  "wall_minutes": 3.53
+}

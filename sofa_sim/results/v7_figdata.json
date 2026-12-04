@@ -1,0 +1,9 @@
+{
+  "generated": "2026-12-04 16:25:08",
+  "figure": "/home/endow/projects/Multi-agent/sofa_sim/figures/fig_v7_adaptive_vs_fd.png",
+  "md": "/home/endow/projects/Multi-agent/sofa_sim/results/V7_REPORT.md",
+  "html": "/home/endow/projects/Multi-agent/sofa_sim/results/V7_REPORT.html",
+  "n_groups": 36,
+  "n_tests": 24,
+  "manifest": "/home/endow/projects/Multi-agent/sofa_sim/animations/v7_animations_manifest.json"
+}

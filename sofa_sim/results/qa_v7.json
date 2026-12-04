@@ -1,0 +1,453 @@
+{
+  "checks": [
+    {
+      "ok": true,
+      "msg": "v7_adaptive_compare rows == 120",
+      "detail": 120
+    },
+    {
+      "ok": true,
+      "msg": "v7 keys unique",
+      "detail": 120
+    },
+    {
+      "ok": true,
+      "msg": "no errored v7 trials",
+      "detail": 0
+    },
+    {
+      "ok": true,
+      "msg": "v7 split B1=80 / B2=40",
+      "detail": {
+        "B1": 80,
+        "B2": 40
+      }
+    },
+    {
+      "ok": true,
+      "msg": "CBF/nocbf = 60/60",
+      "detail": {
+        "C_adaptive_cbf": 60,
+        "C_adaptive_nocbf": 60
+      }
+    },
+    {
+      "ok": true,
+      "msg": "v7 numeric fields finite",
+      "detail": []
+    },
+    {
+      "ok": true,
+      "msg": "v7 timing components add up (<=0.5 ms)",
+      "detail": 0
+    },
+    {
+      "ok": true,
+      "msg": "summary 36 groups",
+      "detail": 36
+    },
+    {
+      "ok": true,
+      "msg": "summary 24 Wilcoxon tests",
+      "detail": 24
+    },
+    {
+      "ok": true,
+      "msg": "B2 exposure-hold gate PASS",
+      "detail": {
+        "L_low": {
+          "cover_ge_0.82": true,
+          "V_ge_0.56": true,
+          "F_lt_serial": true,
+          "hard_ge_0.90": true,
+          "step_le_65ms": true,
+          "pass": true
+        },
+        "U_mid": {
+          "cover_ge_0.88": true,
+          "V_ge_0.72": true,
+          "hard_ge_0.90": true,
+          "step_le_65ms": true,
+          "pass": true
+        }
+      }
+    },
+    {
+      "ok": true,
+      "msg": "B1 CBF hard >= no-CBF",
+      "detail": [
+        1.0,
+        0.5750000000000001
+      ]
+    },
+    {
+      "ok": true,
+      "msg": "B2 CBF hard >= no-CBF",
+      "detail": [
+        1.0,
+        0.5
+      ]
+    },
+    {
+      "ok": true,
+      "msg": "fig_v7_adaptive_vs_fd.png exists / 300 DPI",
+      "detail": {
+        "dpi": [
+          299.9994,
+          299.9994
+        ]
+      }
+    },
+    {
+      "ok": true,
+      "msg": "fig_v7_b2_gallery.png exists / 300 DPI",
+      "detail": {
+        "dpi": [
+          299.9994,
+          299.9994
+        ]
+      }
+    },
+    {
+      "ok": true,
+      "msg": "fig_v7_realtime_pareto.png exists / 300 DPI",
+      "detail": {
+        "dpi": [
+          299.9994,
+          299.9994
+        ]
+      }
+    },
+    {
+      "ok": true,
+      "msg": "fig_v7_cbf_safety_margin.png exists / 300 DPI",
+      "detail": {
+        "dpi": [
+          299.9994,
+          299.9994
+        ]
+      }
+    },
+    {
+      "ok": true,
+      "msg": "fig_gb_methods_compare.png exists / 300 DPI",
+      "detail": {
+        "dpi": [
+          299.9994,
+          299.9994
+        ]
+      }
+    },
+    {
+      "ok": true,
+      "msg": "global legend contains required labels",
+      "detail": [
+        "B_fixed",
+        "B_serial_fair",
+        "C_pareto",
+        "C_pareto_3d",
+        "C_adaptive_cbf",
+        "C_adaptive_nocbf"
+      ]
+    },
+    {
+      "ok": true,
+      "msg": "3 animation entries",
+      "detail": 3
+    },
+    {
+      "ok": true,
+      "msg": "v7_anim1_gb_fixed_vs_adaptive_L_low.mp4 non-empty",
+      "detail": 1526566
+    },
+    {
+      "ok": true,
+      "msg": "v7_anim1_gb_fixed_vs_adaptive_L_low.gif non-empty",
+      "detail": 4491869
+    },
+    {
+      "ok": true,
+      "msg": "preview_v7_anim1.png non-empty",
+      "detail": 170599
+    },
+    {
+      "ok": true,
+      "msg": "preview_v7_anim1.png 1920x400",
+      "detail": [
+        1920,
+        400
+      ]
+    },
+    {
+      "ok": true,
+      "msg": "preview_v7_anim1.png not blank",
+      "detail": 27.475354934126006
+    },
+    {
+      "ok": true,
+      "msg": "v7_anim1_gb_fixed_vs_adaptive_L_low.mp4 compatible profile/level",
+      "detail": {
+        "codec_name": "h264",
+        "profile": "Constrained Baseline",
+        "width": 1920,
+        "height": 1080,
+        "pix_fmt": "yuv420p",
+        "level": 40,
+        "r_frame_rate": "12/1",
+        "nb_frames": "84"
+      }
+    },
+    {
+      "ok": true,
+      "msg": "v7_anim1_gb_fixed_vs_adaptive_L_low.mp4 ffmpeg -v error clean",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "msg": "v7_anim1_gb_fixed_vs_adaptive_L_low.gif is 1920x1080/84f",
+      "detail": [
+        [
+          1920,
+          1080
+        ],
+        84
+      ]
+    },
+    {
+      "ok": true,
+      "msg": "v7_anim2_gb_serial_vs_adaptive_L_low.mp4 non-empty",
+      "detail": 1714224
+    },
+    {
+      "ok": true,
+      "msg": "v7_anim2_gb_serial_vs_adaptive_L_low.gif non-empty",
+      "detail": 5856167
+    },
+    {
+      "ok": true,
+      "msg": "preview_v7_anim2.png non-empty",
+      "detail": 187148
+    },
+    {
+      "ok": true,
+      "msg": "preview_v7_anim2.png 1920x400",
+      "detail": [
+        1920,
+        400
+      ]
+    },
+    {
+      "ok": true,
+      "msg": "preview_v7_anim2.png not blank",
+      "detail": 27.134151639990275
+    },
+    {
+      "ok": true,
+      "msg": "v7_anim2_gb_serial_vs_adaptive_L_low.mp4 compatible profile/level",
+      "detail": {
+        "codec_name": "h264",
+        "profile": "Constrained Baseline",
+        "width": 1920,
+        "height": 1080,
+        "pix_fmt": "yuv420p",
+        "level": 40,
+        "r_frame_rate": "12/1",
+        "nb_frames": "84"
+      }
+    },
+    {
+      "ok": true,
+      "msg": "v7_anim2_gb_serial_vs_adaptive_L_low.mp4 ffmpeg -v error clean",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "msg": "v7_anim2_gb_serial_vs_adaptive_L_low.gif is 1920x1080/84f",
+      "detail": [
+        [
+          1920,
+          1080
+        ],
+        84
+      ]
+    },
+    {
+      "ok": true,
+      "msg": "v7_anim3_gb_kappa0_vs_kappa1.mp4 non-empty",
+      "detail": 1485421
+    },
+    {
+      "ok": true,
+      "msg": "v7_anim3_gb_kappa0_vs_kappa1.gif non-empty",
+      "detail": 3801289
+    },
+    {
+      "ok": true,
+      "msg": "preview_v7_anim3.png non-empty",
+      "detail": 154125
+    },
+    {
+      "ok": true,
+      "msg": "preview_v7_anim3.png 1920x400",
+      "detail": [
+        1920,
+        400
+      ]
+    },
+    {
+      "ok": true,
+      "msg": "preview_v7_anim3.png not blank",
+      "detail": 28.548164876196555
+    },
+    {
+      "ok": true,
+      "msg": "v7_anim3_gb_kappa0_vs_kappa1.mp4 compatible profile/level",
+      "detail": {
+        "codec_name": "h264",
+        "profile": "Constrained Baseline",
+        "width": 1920,
+        "height": 1080,
+        "pix_fmt": "yuv420p",
+        "level": 40,
+        "r_frame_rate": "12/1",
+        "nb_frames": "84"
+      }
+    },
+    {
+      "ok": true,
+      "msg": "v7_anim3_gb_kappa0_vs_kappa1.mp4 ffmpeg -v error clean",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "msg": "v7_anim3_gb_kappa0_vs_kappa1.gif is 1920x1080/84f",
+      "detail": [
+        [
+          1920,
+          1080
+        ],
+        84
+      ]
+    },
+    {
+      "ok": true,
+      "msg": "anim1_V CBF V(t) smooth monotonic + hold",
+      "detail": {
+        "mono": 1.0,
+        "maxdrop": 0.0,
+        "tail": 0.0
+      }
+    },
+    {
+      "ok": true,
+      "msg": "anim2_V CBF V(t) smooth monotonic + hold",
+      "detail": {
+        "mono": 1.0,
+        "maxdrop": 0.0,
+        "tail": 0.0
+      }
+    },
+    {
+      "ok": true,
+      "msg": "TRO_report_v7.md substantial",
+      "detail": 53976
+    },
+    {
+      "ok": true,
+      "msg": "TRO_report_v7.docx substantial",
+      "detail": 4160038
+    },
+    {
+      "ok": true,
+      "msg": "TRO_report_v7.html self-contained with >=9 images",
+      "detail": [
+        6296554,
+        9
+      ]
+    },
+    {
+      "ok": true,
+      "msg": "TRO report has 55 references",
+      "detail": 55
+    },
+    {
+      "ok": true,
+      "msg": "no banned word '曝光'",
+      "detail": "曝光"
+    },
+    {
+      "ok": true,
+      "msg": "no banned word 'TODO'",
+      "detail": "TODO"
+    },
+    {
+      "ok": true,
+      "msg": "no banned word 'FIXME'",
+      "detail": "FIXME"
+    },
+    {
+      "ok": true,
+      "msg": "no banned word 'nan%'",
+      "detail": "nan%"
+    },
+    {
+      "ok": true,
+      "msg": "TRO report tables column-consistent",
+      "detail": []
+    },
+    {
+      "ok": true,
+      "msg": "TRO report images exist",
+      "detail": []
+    },
+    {
+      "ok": true,
+      "msg": "TRO report contains refreshed CBF V values",
+      "detail": [
+        0.881675,
+        0.74655
+      ]
+    },
+    {
+      "ok": true,
+      "msg": "sofa_sim/V7_REPORT.md exists",
+      "detail": null
+    },
+    {
+      "ok": true,
+      "msg": "V7_REPORT.md tables column-consistent",
+      "detail": []
+    },
+    {
+      "ok": true,
+      "msg": "v6.2 originals untouched (git diff empty)",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "msg": "B1 regression QA still PASS",
+      "detail": [
+        "[OK] no git-visible change outside sofa_sim/",
+        "",
+        "QA: 31/31 passed; overall PASS"
+      ]
+    },
+    {
+      "ok": true,
+      "msg": "B2 regression QA still PASS",
+      "detail": [
+        "[OK] no git-visible change outside sofa_sim/",
+        "",
+        "QA: 33/33 passed; overall PASS"
+      ]
+    },
+    {
+      "ok": true,
+      "msg": "no unauthorised outside changes",
+      "detail": []
+    }
+  ],
+  "pass": true,
+  "n_checks": 62,
+  "n_failed": 0
+}

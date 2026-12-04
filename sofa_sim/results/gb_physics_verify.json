@@ -1,6 +1,6 @@
 {
   "phase": "A",
-  "started": "2026-12-03 15:18:08",
+  "started": "2026-12-03 16:48:18",
   "mesh": {
     "n_nodes": 180,
     "n_tets": 540,
@@ -27,8 +27,8 @@
   },
   "speed": {
     "steps": 100,
-    "seconds": 0.2257,
-    "hz": 443.1
+    "seconds": 0.2264,
+    "hz": 441.7
   },
   "rest_occlusion_pass": true,
   "speed_pass": true,
@@ -157,7 +157,7 @@
       "eps_max": 0.4062,
       "roi_drag_mm": 1.558,
       "roll_deg": -6.82,
-      "file_size": 51735
+      "file_size": 52465
     },
     "overretract": {
       "path": "/home/endow/projects/Multi-agent/sofa_sim/figures/fig_gb_view_overretract.png",
@@ -174,10 +174,10 @@
       "eps_max": 0.4264,
       "roi_drag_mm": 5.834,
       "roll_deg": -30.39,
-      "file_size": 45662
+      "file_size": 45756
     }
   },
   "renders_pass": true,
   "pass": true,
-  "finished": "2026-12-03 15:18:15"
+  "finished": "2026-12-03 16:48:25"
 }

@@ -1,0 +1,39 @@
+{
+  "generated": "2026-12-04 16:41:29",
+  "paths": {
+    "md": "/home/endow/projects/Multi-agent/report/TRO_report_v7.md",
+    "html": "/home/endow/projects/Multi-agent/report/TRO_report_v7.html",
+    "docx": "/home/endow/projects/Multi-agent/report/TRO_report_v7.docx"
+  },
+  "b1": {
+    "cbf": {
+      "V": 0.881675,
+      "ms": 41.7615,
+      "hard": 1.0
+    },
+    "fd": {
+      "V": 0.87505,
+      "ms": 113.4075
+    }
+  },
+  "b2": {
+    "cbf": {
+      "V": 0.74655,
+      "ms": 47.4695,
+      "hard": 1.0
+    },
+    "fd": {
+      "V": 0.6666000000000001,
+      "ms": 237.4965
+    }
+  },
+  "gate_pass": true,
+  "n_v7_trials": 120,
+  "n_b1": 300,
+  "n_b2": 160,
+  "figures": {
+    "main": "/home/endow/projects/Multi-agent/sofa_sim/figures/fig_v7_adaptive_vs_fd.png",
+    "b2": "/home/endow/projects/Multi-agent/sofa_sim/figures/fig_gb_methods_compare.png"
+  },
+  "animation_series": true
+}

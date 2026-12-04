@@ -12,7 +12,7 @@ Anatomy
 * Calot triangle: a pale-yellow cystic duct chain and a bright-red cystic
   artery chain (15 mechanical nodes each, 30 CVS ROI points), both deformable
   and anchored to the hilum.
-* Bidirectional fascia: a SOFA ``StiffSpringForceField`` couples gallbladder
+* Bidirectional fascia: a SOFA ``SpringForceField`` couples gallbladder
   bottom nodes to Calot-chain nodes under the *same* EulerImplicitSolver /
   CGLinearSolver parent.  There is no one-way 0.85/0.16 displacement mapping.
   ``kappa=0`` sets the coupling stiffness to ~0 for a clean matched control.
@@ -453,7 +453,7 @@ class SofaGallbladderScene:
             springs.extend([gi, ci, ks, kd, rest])
         self.coupling_pairs = pairs
         coupled.addObject(
-            "StiffSpringForceField",
+            "SpringForceField",
             name="fascia_bidirectional",
             object1="@GallbladderFEM/dofs",
             object2="@CalotBed/dofs",
@@ -488,11 +488,13 @@ class SofaGallbladderScene:
                 c = a + len(lx) + 1
                 d = a + len(lx)
                 ltris += [[a, b, c], [a, c, d]]
+        self.liver_verts_mm = np.asarray(lverts, dtype=float)
+        self.liver_tris = np.asarray(ltris, dtype=int)
         liver.addObject(
             "OglModel",
             name="liver_ogl",
-            position=(np.asarray(lverts) * 1e-3).tolist(),
-            triangles=ltris,
+            position=(self.liver_verts_mm * 1e-3).tolist(),
+            triangles=self.liver_tris.tolist(),
             color=[0.45, 0.16, 0.18, 1.0],
         )
 
@@ -534,6 +536,16 @@ class SofaGallbladderScene:
                 c = (i + 1) * n_ring + (j + 1) % n_ring
                 d = (i + 1) * n_ring + j
                 tris += [[a, b, c], [a, c, d]]
+        # Circular end caps (v7 Phase-1 visual fix: no hollow tube mouths).
+        cap0 = len(verts)
+        verts.append(chain_mm[0])
+        cap1 = len(verts)
+        verts.append(chain_mm[-1])
+        for j in range(n_ring):
+            j2 = (j + 1) % n_ring
+            tris.append([cap0, j2, j])                       # start cap
+            base = (n - 1) * n_ring
+            tris.append([cap1, base + j, base + j2])         # end cap
         return np.asarray(verts, dtype=float), np.asarray(tris, dtype=int)
 
     # ------------------------------------------------------------------ stepping

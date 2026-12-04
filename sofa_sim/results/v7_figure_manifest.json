@@ -1,0 +1,18 @@
+{
+  "generated": "2026-12-04 16:13:13",
+  "dpi": 300,
+  "legend_labels": [
+    "B_fixed",
+    "B_serial_fair",
+    "C_pareto",
+    "C_pareto_3d",
+    "C_adaptive_cbf",
+    "C_adaptive_nocbf"
+  ],
+  "figures": [
+    "/home/endow/projects/Multi-agent/sofa_sim/figures/fig_v7_b2_gallery.png",
+    "/home/endow/projects/Multi-agent/sofa_sim/figures/fig_v7_realtime_pareto.png",
+    "/home/endow/projects/Multi-agent/sofa_sim/figures/fig_v7_cbf_safety_margin.png",
+    "/home/endow/projects/Multi-agent/sofa_sim/figures/fig_v7_adaptive_vs_fd.png"
+  ]
+}
