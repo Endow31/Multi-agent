@@ -63,7 +63,7 @@ strong{color:#1a202c;}
 <body><div class="wrap"><h1>面向 T-RO 的“软组织牵拉 + 持镜”异构双臂协同暴露研究：v7.0 调研–仿真总报告</h1>
 <p><strong>文档性质</strong>：立项 / 选题论证 + 双基准真实 SOFA 3D FEM 仿真 + 在线 RLS/CBF 控制 + 视频与验证路线<br />
 <strong>目标期刊</strong>：IEEE Transactions on Robotics (T-RO)<br />
-<strong>版本</strong>：v7.0　<strong>生成时间</strong>：2026-12-04 16:41:28<br />
+<strong>版本</strong>：v7.0　<strong>生成时间</strong>：2026-12-04 20:27:50<br />
 <strong>配套材料</strong>：<code>sofa_sim/</code>（B1/B2 代码与数据、3 支双视角视频）、<code>reference/</code>（55 条文献，48 篇唯一全文 PDF）。
 <strong>红线</strong>：本报告为新建 <code>report/TRO_report_v7.*</code>；未修改 <code>report/TRO_report.md/.html/.docx</code>，未修改 <code>sim/</code>、<code>figures/</code>、<code>tools/</code>、<code>backup/</code>、<code>reference/</code> 的任何既有文件。</p>
 <blockquote>
@@ -1354,18 +1354,67 @@ if should_replan(ev, cover_hist, k):  x0 += pulse_mm * lift_dir; re-estimate RLS
 <div class="math-display">x=[p<sub>g</sub><sup>⊤</sup>, β, az, s<sub><span class="mrm">ins</span></sub>, r]<sup>⊤</sup>∈<span class="mbb">R</span><sup>7</sup>,&nbsp;&nbsp; p<sub>g</sub>=[Δ x,Δ y,Δ z]<sup>⊤</sup>,</div>
 其中 <span class="math-inline">p<sub>g</sub></span> 是牵拉臂末端 3-DoF 位移（mm），<span class="math-inline">β</span> 是 30° 镜仰角，<span class="math-inline">az</span> 是方位角，<span class="math-inline">s<sub><span class="mrm">ins</span></sub></span> 是插入深度，<span class="math-inline">r</span> 是绕镜轴机械滚转；后四者构成 4-DoF RCM 镜头。
 10 维残差按 `_extract_obs` 的实际顺序排列：
-| 索引 | 残差 | 含义 |
-|---|---|---|
-| 0 | <span class="math-inline"><span class="macc">r̃</span><sub>cov</sub>=sqrt1-cover</span>（cover<0.99） | 凹暴露残差 |
-| 1 | <span class="math-inline">r<sub>lift</sub>=<span class="mfn">max</span>(0,0.90-h<sub>lift</sub>)(1-0.90cover)</span> | 掀开高度残差 |
-| 2 | <span class="math-inline">e<sub>x</sub></span> | 2D 有符号图像水平居中 |
-| 3 | <span class="math-inline">e<sub>y</sub></span> | 2D 有符号图像垂直居中 |
-| 4 | <span class="math-inline">r<sub>dep</sub></span> | 视距软残差（50–108 mm 外） |
-| 5 | <span class="math-inline">r<sub>inc</sub></span> | 入射角软残差（>48° 后） |
-| 6 | <span class="math-inline">F<sub>r</sub>/F<sub>max</sub></span> | 归一化牵拉力 |
-| 7 | <span class="math-inline">ε<sub>max</sub>/ε<sub><span class="mrm">safe</span></sub></span> | 归一化最大主应变 |
-| 8 | <span class="math-inline">r<sub>tro</sub></span> | 戳卡/镜杆负荷代理 |
-| 9 | <span class="math-inline">r<sub>skew</sub></span> | 反无谓扭斜/侧向正则 |
+<table>
+<thead>
+<tr>
+<th>索引</th>
+<th>残差</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td><span class="math-inline"><span class="macc">r̃</span><sub>cov</sub>=sqrt1-cover</span>（<span class="math-inline">cover &lt; 0.99</span>）</td>
+<td>凹暴露残差</td>
+</tr>
+<tr>
+<td>1</td>
+<td><span class="math-inline">r<sub>lift</sub>=<span class="mfn">max</span>(0,0.90-h<sub>lift</sub>)(1-0.90cover)</span></td>
+<td>掀开高度残差</td>
+</tr>
+<tr>
+<td>2</td>
+<td><span class="math-inline">e<sub>x</sub></span></td>
+<td>2D 有符号图像水平居中</td>
+</tr>
+<tr>
+<td>3</td>
+<td><span class="math-inline">e<sub>y</sub></span></td>
+<td>2D 有符号图像垂直居中</td>
+</tr>
+<tr>
+<td>4</td>
+<td><span class="math-inline">r<sub>dep</sub></span></td>
+<td>视距软残差（50–108 mm 外）</td>
+</tr>
+<tr>
+<td>5</td>
+<td><span class="math-inline">r<sub>inc</sub></span></td>
+<td>入射角软残差（&gt;48° 后）</td>
+</tr>
+<tr>
+<td>6</td>
+<td><span class="math-inline">F<sub>r</sub>/F<sub>max</sub></span></td>
+<td>归一化牵拉力</td>
+</tr>
+<tr>
+<td>7</td>
+<td><span class="math-inline">ε<sub>max</sub>/ε<sub><span class="mrm">safe</span></sub></span></td>
+<td>归一化最大主应变</td>
+</tr>
+<tr>
+<td>8</td>
+<td><span class="math-inline">r<sub>tro</sub></span></td>
+<td>戳卡/镜杆负荷代理</td>
+</tr>
+<tr>
+<td>9</td>
+<td><span class="math-inline">r<sub>skew</sub></span></td>
+<td>反无谓扭斜/侧向正则</td>
+</tr>
+</tbody>
+</table>
 <h4>6.3.2 凹暴露残差整形（Concave Exposure Residual Shaping）</h4>
 <p>线性残差 <span class="math-inline">r<sub>cov</sub>=1-cover</span> 在 cover=0.93 时只剩 0.07；进入二次代价后梯度更弱，很容易被力/应变正则项抵消，表现为“拉起来但在最后一段停住、等脉冲”。v7.0 在 <code>_extract_obs</code> 中对 <span class="math-inline">r<sub>cov</sub>&gt;0.01</span> 做凹整形：</p>
 <div class="math-display"><span class="macc">r̃</span><sub>cov</sub>=sqrt1-cover,&nbsp;&nbsp; <span class="frac"><span class="num">∂ <span class="macc">r̃</span><sub>cov</sub></span><span class="den">∂ cover</span></span>=-<span class="frac"><span class="num">1</span><span class="den">2sqrt1-cover</span></span>.</div>

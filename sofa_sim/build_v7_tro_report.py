@@ -385,10 +385,10 @@ def build():
              "\\qquad p_g=[\\Delta x,\\Delta y,\\Delta z]^\\top,$$")
     A.append("其中 $p_g$ 是牵拉臂末端 3-DoF 位移（mm），$\\beta$ 是 30° 镜仰角，$az$ 是方位角，"
              "$s_{\\mathrm{ins}}$ 是插入深度，$r$ 是绕镜轴机械滚转；后四者构成 4-DoF RCM 镜头。")
-    A.append("10 维残差按 `_extract_obs` 的实际顺序排列：")
+    A.append("10 维残差按 `_extract_obs` 的实际顺序排列：\n")
     A.append("| 索引 | 残差 | 含义 |")
     A.append("|---|---|---|")
-    A.append("| 0 | $\\tilde r_{cov}=\\sqrt{1-cover}$（cover<0.99） | 凹暴露残差 |")
+    A.append("| 0 | $\\tilde r_{cov}=\\sqrt{1-cover}$（$cover < 0.99$） | 凹暴露残差 |")
     A.append("| 1 | $r_{lift}=\\max(0,0.90-h_{lift})(1-0.90\\,cover)$ | 掀开高度残差 |")
     A.append("| 2 | $e_x$ | 2D 有符号图像水平居中 |")
     A.append("| 3 | $e_y$ | 2D 有符号图像垂直居中 |")
@@ -452,7 +452,7 @@ def build():
              "因此不会把“已越界”状态洗成成功。\n")
 
     A.append("### 6.4 安全层：Route B 7-Barrier DT-CBF-OSQP 与不可伸长圆弧锥\n")
-    A.append("#### 6.4.1 七个离散时间控制障碍函数")
+    A.append("#### 6.4.1 七个离散时间控制障碍函数\n")
     A.append("| # | 障碍函数 | 物理含义 | B1 | B2（控制内收 / 硬验收） |")
     A.append("|---|---|---|---|---|")
     A.append("| 1 | $h_1=F_{\\max}-F_r$ | 牵拉力上限 | 0.30 N | 1.45 N / 1.50 N |")
@@ -509,7 +509,7 @@ def build():
     A.append("14     if terminal(ev_new): break")
     A.append("```")
     A.append("")
-    A.append("分项耗时（`C_adaptive_cbf` 10 seeds 均值；加速比相对同基准 `C_pareto_3d`）：")
+    A.append("分项耗时（`C_adaptive_cbf` 10 seeds 均值；加速比相对同基准 `C_pareto_3d`）：\n")
     A.append("| 基准 | 端口 | sofa_ms | geom_ms | osqp_ms | step_total_ms | vs C_pareto_3d |")
     A.append("|---|---|---|---|---|---|---|")
     for _b in ("B1", "B2"):
@@ -612,7 +612,7 @@ def build():
           f"{m(b,p,'C_adaptive_cbf','cover'):.3f}", f"{m(b,p,'C_adaptive_nocbf','cover'):.3f}"]
          for b in ("B1", "B2") for p in (("L_low", "U_mid", "U_left", "U_right") if b == "B1" else ("L_low", "U_mid"))
          if (b, p, "C_adaptive_cbf") in g]))
-    A.append("\n实时性拆解（C_adaptive_cbf）：")
+    A.append("\n实时性拆解（C_adaptive_cbf）：\n")
     A.append(md_table(
         ["基准", "端口", "总 ms", "SOFA", "几何/相机", "OSQP"],
         [[b, p, f"{m(b,p,'C_adaptive_cbf','step_total_ms'):.1f}", f"{m(b,p,'C_adaptive_cbf','sofa_ms'):.1f}",

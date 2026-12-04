@@ -2,7 +2,7 @@
 
 **文档性质**：立项 / 选题论证 + 双基准真实 SOFA 3D FEM 仿真 + 在线 RLS/CBF 控制 + 视频与验证路线  
 **目标期刊**：IEEE Transactions on Robotics (T-RO)  
-**版本**：v7.0　**生成时间**：2026-12-04 16:41:28  
+**版本**：v7.0　**生成时间**：2026-12-04 20:27:50  
 **配套材料**：`sofa_sim/`（B1/B2 代码与数据、3 支双视角视频）、`reference/`（55 条文献，48 篇唯一全文 PDF）。
 **红线**：本报告为新建 `report/TRO_report_v7.*`；未修改 `report/TRO_report.md/.html/.docx`，未修改 `sim/`、`figures/`、`tools/`、`backup/`、`reference/` 的任何既有文件。
 
@@ -506,9 +506,10 @@ if should_replan(ev, cover_hist, k):  x0 += pulse_mm * lift_dir; re-estimate RLS
 $$x=[p_g^\top,\ \beta,\ az,\ s_{\mathrm{ins}},\ r]^\top\in\mathbb{R}^7,\qquad p_g=[\Delta x,\Delta y,\Delta z]^\top,$$
 其中 $p_g$ 是牵拉臂末端 3-DoF 位移（mm），$\beta$ 是 30° 镜仰角，$az$ 是方位角，$s_{\mathrm{ins}}$ 是插入深度，$r$ 是绕镜轴机械滚转；后四者构成 4-DoF RCM 镜头。
 10 维残差按 `_extract_obs` 的实际顺序排列：
+
 | 索引 | 残差 | 含义 |
 |---|---|---|
-| 0 | $\tilde r_{cov}=\sqrt{1-cover}$（cover<0.99） | 凹暴露残差 |
+| 0 | $\tilde r_{cov}=\sqrt{1-cover}$（$cover < 0.99$） | 凹暴露残差 |
 | 1 | $r_{lift}=\max(0,0.90-h_{lift})(1-0.90\,cover)$ | 掀开高度残差 |
 | 2 | $e_x$ | 2D 有符号图像水平居中 |
 | 3 | $e_y$ | 2D 有符号图像垂直居中 |
@@ -553,6 +554,7 @@ $$cover\ge0.99,\qquad F_r\le0.98F_{\max},\qquad \varepsilon_{\max}\le0.98\vareps
 ### 6.4 安全层：Route B 7-Barrier DT-CBF-OSQP 与不可伸长圆弧锥
 
 #### 6.4.1 七个离散时间控制障碍函数
+
 | # | 障碍函数 | 物理含义 | B1 | B2（控制内收 / 硬验收） |
 |---|---|---|---|---|
 | 1 | $h_1=F_{\max}-F_r$ | 牵拉力上限 | 0.30 N | 1.45 N / 1.50 N |
@@ -600,6 +602,7 @@ $$cover_{try}\ge cover_{base}-0.04,\qquad viol_{try}\le viol_{base}.$$
 ```
 
 分项耗时（`C_adaptive_cbf` 10 seeds 均值；加速比相对同基准 `C_pareto_3d`）：
+
 | 基准 | 端口 | sofa_ms | geom_ms | osqp_ms | step_total_ms | vs C_pareto_3d |
 |---|---|---|---|---|---|---|
 | B1 | L_low | 6.8 | 26.7 | 1.07 | 34.8 | 4.6x |
@@ -716,6 +719,7 @@ B2 已完成 **160 条主对照**（2 端口 ×10 种子 ×4 方法 ×κ=0/1）�
 | B2/U_mid | 0.826 | 0.858 | 100% | 30% | 0.880 | 0.893 |
 
 实时性拆解（C_adaptive_cbf）：
+
 | 基准 | 端口 | 总 ms | SOFA | 几何/相机 | OSQP |
 |---|---|---|---|---|---|
 | B1 | L_low | 34.8 | 6.8 | 26.7 | 1.07 |
