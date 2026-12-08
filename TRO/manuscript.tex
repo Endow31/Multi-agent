@@ -1,0 +1,447 @@
+\documentclass[journal, twoside]{IEEEtran}
+\usepackage{enumitem}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{amsthm}
+\usepackage{bm}
+\usepackage{textcomp}
+\usepackage{makecell}
+\usepackage{algorithm}
+\usepackage{algorithmic}
+\usepackage{color}
+\usepackage{amssymb}
+\usepackage{multirow}
+\usepackage{booktabs}
+\usepackage{amsfonts}
+\usepackage[T1]{fontenc}
+\usepackage{mathptmx}
+\hyphenation{op-tical net-works semi-conduc-tor lap-a-ro-scope cho-le-cys-tec-to-my}
+
+\newtheorem{proposition}{Proposition}
+\newtheorem{theorem}{Theorem}
+\newtheorem{assumption}{Assumption}
+\renewcommand{\qedsymbol}{$\blacksquare$}
+
+\begin{document}
+
+\title{Co-Optimizing Tissue Retraction and Laparoscope Viewpoint for Autonomous Surgical Exposure}
+
+\author{Enduo Zhao, Longfei Ma, and Hongen Liao, \IEEEmembership{Senior Member,~IEEE}
+\thanks{The authors acknowledge support from the National Key Researchand Development Program of China (2024YFC2418100, 2022YFC2405200), the National Natural Science Foundation of China (U22A2051), and the Natural Science Foundation of Beijing Municipality (L252201, L252126). \emph{(Correspondingauthors: Longfei Ma and Hongen Liao.)}}
+% \thanks{The authors acknowledge support from the National Natural Science Foundation of China (U22A2051, 82027807) and the National Key Research and Development Program of China (2022YFC2405200). \emph{(Corresponding authors: Longfei Ma and Hongen Liao.)}}% <-this % stops a space
+\thanks{Enduo Zhao and Longfei Ma are with the School of Biomedical Engineering, Tsinghua University, Beijing, China. (e-mail: endowzhao@mail.tsinghua.edu.cn; malongfei@mail.tsinghua.edu.cn.)}%
+\thanks{Hongen Liao is with the School of Biomedical Engineering, Shanghai Jiao Tong University, Shanghai, China. (liaohongen@sjtu.edu.cn.)}}%
+
+\markboth{IEEE Transactions on Robotics}
+{Zhao \MakeLowercase{\textit{et al.}}: Co-Optimizing Tissue Retraction and Laparoscope Viewpoint}
+
+\maketitle
+
+\begin{abstract}
+Autonomous surgical exposure of occluded anatomy, exemplified by laparoscopic cholecystectomy, is governed by self-induced fascia coupling: retracting an occluding organ simultaneously drags and rotates the underlying target structures, creating a non-monotonic trade-off between exposure and viewing quality. Existing methods control either arm in isolation or rely on simulator rollbacks that prevent physical deployment and lack safety guarantees under online model uncertainty. This article presents a smooth-physics decoupled co-optimization controller with uncertainty-aware control barrier functions for heterogeneous dual-arm exposure. An online forgetting-factor recursive least squares (RLS) estimator identifies only seven $C^1$-smooth physical observables from single forward transitions, while analytical remote-center-of-motion (RCM) camera kinematics compose the full visual-geometric Jacobian and suppress occlusion-induced camera jitter (Proposition~1). Projecting the RLS covariance onto the active tissue subspace provides a forward-invariant robust discrete-time control barrier function (DT-CBF) tightening margin inside a single 7-degree-of-freedom (7-DoF) convex quadratic program (QP) (Theorem~1). Across 360 comparative trials, 80 component ablations, and 40 exact-limit robustness trials on two 3-D finite-element SOFA benchmarks, the controller maintains 100\% hard-constraint satisfaction at 19--29~Hz (4.6--6.8$\times$ faster than rollback finite-difference QP) and reduces camera angular travel by 60$\times$. A physical validation protocol on a KUKA iiwa 7 R800 CR, UR5, and calibrated stereo laparoscope testbed is also defined.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Deformable object manipulation, active vision, safety-critical control, control barrier functions, surgical robotics, dual-arm control.
+\end{IEEEkeywords}
+
+\IEEEpeerreviewmaketitle
+
+% ============================================================================
+\section{Introduction}\label{Sec:introduction}
+% ============================================================================
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{figure/Fig1_problem.pdf}
+\caption{Self-induced fascia coupling in autonomous surgical exposure, illustrated on laparoscopic cholecystectomy. (a)~Retraction $\Delta \bm{p}_g$ drags the coupled vessels ($\Delta \bm{O}$), requiring active RCM steering ($\Delta \bm{q}_c$). (b)~Resulting endoscopic view progression. (c)~Visibility--force trade-off.}
+\label{fig:problem}
+\end{figure}
+
+\IEEEPARstart{C}{oordinating} deformable object manipulation with active viewpoint control under strict physical safety limits is a core challenge in surgical robotics \cite{attanasio2021autonomy, schmidgall2025will, hu2024organ, zhou2024dualarm}. In minimally invasive surgery, autonomous exposure requires two arms operating through fixed abdominal trocars under remote-center-of-motion (RCM) constraints: a retraction grasper lifts an occluding deformable organ off underlying anatomy, while a robotic laparoscope steers its viewpoint to maintain an unobstructed view of the target region of interest (ROI).
+
+Unlike active vision around rigid obstacles, soft-tissue exposure is governed by self-induced fascia coupling. Fibrous connective fascia mechanically binds the occluding organ to underlying anatomical structures; as retraction lifts the occluder, fascia tension simultaneously drags and rotates the target, producing a non-monotonic visibility--force trade-off (Fig.~\ref{fig:problem}(c)). In laparoscopic cholecystectomy \cite{sgaramella2020cvs, li2023cvs}, for example, lifting the gallbladder initially uncovers the cystic duct and cystic artery needed for the Critical View of Safety (CVS), yet continued upward-and-backward traction pulls and tilts both vessels posteriorly with the gallbladder (Fig.~\ref{fig:problem}(a)). Under constrained trocar access, a stationary laparoscope lets the dragged vessels drift toward or past the field-of-view (FoV) safe margin while raising tissue tension (Fig.~\ref{fig:problem}(b)); actively co-adjusting the viewpoint keeps the target centered at lower force and strain.
+
+Prior work faces three main limitations. First, retraction and camera control remain decoupled: autonomous retraction controllers keep the camera fixed \cite{attanasio2020retraction, scheikl2023sim2real, liu2026rss}, laparoscope controllers treat tissue motion as an external disturbance \cite{gruijthuijsen2022endoscope, zhao2026ral}, and sequential retract-then-frame pipelines lock the scope during traction. Second, physics-based planners that rely on internal simulator rollouts or finite-element sensitivity queries \cite{liang2024real2sim, liang2024medic} cannot roll back physical organs online and are too slow for real-time closed-loop control. Third, while kinematic and predictive safety filters enforce workspace or visibility bounds \cite{marinho2018vfi, wang2025vpc}, nominal discrete-time control barrier functions (DT-CBFs) ignore online Jacobian estimation errors and discrete-time linearization remainders, so hard force or strain limits can still be breached under model uncertainty.
+
+To address these gaps under unknown tissue mechanics and single-step online execution, this article formulates autonomous surgical exposure as a coupled 7-degree-of-freedom (7-DoF) co-optimization problem (combining 3-DoF grasper-tip retraction with 4-DoF RCM laparoscope motion) that uncovers and centers fascia-dragged anatomy while strictly satisfying physical safety bounds. Beneath an episodic slow layer that selects a high-leverage grasp and safe initial framing to escape complete initial occlusion, two intrinsic physical properties of fascia-coupled exposure determine the real-time controller structure. First, smooth mechanical responses ($C^1$ tissue drift, force, strain, and clearance) coexist with discontinuous binary occlusion jumps across organ silhouettes; we therefore restrict online forgetting-factor recursive least squares (RLS) to smooth physical observables and compute the visual-geometric Jacobian analytically from RCM camera kinematics (Proposition~1). Second, retraction excites only a phase-dependent subset of tissue axes; we project the RLS covariance onto the active tissue subspace $\bm{P}_{\mathcal{A},k}$ to tighten DT-CBF constraints inside a single convex quadratic program (QP) alongside an inextensible-arc cone that prevents axial stretching (Theorem~1).
+
+The main contributions of this article are summarized as follows.
+\begin{enumerate}
+\item We formulate fascia-coupled surgical exposure as a coupled 7-DoF retraction and active RCM viewpoint co-optimization problem, and show that decoupling online $C^1$-smooth physical Jacobian estimation from analytical RCM kinematics with 2-D signed centering yields origin smoothness and uniform Gauss--Newton Hessian conditioning across binary occlusion boundaries (Proposition~1).
+\item We derive an active-subspace covariance-tightened DT-CBF paired with an inextensible-arc retraction cone inside a single convex QP, proving forward invariance of the physical safe set under unknown nonlinear tissue mechanics and online Jacobian error without conservatism from unexcited axes (Theorem~1).
+\item We evaluate the full framework on two 3-D finite-element method (FEM) SOFA benchmarks (a deformable flap and a fascia-coupled gallbladder--duct--artery model) across baseline comparisons, component ablations, and robustness stress tests, complemented by calibrated dual-arm kinematic verification and a CVS-anchored clinical validation protocol.
+\end{enumerate}
+
+% ============================================================================
+\section{Related Work}\label{Sec:related_work}
+% ============================================================================
+
+\begin{table*}[t]
+\centering
+\caption{Comparison of Representative Autonomous Tissue Retraction, Laparoscope Control, and Safe Manipulation Methods.}
+\label{tab:related_work_comparison}
+\footnotesize
+\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.14}
+\begin{tabular}{lcccccc}
+\toprule
+\textbf{Study} & \makecell{\textbf{Active Arms}\\\textbf{(Retr. / Scope)}} & \makecell{\textbf{Fascia}\\\textbf{Coupling}} & \makecell{\textbf{Model /}\\\textbf{Online ID}} & \makecell{\textbf{Safety Mechanism}\\\textbf{(Hard / Robust)}} & \textbf{Rate} & \textbf{Validation} \\
+\midrule
+Attanasio \textit{et al.} \cite{attanasio2020retraction} & Retr. only & $\times$ & Rule-based & $\times$ & Low & Phantom \\
+Pore \textit{et al.} \cite{pore2021safe} & Retr. only & $\times$ & RL (offline) & Offline verif. & N/R & Sim \\
+Scheikl \textit{et al.} \cite{scheikl2021coop,scheikl2023sim2real} & Retr. only & $\times$ & Visual RL & $\times$ & 10--30~Hz & SOFA + Phantom \\
+Liang \textit{et al.} \cite{liang2024medic} & Retr. only & $\triangle$ & Diff. XPBD & Heuristic & Episodic & Phantom + Ex vivo \\
+Chen \textit{et al.} \cite{chen2025tmrb,chen2025lra} & Retr. only & $\times$ & RL / Pred. & Soft & RT & Sim + Phantom \\
+Sch{\"u}ssler \textit{et al.} \cite{schussler2025gallbladder} & Retr. only & $\times$ & Semi-auto & Soft & Inter. & Phantom \\
+Liu \textit{et al.} \cite{liu2026rss} & Retr. only & $\triangle$ & Adaptive & Soft & RT & Sim + Ex vivo \\
+Ho \textit{et al.} \cite{ho2026iros} & Retr. only & $\triangle$ & Bayesian & Tear-prob. & Episodic & Sim + Ex vivo \\
+Hu \textit{et al.} \cite{hu2024organ} & Dual tissue & $\times$ & Model-based & Vel. cap & RT & Phantom + Cadaver \\
+\midrule
+Gruijthuijsen \textit{et al.} \cite{gruijthuijsen2022endoscope} & Scope only & $\times$ & Visual track & RCM (kin.) & 9~Hz & Box trainer \\
+Banks \textit{et al.} \cite{banks2026autocam} & Aux. cam. & $\times$ & Planner & No-Go VF & 67--148~Hz & Dry-lab FLS \\
+Zhao \textit{et al.} \cite{zhao2026ral} & Scope only & $\times$ & Semantic & RCM & RT & Dataset + FLS \\
+Marinho \textit{et al.} \cite{marinho2018vfi} & Single arm & $\times$ & Kinematic & VFI & High & Sim (V-REP) \\
+\midrule
+\textbf{Ours} & \textbf{Dual (3D + 4D RCM)} & $\checkmark$ & \textbf{Smooth-RLS} & \textbf{Robust DT-CBF} & \textbf{19--29~Hz} & \textbf{3D FEM (+ Plan)} \\
+\bottomrule
+\end{tabular}
+\vspace{2pt}
+
+\parbox{0.96\textwidth}{\scriptsize \textit{Notes:} Under \textit{Fascia Coupling}, $\checkmark$ denotes explicit bidirectional coupling between an occluding organ and movable underlying target structures; $\triangle$ denotes partial tissue-attachment, dissection-tension, or exposure coupling (e.g., discrete attachment mapping or surface exposure \cite{liang2024medic, liu2026rss, ho2026iros}) without modeling bidirectional occluder-to-target drag; $\times$ denotes not modeled. \textit{Abbreviations:} N/R = not reported, RT = real-time, Inter. = interactive, VF = virtual fixture.}
+\end{table*}
+
+Table~\ref{tab:related_work_comparison} compares representative methods across autonomous tissue retraction, laparoscope control, and safety-critical deformable manipulation.
+
+\subsection{Deformable Manipulation and Autonomous Tissue Retraction}
+Autonomous soft-tissue retraction and bimanual organ manipulation have progressed from rule-based geometric planners \cite{attanasio2020retraction, meli2021logic} and bimanual organ conformation \cite{hu2024organ} to reinforcement learning and demonstration-guided policies \cite{pore2021lfd, pore2021safe, singh2023retraction, scheikl2023sim2real, scheikl2024mpd, chen2025tmrb, chen2025lra}. Recent studies target gallbladder retraction \cite{schussler2025gallbladder}, exposure maximization for dissection \cite{liang2024medic}, adaptive exposure control \cite{liu2026rss}, and Bayesian attachment mapping \cite{ho2026iros}. Most of these controllers hold the camera stationary, requiring tissue displacement alone to clear line-of-sight occlusion. In addition, existing simulation benchmarks typically model planar flaps or isolated point targets without bidirectional fascia coupling to anatomical dual ducts, omitting the self-induced target drag and in-plane roll rotation observed in cholecystectomy.
+
+\subsection{Autonomous Laparoscope Control and Active Vision}
+Surgical camera automation has progressed from homography-based and instrument-tracking endoscopic visual servoing \cite{pandya2014review, huber2021homography, gruijthuijsen2022endoscope} to cognitive and semantic-coupled laparoscope control \cite{wagner2021cognitive, zhao2026ral, zhou2026graph, zhou2026surglat}, alongside constrained robot-held microscopic \cite{lin2024icra} and auxiliary pick-up camera planners \cite{banks2026autocam}. In broader manipulation research, active vision has also improved bimanual execution under occlusion \cite{chuang2025active} alongside hierarchical dual-arm QP coordination \cite{zhou2024dualarm}. However, surgical camera controllers treat tissue deformation as an exogenous disturbance rather than a coupled decision variable. Without joint negotiation between traction and active RCM viewpoint geometry, passive or sequential scope tracking cannot prevent over-retraction and force violations under constrained trocar ports.
+
+\subsection{Deformable Identification and Safety-Critical Control}
+Deformable surgical perception and modeling methods, including SuPer \cite{li2020super}, low-latency occupancy networks (LUDO) \cite{henrich2025ludo, kilmer2026tro}, endoscopic Gaussian splatting \cite{zhu2025endogs}, real-to-sim residual physics \cite{liang2024real2sim}, and active boundary sensing \cite{shinde2024jiggle}, together with surgical simulation platforms for deformable FEM and rigid-body reinforcement learning \cite{scheikl2023lapgym, xu2021surrol, schmidgall2024surgicalgym}, have advanced surgical state estimation and training. Embedding full FEM rollbacks inside finite-difference optimization remains slow and physically infeasible on real organs. On the control side, vector-field inequalities \cite{marinho2018vfi}, cautious visibility-constrained predictive control \cite{wang2025vpc}, and offline formally verified reinforcement learning \cite{pore2021safe} address workspace, visibility, or soft safety constraints, yet nominal DT-CBFs do not account for online tissue-Jacobian estimation error and can become trapped by non-convex self-contact during initial organ unfolding. The active-subspace robust DT-CBF proposed in Section~\ref{Sec:method} addresses both limitations within a single real-time QP.
+
+% ============================================================================
+\section{Problem Statement}\label{Sec:problem}
+% ============================================================================
+
+\subsection{Heterogeneous Dual-Arm and RCM Laparoscope Kinematics}
+Consider a heterogeneous dual-arm laparoscopic setup in which both instruments operate through fixed abdominal trocars under RCM constraints: a robotic retraction grasper manipulates a deformable occluding organ (e.g., the gallbladder) through its instrument trocar, while a second manipulator steers a rigid laparoscope with fixed optical bevel angle $\delta \in [0, \pi/2)$ through camera trocar $\bm{P}_{\text{port}} \in \mathbb{R}^3$. Once the grasper jaws securely pinch the target tissue patch, soft-tissue deformation is governed primarily by the 3-DoF Cartesian tip displacement $\bm{p}_g \in \mathbb{R}^3$, while the remaining instrument wrist and arm degrees of freedom satisfy the grasper-side trocar RCM constraint at the inverse-kinematics level (verified in Section~\ref{Sec:experiments}). Coupled with the 4-DoF rigid laparoscope RCM pose $\bm{q}_c \in \mathbb{R}^4$, the task-space system state is parameterized by the 7-DoF decision vector
+\begin{align}
+\bm{x} &= [\bm{p}_g^\top,\; \bm{q}_c^\top]^\top \in \mathbb{R}^7, \nonumber \\
+\bm{p}_g &= [\Delta x,\; \Delta y,\; \Delta z]^\top, \quad
+\bm{q}_c = [\beta,\; \psi,\; s_{\text{ins}},\; r]^\top,
+\label{eq:state_vec}
+\end{align}
+where $\bm{p}_g \in \mathbb{R}^3$ denotes the grasper tip displacement (in mm) relative to the rest grasp pose, and $\bm{q}_c \in \mathbb{R}^4$ denotes the laparoscope elevation $\beta$, azimuth $\psi$, insertion depth $s_{\text{ins}}$, and axial roll $r$ within box bounds $[\bm{x}_{\text{lo}}, \bm{x}_{\text{hi}}]$.
+
+Given $\bm{P}_{\text{port}}$ and $\bm{q}_c$, forward RCM kinematics yield the laparoscope tip position $\bm{C}(\bm{q}_c) \in \mathbb{R}^3$ and the calibrated $\delta$-offset orthonormal optical frame $(\bm{n}, \bm{r}_{\text{img}}, \bm{u}_{\text{img}})$, where $\bm{n}$ is the optical axis tilted by bevel angle $\delta$ from the rigid shaft axis and $(\bm{r}_{\text{img}}, \bm{u}_{\text{img}})$ span the image plane. Whereas a straight scope ($\delta = 0$) leaves $\bm{n}$ invariant under axial roll, any nonzero bevel angle $\delta > 0$ sweeps $\bm{n}$ along a cone around the shaft, unlocking full 4-DoF active viewpoint control around occluding tissue. For a target ROI centroid $\bm{O} \in \mathbb{R}^3$ and surface normal $\bm{n}_O \in \mathbb{S}^2$, define $\bm{d} = \bm{O} - \bm{C}$, axial depth $z = \bm{d}^\top \bm{n} > 0$, and $k_{\text{fov}} = \tan(\theta_{\text{fov}}/2)$ for camera half-FoV $\theta_{\text{fov}}/2$. The normalized signed image offsets $(e_x, e_y)$, working standoff $d_{\text{depth}}$, and viewing incidence angle $\theta$ are
+\begin{align}
+e_x &= \frac{\bm{d}^\top \bm{r}_{\text{img}}}{z\,k_{\text{fov}}}, \qquad
+e_y = \frac{\bm{d}^\top \bm{u}_{\text{img}}}{z\,k_{\text{fov}}}, \nonumber \\
+d_{\text{depth}} &= \|\bm{d}\|_2, \qquad
+\theta = \arccos\!\left(-\frac{\bm{d}^\top \bm{n}_O}{d_{\text{depth}}}\right).
+\label{eq:viewing_geom}
+\end{align}
+
+\subsection{Self-Induced Fascia Coupling and Soft-Tissue Mechanics}
+An occluding deformable organ rests above an anatomical target region represented by a discrete point set $\mathcal{T} = \{\bm{t}_m\}_{m=1}^{M}$ (e.g., the cystic duct and cystic artery within Calot's triangle beneath the gallbladder). Connective fascia mechanically couples the occluder and target with dimensionless stiffness gain $\kappa \ge 0$ ($\kappa = 0$ represents a decoupled bed and $\kappa = 1$ nominal anatomical adhesion). Under quasi-static equilibrium at grasp displacement $\bm{p}_g$, nonlinear 3-D soft-tissue deformation produces two structurally distinct outputs. The first is a seven-dimensional vector of smooth physical observables $\bm{y}_{\text{phys}}(\bm{p}_g) \in \mathbb{R}^7$, consisting of the target centroid $\bm{O}(\bm{p}_g) \in \mathbb{R}^3$, a continuous organ-to-ROI lift proxy $h_{\text{lift}}(\bm{p}_g)$, retraction force $F_r(\bm{p}_g)$, maximum principal strain $\varepsilon_{\max}(\bm{p}_g)$, and inter-arm/scope-tissue clearance $d_{\text{clear}}(\bm{p}_g, \bm{q}_c)$, all of which evolve $C^1$-smoothly with $\bm{p}_g$ inside the intact deformation regime. The second is the discontinuous binary occlusion coverage $c_{\text{cov}}(\bm{p}_g, \bm{q}_c) \in [0, 1]$, defined as the fraction of target points $\bm{t}_m \in \mathcal{T}$ whose line-of-sight ray to $\bm{C}(\bm{q}_c)$ is unobstructed by the deformed organ mesh and lies inside the camera FoV. Because rays switch state discretely across mesh silhouettes, $\partial c_{\text{cov}} / \partial \bm{x}$ is piecewise zero with impulsive jumps.
+
+For coupled tissue ($\kappa > 0$), increasing $\|\bm{p}_g\|$ initially increases $c_{\text{cov}}$ by lifting the occluding organ, but simultaneously drags $\bm{O}(\bm{p}_g)$ and rotates $\bm{n}_O(\bm{p}_g)$. Beyond an optimal traction range, this self-induced motion degrades $(e_x, e_y)$, $\theta$, $F_r$, and $\varepsilon_{\max}$, producing the non-monotonic visibility--force trade-off shown in Fig.~\ref{fig:problem}.
+
+\subsection{Safety-Critical Coupled Exposure Control Problem}
+Define the operational safe set $\mathcal{S} = \{\bm{x} \in [\bm{x}_{\text{lo}}, \bm{x}_{\text{hi}}] : h_i(\bm{x}) \ge 0,\; i=1,\dots,7\}$ enforcing all biomechanical and geometric safety bounds:
+\begin{align}
+F_r &\le F_{\max}, & \varepsilon_{\max} &\le \varepsilon_{\text{safe}}, & d_{\text{clear}} &\ge d_{\text{safe}}, \nonumber \\
+\theta &\le \theta_{\max}, & D_{\text{lo}} &\le d_{\text{depth}} \le D_{\text{hi}}, & h_{\text{lift}} &\ge h_{\text{floor}}.
+\label{eq:hard_constraints}
+\end{align}
+Because constitutive tissue parameters, fascia attachment topology, and organ geometry vary across subjects and are unknown online, the deformation map $\bm{y}_{\text{phys}}(\bm{p}_g)$ is unknown a priori. Physical deployment also restricts execution to single forward transitions without state rollbacks. The control problem is to choose a discrete grasp configuration $g \in \mathcal{G}$ and a real-time feedback law $\Delta \bm{u}_k = \bm{x}_{k+1} - \bm{x}_k \in [-\bm{\tau}, \bm{\tau}]$ that drives the coupled system from an occluded initial state ($c_{\text{cov}} = 0$) to full unobstructed exposure ($c_{\text{cov}} \to 1$) and high viewing quality while maintaining forward invariance $\bm{x}_k \in \mathcal{S}$ for all $k \ge 0$.
+
+% ============================================================================
+\section{Methodology}\label{Sec:method}
+% ============================================================================
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{figure/Fig2_architecture.pdf}
+\caption{Architecture of the proposed three-layer coupled soft-tissue retraction and active laparoscope co-optimization controller, highlighting smooth-physics decoupling (Proposition~1) and active-subspace robust DT-CBF tightening (Theorem~1).}
+\label{fig:architecture}
+\end{figure*}
+
+\subsection{Framework Overview}
+As shown in Fig.~\ref{fig:architecture}, the controller decomposes the problem in Section~\ref{Sec:problem} into three interacting layers dictated by the physical structure of fascia-coupled exposure. An episodic slow layer resolves the non-convex discrete grasp selection $g^* \in \mathcal{G}$ under anatomical constraints (fundus-only retraction) and computes conservative initial laparoscope framing $\bm{q}_{c,0}$ inside the interior of $\mathcal{S}$. Because continuous soft-tissue mechanics and discontinuous binary ray occlusion are mathematically incompatible inside a single online regressor, the fast layer (running at approximately 20~Hz) restricts online forgetting-factor RLS to the $7\times 3$ Jacobian of $\bm{y}_{\text{phys}}$, composes the full 7-DoF visual-geometric Jacobian analytically via \eqref{eq:viewing_geom}, and minimizes a smooth 10-D Pareto residual (Proposition~1). Because phase-dependent axis locking leaves unexcited RLS directions vulnerable to covariance drift, the co-frequency safety layer embedded inside the same convex QP projects the RLS covariance onto the active tissue subspace $\bm{P}_{\mathcal{A},k}$ to enforce seven uncertainty-aware robust DT-CBFs (Theorem~1), an inextensible-arc retraction cone, and a pure-kinematic camera guard.
+
+\subsection{Slow Layer: Anatomically Constrained Grasp Selection}
+Soft-tissue unfolding exhibits a discrete lever-arm bifurcation: grasping the gallbladder neck or mid-body stretches the organ axially without lifting it off Calot's triangle, whereas fundus grasping maximizes lifting leverage. Before continuous servoing begins, the slow layer evaluates discrete grasp candidates $\mathcal{G}$ (seven proximal/mid/distal candidates in Benchmark~1; anatomically restricted fundus-only candidates in Benchmark~2) to select $(g^*, \bm{p}_{\text{seed}})$ minimizing initial lift force. Initial laparoscope framing $\bm{q}_{c,0}$ is computed at standoff $\ge 76$~mm, well inside $[D_{\text{lo}}, D_{\text{hi}}] = [35, 120]$~mm. During execution, an event monitor issues a bounded $2.5$~mm micro-pulse followed by an RLS update only if persistent zero-gradient occlusion, force saturation, or stall occurs.
+
+\subsection{Fast Layer: Smooth-Physics Decoupled Online Co-Optimization}
+
+\subsubsection{Smooth-Physics Online Jacobian Identification}
+Online identification is restricted to the seven $C^1$-smooth physical observables
+\begin{equation}
+\bm{y}_{\text{phys}} = [O_x,\; O_y,\; O_z,\; h_{\text{lift}},\; F_r,\; \varepsilon_{\max},\; d_{\text{clear}}]^\top \in \mathbb{R}^7.
+\label{eq:y_phys}
+\end{equation}
+To avoid non-convex self-contact dips between the grasper shaft and the curved fundus wall during initial unfolding, and to keep the RLS sensor definition continuous across the entire episode, the online clearance channel tracks $d_{\text{clear}} = \min(d_{\text{scope-tissue}}, d_{\text{sight-rod}})$, while final hard-constraint acceptance verifies all three clearance pairs $\ge 0.50$~mm.
+
+Two forward micro-probes ($\|\Delta \bm{p}\| = 2.0$~mm) initialize $\hat{\bm{J}}_{\text{phys},0} \in \mathbb{R}^{7\times 3}$ and $\bm{P}_0 = 1.5\,\bm{I}_3$. Thereafter, each forward step satisfying $\|\Delta \bm{p}_k\|_2 \ge 0.15$~mm updates $(\hat{\bm{J}}_{\text{phys},k}, \bm{P}_k)$ and the per-channel innovation root-mean-square (RMS) $\hat{\bm{\sigma}}_k \in \mathbb{R}^7_{>0}$ via forgetting-factor RLS ($\lambda = 0.90$, $\|\bm{P}_k\|_2 \le 15$):
+\begin{align}
+\bm{e}_k &= \Delta \bm{y}_k - \hat{\bm{J}}_{\text{phys},k-1}\Delta \bm{p}_k, \nonumber \\
+\hat{\sigma}_{j,k}^2 &= \lambda\,\hat{\sigma}_{j,k-1}^2 + (1-\lambda)\!\left(\frac{|e_{j,k}|}{\|\Delta \bm{p}_k\|_2}\right)^{\!2}, \nonumber \\
+\bm{K}_k &= \frac{\bm{P}_{k-1}\Delta \bm{p}_k}{\lambda + \Delta \bm{p}_k^\top \bm{P}_{k-1}\Delta \bm{p}_k}, \nonumber \\
+\hat{\bm{J}}_{\text{phys},k} &= \hat{\bm{J}}_{\text{phys},k-1} + \bm{e}_k\bm{K}_k^\top, \nonumber \\
+\bm{P}_k &= \frac{1}{\lambda}\big(\bm{P}_{k-1} - \bm{K}_k \Delta \bm{p}_k^\top \bm{P}_{k-1}\big).
+\label{eq:rls}
+\end{align}
+
+\subsubsection{Analytical Chain Rule and Smooth Residual Well-Posedness}
+From $\hat{\bm{J}}_{\text{phys},k}$, tissue-side visual and barrier Jacobians $(\bm{J}_{c,\text{tis}}, \bm{J}_{h,\text{tis}})$ are composed analytically without physics queries. Writing $x_r = \bm{d}^\top \bm{r}_{\text{img}}$, $x_u = \bm{d}^\top \bm{u}_{\text{img}}$, and $\hat{\bm{d}} = \bm{d}/\|\bm{d}\|_2$, the exact optical partial derivatives with respect to $\bm{O}$ are
+\begin{align}
+\frac{\partial e_x}{\partial \bm{O}} &= \frac{\bm{r}_{\text{img}} - (x_r/z)\bm{n}}{z\,k_{\text{fov}}}, \nonumber \\
+\frac{\partial e_y}{\partial \bm{O}} &= \frac{\bm{u}_{\text{img}} - (x_u/z)\bm{n}}{z\,k_{\text{fov}}}, \nonumber \\
+\frac{\partial d_{\text{depth}}}{\partial \bm{O}} &= \hat{\bm{d}}, \nonumber \\
+\frac{\partial \theta}{\partial \bm{O}} &= -\frac{180}{\pi \sin\theta}\,\frac{\bm{n}_O - (\hat{\bm{d}}^\top \bm{n}_O)\hat{\bm{d}}}{\|\bm{d}\|_2}.
+\label{eq:chain_rule}
+\end{align}
+Camera-side Jacobians $\bm{J}_{c,\text{cam}}$ are computed purely kinematically with the binary ray-cast coverage row set to zero ($\bm{J}_{c,\text{cam}}[0,:] = \bm{0}$). The 10-D dimensionless residual vector is
+\begin{align}
+\bm{c}(\bm{x}) = \big[&\tilde{r}_{\text{cov}},\; r_{\text{lift}},\; e_x,\; e_y,\; r_{\text{dep}},\nonumber \\
+&r_{\text{inc}},\; F_r/F_{\max},\; \varepsilon_{\max}/\varepsilon_{\text{safe}},\; r_{\text{tro}},\; r_{\text{skew}}\big]^\top,
+\label{eq:residual_vec}
+\end{align}
+where $\tilde{r}_{\text{cov}} = \sqrt{1 - c_{\text{cov}}}$ for $c_{\text{cov}} < 0.99$ mitigates quadratic gradient vanishing near full exposure, $r_{\text{dep}}$ and $r_{\text{inc}}$ penalize standoff outside $[50, 108]$~mm and incidence above $48^\circ$, and $(r_{\text{tro}}, r_{\text{skew}})$ provide weak null-space regularization. Once $c_{\text{cov}} \ge 0.99$ within safe margins ($F_r \le 0.98 F_{\max}$, $\varepsilon_{\max} \le 0.98 \varepsilon_{\text{safe}}$, $d_{\text{clear}} \ge d_{\text{safe}}$), an exposure-hold deadband locks $\Delta \bm{p}_g = \bm{0}$ while allowing the 4-DoF laparoscope to finish centering and framing.
+
+\begin{proposition}[Smooth-Physics Decoupling and Origin Well-Posedness]
+\label{prop:wellposed}
+Assume the ROI centroid satisfies $z = (\bm{O}-\bm{C})^\top \bm{n} \ge z_{\min} > 0$ and the tissue response $\bm{y}_{\text{phys}}(\bm{p}_g)$ is locally $C^1$-smooth. Under the 2-D signed centering residual $(e_x, e_y)$ in \eqref{eq:residual_vec}, the analytical chain rule \eqref{eq:chain_rule}, and binary-row suppression $\bm{J}_{c,\text{cam}}[0,:] = \bm{0}$, two properties hold: (i) $(e_x, e_y)$ is $C^\infty$-smooth across the image origin $(0,0)$, eliminating the non-Lipschitz gradient discontinuity of the 1-D radial norm $\rho = \sqrt{e_x^2 + e_y^2}$; and (ii) the Gauss--Newton Hessian $\bm{H}_u = 2(\bm{J}_c^\top \bm{W} \bm{J}_c + \bm{D}_{\text{reg}})$ remains uniformly bounded and strictly positive definite across binary occlusion transitions.
+\end{proposition}
+\begin{proof}
+For $\rho(\bm{x}) = \sqrt{e_x^2 + e_y^2}$, $\nabla \rho = (e_x \nabla e_x + e_y \nabla e_y)/\rho$ is undefined at $(e_x, e_y) = (0,0)$, producing sign-reversing limit cycles in discrete-time QP steps. By contrast, $e_x = (\bm{d}^\top \bm{r}_{\text{img}})/(z\,k_{\text{fov}})$ and $e_y = (\bm{d}^\top \bm{u}_{\text{img}})/(z\,k_{\text{fov}})$ are rational functions with denominator bounded below by $z_{\min} k_{\text{fov}} > 0$, hence $C^\infty$ across the workspace including $(0,0)$. Setting $\bm{J}_{c,\text{cam}}[0,:] = \bm{0}$ removes impulsive finite differences $\Delta c_{\text{cov}} / \Delta q_c$ at discrete ray-occlusion boundaries, so every entry of $\bm{J}_c$ is bounded by smooth kinematic and RLS sensitivities; with $\bm{D}_{\text{reg}} \succ 0$, $\bm{H}_u \succeq 2\bm{D}_{\text{reg}} \succ 0$ uniformly.
+\end{proof}
+
+\subsection{Safety Layer: Active-Subspace Robust DT-CBF and Arc Cone}
+The seven safety barriers in \eqref{eq:hard_constraints} are assembled into
+\begin{align}
+\bm{h}(\bm{x}) = \big[&F_{\max}-F_r,\; \varepsilon_{\text{safe}}-\varepsilon_{\max},\nonumber \\
+&d_{\text{clear}}-d_{\text{safe}},\; \theta_{\max}-\theta,\nonumber \\
+&d_{\text{depth}}-D_{\text{lo}},\; D_{\text{hi}}-d_{\text{depth}},\; h_{\text{lift}}-h_{\text{floor}}\big]^\top.
+\label{eq:cbf_vec}
+\end{align}
+Let $\mathcal{A} \subseteq \{1,2,3\}$ denote the set of active (unlocked) tissue retraction axes at step $k$, $\bm{P}_{\mathcal{A},k} \in \mathbb{R}^{|\mathcal{A}|\times |\mathcal{A}|}$ the restriction of the RLS covariance $\bm{P}_k$ to $\mathcal{A}$, and $\bm{\tau}_{\mathcal{A}}$ the corresponding tissue trust-region bounds. Restricting uncertainty quantification to $\mathcal{A}$ directly reflects the physical fact that only excited tissue directions contribute to online Jacobian error in $\Delta \bm{u}_k$, whereas locked axes have zero commanded displacement ($\Delta p_m = 0$) yet grow in covariance as $P_{mm}/\lambda$ under forgetting-factor RLS.
+
+\begin{assumption}[Bounded Epistemic Error and Smooth Remainder]
+\label{assump:uncertainty}
+For each tissue-coupled barrier $i \in \{1,2,3\}$ on the active subspace $\mathcal{A}$, the discrete-time transition satisfies
+\begin{equation}
+h_i(\bm{x}_{k+1}) = h_i(\bm{x}_k) + (\hat{\bm{J}}_{h,i,k} + \tilde{\bm{J}}_{h,i,k})\Delta \bm{u}_k + r_i(\bm{x}_k, \Delta \bm{u}_k),
+\end{equation}
+where the Jacobian error on $\mathcal{A}$ lies inside the RLS covariance ellipsoid $\|\tilde{\bm{J}}_{h,i,\mathcal{A},k}\,\bm{P}_{\mathcal{A},k}^{-1/2}\|_2 \le \beta\,\hat{\sigma}_{i,k}$ for confidence factor $\beta > 0$, and the second-order tissue remainder satisfies $|r_i(\bm{x}_k, \Delta \bm{u}_k)| \le \frac{1}{2}L_{h,i}\|\Delta \bm{p}_{\mathcal{A},k}\|_2^2$.
+\end{assumption}
+
+\begin{theorem}[Active-Subspace Robust DT-CBF Forward Invariance]
+\label{thm:robust_cbf}
+Under Assumption~\ref{assump:uncertainty}, define the adaptive covariance-tightened barrier margin for each tissue-coupled barrier $i \in \{1,2,3\}$ as
+\begin{equation}
+\delta_{i,k} = \beta\,\hat{\sigma}_{i,k}\sqrt{\lambda_{\max}(\bm{P}_{\mathcal{A},k})}\,\|\bm{\tau}_{\mathcal{A}}\|_2 + \frac{1}{2}L_{h,i}\,\|\bm{\tau}_{\mathcal{A}}\|_2^2,
+\label{eq:robust_margin}
+\end{equation}
+and set $\delta_{i,k} = 0$ for purely kinematic barriers (or when $\mathcal{A} = \emptyset$). If the control increment $\Delta \bm{u}_k$ satisfies the tightened DT-CBF inequality with zero slack ($\xi_i = 0$),
+\begin{equation}
+\hat{\bm{J}}_{h,i,k}\,\Delta \bm{u}_k \ge -\gamma_i\,h_i(\bm{x}_k) + \delta_{i,k}, \qquad \gamma_i \in (0, 1],
+\label{eq:robust_dt_cbf}
+\end{equation}
+then $h_i(\bm{x}_{k+1}) \ge (1 - \gamma_i)\,h_i(\bm{x}_k) \ge 0$ for all $k \ge 0$ whenever $h_i(\bm{x}_0) \ge 0$. The safe set $\mathcal{S}$ is therefore forward invariant under unknown nonlinear tissue dynamics and online RLS Jacobian error.
+\end{theorem}
+\begin{proof}
+Locked axes satisfy $\Delta p_m = 0$ for $m \notin \mathcal{A}$ and camera kinematics are calibrated, so $\tilde{\bm{J}}_{h,i,k}\Delta \bm{u}_k = \tilde{\bm{J}}_{h,i,\mathcal{A},k}\Delta \bm{p}_{\mathcal{A},k}$. By Cauchy--Schwarz and Assumption~\ref{assump:uncertainty},
+\begin{align}
+\big|\tilde{\bm{J}}_{h,i,\mathcal{A},k}\Delta \bm{p}_{\mathcal{A},k}\big|
+&= \big|\big(\tilde{\bm{J}}_{h,i,\mathcal{A},k}\bm{P}_{\mathcal{A},k}^{-1/2}\big)\big(\bm{P}_{\mathcal{A},k}^{1/2}\Delta \bm{p}_{\mathcal{A},k}\big)\big| \nonumber \\
+&\le \beta\,\hat{\sigma}_{i,k}\,\|\bm{P}_{\mathcal{A},k}^{1/2}\Delta \bm{p}_{\mathcal{A},k}\|_2 \nonumber \\
+&\le \beta\,\hat{\sigma}_{i,k}\sqrt{\lambda_{\max}(\bm{P}_{\mathcal{A},k})}\,\|\bm{\tau}_{\mathcal{A}}\|_2.
+\end{align}
+Adding $|r_i(\bm{x}_k, \Delta \bm{u}_k)| \le \frac{1}{2}L_{h,i}\|\bm{\tau}_{\mathcal{A}}\|_2^2$ gives $|\tilde{\bm{J}}_{h,i,k}\Delta \bm{u}_k + r_i(\bm{x}_k, \Delta \bm{u}_k)| \le \delta_{i,k}$. Substituting \eqref{eq:robust_dt_cbf} into the exact transition yields
+\begin{align}
+h_i(\bm{x}_{k+1})
+&\ge h_i(\bm{x}_k) + \hat{\bm{J}}_{h,i,k}\Delta \bm{u}_k - \delta_{i,k} \nonumber \\
+&\ge (1 - \gamma_i)\,h_i(\bm{x}_k) \ge 0,
+\end{align}
+which completes the induction for all $k \ge 0$. Projecting $\bm{P}_k$ onto $\mathcal{A}$ prevents unexcited locked axes ($m \notin \mathcal{A}$), whose diagonal entries grow as $P_{mm}/\lambda$, from inflating $\lambda_{\max}(\bm{P}_k)$ and introducing unnecessary conservatism.
+\end{proof}
+
+At each control step, a single convex QP (solved via OSQP) computes $(\Delta \bm{u}, \bm{\xi}) \in \mathbb{R}^7 \times \mathbb{R}^7_{\ge 0}$:
+\begin{align}
+\min_{\Delta \bm{u},\, \bm{\xi}} \quad & \frac{1}{2}\big\|\bm{W}^{1/2}(\bm{c}_k + \bm{J}_c \Delta \bm{u})\big\|_2^2 + \frac{1}{2}\Delta \bm{u}^\top \bm{R}_{\text{dof}} \Delta \bm{u} \nonumber \\
+& + \rho_s \|\bm{\xi}\|_2^2 + M_s \bm{1}^\top \bm{\xi} \label{eq:osqp_obj} \\
+\text{s.t.} \quad & \hat{\bm{J}}_{h,i,k}\Delta \bm{u} + \xi_i \ge -\gamma_i h_i(\bm{x}_k) + \delta_{i,k}, \;\; i=1,\dots,7, \label{eq:dt_cbf} \\
+& \hat{\bm{a}}_{\text{org}}^\top \Delta \bm{p}_{g,xy} + \alpha_{\text{arc}}\,\Delta z \le 0, \label{eq:arc_cone} \\
+& -\bm{\tau} \le \Delta \bm{u} \le \bm{\tau}, \qquad \bm{\xi} \ge \bm{0}, \nonumber \\
+& \bm{x}_{\text{lo}} \le \bm{x}_k + \Delta \bm{u} \le \bm{x}_{\text{hi}}, \nonumber
+\end{align}
+with slack penalties $\rho_s = 800$ and $M_s = 250$, decay rates $\gamma_i \in [0.35, 0.65]$, and inextensible-arc cone \eqref{eq:arc_cone} along the local organ neck-to-fundus axis $\hat{\bm{a}}_{\text{org}} \in \mathbb{S}^1$ ($\alpha_{\text{arc}} = 0.38$ in B1, $0.50$ in B2; $\hat{\bm{a}}_{\text{org}} = [1,0]^\top$ in canonical alignment) preventing axial tissue stretching. After solving \eqref{eq:osqp_obj}--\eqref{eq:arc_cone}, a pure-kinematic camera guard checks $\Delta \bm{q}_c$ via backtracking scales $\{1.0, 0.5, 0.25\}$ (requiring $c_{\text{cov}} \ge c_{\text{cov,base}} - 0.04$ and zero new hard violations) without FEM calls. Algorithm~\ref{alg:v7_loop} summarizes the complete closed-loop cycle.
+
+\begin{algorithm}[!t]
+\caption{Coupled Retraction--Laparoscope Co-Optimization}
+\label{alg:v7_loop}
+\begin{algorithmic}[1]
+\REQUIRE Trocar port $\bm{P}_{\text{port}}$, grasp set $\mathcal{G}$, physical safety limits.
+\STATE \textbf{Slow Layer:} Select grasp $(g^*, \bm{p}_{\text{seed}})$ and framing $\bm{q}_{c,0}$.
+\STATE Run two forward micro-probes ($2.0$~mm); initialize $\hat{\bm{J}}_{\text{phys},0}$, $\bm{P}_0 = 1.5\,\bm{I}_3$, and $\hat{\bm{\sigma}}_0$.
+\FOR{$k = 1, \dots, K_{\max}$}
+    \STATE Measure $\bm{y}_{\text{phys},k}$; assemble $\bm{c}_k$ and barriers $\bm{h}_k$.
+    \STATE Compute $(\bm{J}_{c,\text{tis}}, \bm{J}_{h,\text{tis}})$ via \eqref{eq:chain_rule} and kinematic $\bm{J}_{c,\text{cam}}$ with $\bm{J}_{c,\text{cam}}[0,:]=\bm{0}$.
+    \STATE Set active subspace $\mathcal{A}$ (apply exposure-hold if $c_{\text{cov}}\ge 0.99$ safely) and margins $\delta_{i,k}$ via \eqref{eq:robust_margin}.
+    \STATE Solve convex QP \eqref{eq:osqp_obj}--\eqref{eq:arc_cone} for $(\Delta \bm{u}_k, \bm{\xi}_k)$.
+    \STATE Execute $\Delta \bm{p}_{g,k}$; validate $\Delta \bm{q}_{c,k}$ with camera guard.
+    \STATE If $\|\Delta \bm{p}_{g,k}\|_2 \ge 0.15$~mm, update $(\hat{\bm{J}}_{\text{phys},k}, \bm{P}_k, \hat{\bm{\sigma}}_k)$ via \eqref{eq:rls}.
+    \STATE Stop upon target exposure convergence or settled hold.
+\ENDFOR
+\end{algorithmic}
+\end{algorithm}
+
+% ============================================================================
+\section{Experiments and Physical Validation Protocol}\label{Sec:experiments}
+% ============================================================================
+
+\subsection{Dual 3-D FEM Simulation Benchmarks and Baselines}
+Simulation experiments are conducted on two CPU-only 3-D corotational tetrahedral FEM benchmarks in SOFA v26.06 using a standard clinical oblique laparoscope ($\delta = 30^\circ$). Benchmark~1 (B1) models a deformable tissue flap overlying a fascia-coupled ROI ($F_{\max}=0.30$~N, $\varepsilon_{\text{safe}}=0.35$) across four abdominal ports (\texttt{U\_mid}, \texttt{U\_left}, \texttt{U\_right}, \texttt{L\_low}). Benchmark~2 (B2), illustrated in Fig.~\ref{fig:b2_gallery}, models a 540-tetrahedron pear-shaped gallbladder on a curved liver bed with bidirectional \texttt{SpringForceField} fascia coupling (nominal $\kappa=1$) to a yellow cystic duct and red cystic artery ($F_{\max}=1.50$~N, $\varepsilon_{\text{safe}}=0.60$), evaluated on standard (\texttt{U\_mid}) and constrained low-access (\texttt{L\_low}) ports. Testing both open and constrained ports verifies non-degradation on standard access while isolating gains under restrictive trocar geometry.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{figure/Fig3_b2_gallery.pdf}
+\caption{Benchmark~2 anatomical gallery rendered through the 30$^\circ$ rigid laparoscope with capped cystic duct (yellow) and artery (red): (a) initial rest occlusion, (b) proposed controller on constrained port \texttt{L\_low}, (c) proposed controller on open port \texttt{U\_mid}, and (d) excessive retraction inducing fascia drag and rotation.}
+\label{fig:b2_gallery}
+\end{figure*}
+
+Six strategies are evaluated over 10 randomized seeds per condition (360 trials): Fixed Scope (\texttt{B\_fixed}), Serial Retract-Then-Frame (\texttt{B\_serial\_fair}), offline Rollback finite-difference QP (FD-QP; \texttt{C\_pareto} and \texttt{C\_pareto\_3d}), Ours w/o DT-CBF (\texttt{C\_adaptive\_nocbf}), and Ours Full (\texttt{C\_adaptive\_cbf}).
+
+\subsection{Curated Dual-Benchmark Comparison}
+
+\begin{table}[!t]
+\centering
+\caption{Dual-Benchmark Performance Comparison Across 10 Randomized Seeds (Nominal Coupling $\kappa=1$, 30$^\circ$ Scope; Best Real-Time Safe Values in Bold).}
+\label{tab:b2_main}
+\footnotesize
+\setlength{\tabcolsep}{0pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lccccc}
+\toprule
+\textbf{Method} & \textbf{$V\uparrow$} & \textbf{Cov$\uparrow$} & \makecell{\textbf{$F_{\text{fin}}$}\\\textbf{(N)$\downarrow$}} & \makecell{\textbf{Safe}\\\textbf{(\%)$\uparrow$}} & \makecell{\textbf{Time}\\\textbf{(ms)$\downarrow$}} \\
+\midrule
+\multicolumn{6}{l}{\textit{B1 (3-D Flap): Constrained Port (\texttt{L\_low})}} \\
+Fixed Scope & 0.201 & 0.44 & 0.15 & 40 & 28.2 \\
+Serial (Fair) & 0.468 & 0.73 & 0.15 & 60 & 30.7 \\
+Rollback FD-QP & 0.704 & 0.98 & 0.09 & 100 & 161.8 \\
+\textbf{Ours (Full)} & \textbf{0.723} & \textbf{1.00} & 0.11 & \textbf{100} & \textbf{34.8} \\
+\midrule
+\multicolumn{6}{l}{\textit{B2 (Gallbladder): Constrained Port (\texttt{L\_low})}} \\
+Fixed Scope & 0.255 & 0.65 & 1.15 & 70 & 54.7 \\
+Serial (Fair) & 0.660 & 0.99 & 1.15 & 70 & 40.5 \\
+Rollback FD-QP & 0.598 & 0.86 & 0.77 & 100 & 283.3 \\
+Ours (No CBF) & 0.702 & 0.97 & 1.43 & 70 & 48.6 \\
+\textbf{Ours (Full)} & \textbf{0.667} & \textbf{1.00} & \textbf{0.95} & \textbf{100} & \textbf{41.4} \\
+\midrule
+\multicolumn{6}{l}{\textit{B2 (Gallbladder): Open Standard Port (\texttt{U\_mid})}} \\
+Serial (Fair) & 0.842 & 0.93 & 1.04 & 100 & 42.4 \\
+Ours (No CBF) & 0.858 & 0.89 & 2.03 & 30 & 45.1 \\
+\textbf{Ours (Full)} & \textbf{0.826} & \textbf{0.88} & 1.14 & \textbf{100} & \textbf{53.5} \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+Table~\ref{tab:b2_main} and Fig.~\ref{fig:compare} report main comparison results across both benchmarks. Only the full proposed method maintains 100\% hard-constraint satisfaction (60/60) across every B1 and B2 port in real time. On constrained B2 \texttt{L\_low}, it improves over Serial (Fair) with 17\% lower steady force (0.95 vs 1.15~N), 100\% vs 70\% safety, and higher visibility (0.667 vs 0.660), while outperforming Rollback FD-QP (3-D) in coverage (1.00 vs 0.86) and visibility (0.667 vs 0.598) at 6.8$\times$ higher speed (41.4 vs 283.3~ms/step). On open \texttt{U\_mid}, visibility remains comparable to Serial (Fair) (0.826 vs 0.842) while avoiding the 2.03~N force overrun (30\% safety) observed without DT-CBF.
+
+To guard against metric circularity, we additionally evaluated two objective-independent clinical metrics on the B2 final states under the calibrated stereo projection ($1280\times 720$, $f = 791.1$~px): median 2-D duct--artery pixel separation and dual $\ge 5$~mm unoccluded clip-window feasibility at $2.0$~mm anatomical clearance. Across all 20 B2 trials (\texttt{L\_low} and \texttt{U\_mid}), Ours (Full) achieves the largest duct--artery separation (122.2~px, 7.91~mm; paired Wilcoxon $p < 10^{-5}$ vs Fixed 93.7~px, $p = 0.015$ vs Serial 114.7~px, and $p = 0.014$ vs Rollback FD-QP 110.5~px) and 100\% (20/20) dual clip-window feasibility. On constrained \texttt{L\_low}, it attains 100\% visibility on both vessels, 167.1~px (8.59~mm) separation, and 100\% $\ge 15$~px clinical resolvability while maintaining 100\% hard safety (versus 70\% for Fixed and Serial).
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{figure/Fig4_compare.pdf}
+\caption{Compact dual-benchmark comparison of visibility, final force, hard-constraint pass rate, and per-step runtime. The full method is the only real-time strategy at 100\% safety across all shown ports.}
+\label{fig:compare}
+\end{figure*}
+
+\subsection{Full-Stack Component Ablations and RLS Sensitivity}
+
+\begin{table}[!t]
+\centering
+\caption{Full-Stack Component Ablations and RLS Sensitivity on B2 \texttt{L\_low} (10 Seeds; Paired Wilcoxon $p$ vs Full Model).}
+\label{tab:ablations}
+\footnotesize
+\setlength{\tabcolsep}{0pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lccccc}
+\toprule
+\textbf{Variant} & \makecell{\textbf{$V\uparrow$}\\\textbf{($p$)}} & \textbf{Cov$\uparrow$} & \makecell{\textbf{$F_{\text{pk}}$}\\\textbf{(N)$\downarrow$}} & \makecell{\textbf{Safe}\\\textbf{(\%)$\uparrow$}} & \makecell{\textbf{Cam}\\\textbf{($^\circ$)$\downarrow$}} \\
+\midrule
+\textbf{Ours (Full)} & \textbf{0.667} (---) & \textbf{1.00} & \textbf{0.95} & \textbf{100} & \textbf{3.8} \\
+w/o Slow Layer & 0.000 (.002) & 0.00 & 1.52 & 60 & 3.5 \\
+w/o 2-D Denoise & 0.298 (.010) & 0.49 & 1.39 & 50 & 227.8 \\
+w/o Concave $\tilde{r}_{\text{cov}}$ & 0.676 (.590) & 1.00 & 0.97 & 100 & 3.9 \\
+w/o Arc Cone & 0.642 (.922) & 0.89 & 1.25 & 100 & 4.8 \\
+w/o DT-CBF & 0.702 (.010) & 0.97 & 1.48 & 70 & 4.1 \\
+\midrule
+RLS ($\lambda=0.80$) & 0.677 (.438) & 1.00 & 0.97 & 100 & 3.7 \\
+RLS ($\lambda=0.98$) & 0.668 (.625) & 1.00 & 0.92 & 100 & 3.8 \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{figure/Fig5_ablations.pdf}
+\caption{Full-stack component and RLS-$\lambda$ ablations on B2 \texttt{L\_low} (10 seeds): slow-layer collapse, 60$\times$ camera jitter without 2-D denoising, 70\% safety without DT-CBF, and 31\% peak-force increase without the arc cone.}
+\label{fig:ablations}
+\end{figure*}
+
+Table~\ref{tab:ablations} and Fig.~\ref{fig:ablations} isolate the contribution of each module on B2 \texttt{L\_low}. Removing slow-layer fundus selection collapses exposure completely ($V=0.000$, $p=0.002$). Removing 2-D centering and binary-row suppression (directly testing Proposition~1) increases cumulative camera angular travel by 60$\times$ ($227.8^\circ$ vs $3.8^\circ$, $p=0.002$) and drops safety to 50\%. Removing DT-CBF lowers safety to 70\% with peak force rising to 1.48~N ($p=0.010$), whereas removing the inextensible-arc cone raises peak force by 31\% (1.25 vs 0.95~N, $p=0.010$) and reduces coverage to 0.89. Concave exposure shaping yields no statistically significant gain in final visibility ($p=0.59$), though it shortens convergence (12.8 vs 14.9 steps). Varying $\lambda \in \{0.80, 0.90, 0.98\}$ preserves 100\% safety and 1.00 coverage with no significant difference in $V$ ($p > 0.43$).
+
+\subsection{Empirical Verification of Theorem~1 at Exact Physical Limits}
+
+\begin{table}[!t]
+\centering
+\caption{Nominal ($\delta=0$), Active-Subspace Robust DT-CBF (Theorem~1), and Unprojected Full-$\bm{P}$ Ablation at Exact Physical Limits ($1.50$~N, $0.60$ Strain, $0.50$~mm Clearance; 10 Seeds).}
+\label{tab:robust_cbf}
+\footnotesize
+\setlength{\tabcolsep}{0pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lccccc}
+\toprule
+\textbf{Barrier} & \textbf{$V\uparrow$} & \textbf{Cov$\uparrow$} & \makecell{\textbf{$F_{\text{pk}}$ (max)}\\\textbf{(N)$\downarrow$}} & \textbf{Breach$\downarrow$} & \makecell{\textbf{Safe}\\\textbf{(\%)$\uparrow$}} \\
+\midrule
+\multicolumn{6}{l}{\textit{B2: Constrained Port (\texttt{L\_low})}} \\
+Nominal ($\delta=0$) & 0.662 & 1.00 & 0.95 (1.40) & 0/10 & 100 \\
+Full-$\bm{P}$ ($\beta=1$) & 0.646 & 0.96 & 0.92 (1.30) & 0/10 & 100 \\
+\textbf{Robust (Thm.~1)} & \textbf{0.680} & \textbf{1.00} & 0.97 (1.39) & \textbf{0/10} & \textbf{100} \\
+\midrule
+\multicolumn{6}{l}{\textit{B2: Open Standard Port (\texttt{U\_mid})}} \\
+Nominal ($\delta=0$) & 0.900 & 0.96 & 1.21 (1.49) & 1/10 ($\varepsilon$) & 90 \\
+Full-$\bm{P}$ ($\beta=1$) & 0.760 & 0.80 & 1.06 (1.30) & 0/10 & 100 \\
+\textbf{Robust (Thm.~1)} & 0.812 & 0.86 & \textbf{1.12 (1.38)} & \textbf{0/10} & \textbf{100} \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+Table~\ref{tab:robust_cbf} directly tests Theorem~1 across B2 trials configured at the exact physical hard limits ($F_{\max}=1.50$~N, $\varepsilon_{\text{safe}}=0.60$, $d_{\text{safe}}=0.50$~mm) without manual static margin tightening. On \texttt{U\_mid}, Nominal DT-CBF ($\delta_{i,k}=0$) drives peak force to $1.492$~N and breaches the $0.60$ strain limit in 1/10 trials (90\% safety) due to discrete-time linearization error. Active-Subspace Robust DT-CBF ($\beta\in\{0.5, 1.0, 1.5\}$) adapts its margin automatically from $\bm{P}_{\mathcal{A},k}$, eliminating all violations (100\% safety across B1 \texttt{L\_low}, B2 \texttt{L\_low}, and B2 \texttt{U\_mid}) while reaching higher visibility on \texttt{L\_low} (0.680 vs 0.662 at 41.4~ms/step for $\beta=1.0$). Omitting the active-subspace projection (Full-$\bm{P}$ using $\lambda_{\max}(\bm{P}_k)$ directly) inflates the margin via unexcited locked axes, reducing visibility from 0.680 to 0.646 on \texttt{L\_low} and from 0.812 to 0.760 on \texttt{U\_mid} (coverage 0.86 to 0.80, steps 18.7 to 21.6), which empirically confirms the projection step in Theorem~1.
+
+We further stress-tested Theorem~1 under observation perturbations and out-of-distribution tissue mechanics without retuning controller parameters, evaluating all safety metrics on the true noiseless SOFA state. Across 240 sensor-noise trials on B2, hardware-nominal stereo/force noise ($\sigma_{\bm{O}}=0.5$~mm, $\sigma_F=0.02$~N) preserves 100\% safety for Robust DT-CBF on both ports (versus 90\% Nominal on \texttt{U\_mid}). Under 2$\times$ noise with a 50~ms (one-step) visual delay, Nominal safety drops to 50\% on \texttt{L\_low} (peak force $1.75$~N), whereas Robust DT-CBF maintains 90\% on \texttt{L\_low} and 100\% on \texttt{U\_mid}; even under 3$\times$ noise with delay and 10\% 3~mm visual outliers, Robust ($\beta=1.5$) sustains 90\% on \texttt{L\_low} ($1.42$~N peak) and 100\% on \texttt{U\_mid}. Across 960 cross-subject trials spanning Young's modulus $E\in\{0.5\times, 1\times, 2\times, 3\times\}$ and fascia coupling $\kappa\in\{0, 0.5, 1, 2\}$, Robust DT-CBF ($\beta=1.0$) averages 95.0\% safety (minimum 80\%, reaching 90\% versus 0\% Nominal and 50\% Serial on the softest high-coupling case $0.5\times E, 2\times\kappa$ on \texttt{U\_mid}), compared with 77.2\% for Nominal and 80.0\% for Serial. Under an abrupt $3\times$ mid-trial fascia stiffening at $k=5$ (60 trials), Robust DT-CBF ($\beta\in\{1.0, 1.5\}$) maintains 100\% safety on both \texttt{L\_low} and \texttt{U\_mid}, whereas Nominal drops to 70\% and 40\%. Finally, to verify that the framework does not rely on a fixed world-axis alignment, we tested 20 randomized gallbladder yaw orientations ($\psi\in[-45^\circ, +45^\circ]$ on \texttt{U\_mid}, with random translation and modulus) without passing ground-truth $\psi$ to the controller: principal component analysis (PCA) on the observed surface point cloud recovered the neck--fundus axis to $0.23^\circ$ error, the slow layer selected the fundus in 20/20 trials, and the unlocked 7-DoF Robust DT-CBF ($\beta=1.0$) with local-axis arc cone achieved 20/20 (100\%) hard safety (max peak force $1.42$~N, worst strain $0.54$), 100\% median (87.7\% mean) coverage, and $0.619$ mean visibility at $45.9$~ms/step.
+
+\textit{Assumption Boundaries and Operational Safeguards:} Because Theorem~1 relies on local $C^1$ smoothness and bounded Jacobian error within the RLS ellipsoid (Assumption~\ref{assump:uncertainty}), three boundary regimes require explicit operational handling. First, during abrupt parameter changes such as the $3\times$ mid-trial stiffness shock above, the forgetting factor ($\lambda=0.90$) and innovation RMS $\hat{\bm{\sigma}}_k$ inflate $\delta_{i,k}$ automatically once motion excites the updated stiffness; however, if commanded increments drop below the RLS excitation threshold ($\|\Delta \bm{p}_k\|_2 < 0.15$~mm), innovation updates pause and safety relies on the QP slack penalty $\bm{\xi}$, event-triggered $2.5$~mm micro-pulses, and low-level hardware force limits. Second, non-convex self-contact between the grasper shaft and curved organ wall during initial unfolding violates local $C^1$ smoothness, which motivates restricting the online clearance channel to the continuous pair $d_{\text{clear}}$ (Section~\ref{Sec:method}); under severe grasp slip or tissue tearing on physical organs, the local linear model becomes invalid and the event monitor must halt continuous servoing and fall back to slow-layer re-grasping rather than extrapolating. Third, while $\beta\in[1.0, 1.5]$ absorbs hardware-nominal noise and 50~ms delay, deploying under severe visual outliers or complete initial occlusion requires temporal filtering and blind-lift gating in the visual front end before engaging visual centering.
+
+\subsection{Dual-Arm Kinematic Verification and Physical Validation Protocol}
+Physical validation targets a calibrated heterogeneous dual-arm laparoscopic testbed (inter-base spacing $1.177$~m) matching the simulated degrees of freedom: a 7-DoF KUKA LBR iiwa 7 R800 CR arm on a $175$~mm pedestal holding a calibrated stereo 30$^\circ$ rigid laparoscope ($375$~mm shaft, enforcing the trocar RCM via joint redundancy) paired with a 6-DoF Universal Robots UR5 arm carrying a 4-DoF dVRK 420048 long-tip forceps ($420$~mm shaft, $577.9$~mm adapter-to-tip reach) and wrist-mounted 6-axis force/torque sensor. The stereo laparoscope provides dual $1280\times 720$ rectified streams with a $4.16$~mm baseline and $791.1$~px focal length ($77.9^\circ \times 48.9^\circ$ FoV), delivering $\sim 0.34$~mm theoretical depth resolution at $75$~mm standoff via real-time stereo matching (SGBM-WLS / CREStereo) for online estimation of $\bm{O}$, $d_{\text{clear}}$, and surface visual strain proxies, while joint kinematics provide $\Delta \bm{p}_g$, $h_{\text{lift}}$, and $d_{\text{sight-rod}}$.
+
+Before wet-lab deployment, all 20 closed-loop B2 trajectories (341 frames across \texttt{L\_low} and \texttt{U\_mid}) were replayed on the calibrated dual-arm Unified Robot Description Format (URDF) model with sliding-shaft RCM constraints and a conservative collision envelope around the forceps drive adapter. Both arms achieved 20/20 (100\%) inverse-kinematic feasibility with sub-millimeter accuracy (KUKA max tip/RCM error $0.0002$/$0.0002$~mm; UR5+420048 max tip/RCM error $0.0006$/$0.0002$~mm), positive joint-limit margins ($7.24^\circ$ KUKA, $27.13^\circ$ UR5+420048), non-singular manipulability, and $6.23$~mm minimum collision-free instrument clearance across the surgical workspace.
+
+Benchtop and ex-vivo experiments will proceed in two tiers. In Tier~1, a multi-layer Ecoflex 00-30 silicone gallbladder bonded via silicone fascia strips to a curved liver bed over color-coded cystic duct and artery phantoms will test (i) online RLS Jacobian accuracy under real sensing noise (target $<15\%$ prediction error within 3--5 steps without offline FEM calibration), (ii) multi-port comparison of Fixed Scope, Serial (Fair), and Robust DT-CBF across \texttt{U\_mid} and \texttt{L\_low} ($n=10$ each; target $\ge 95\%$ force-limit compliance and $\ge 20\%$ lower peak force than serial on \texttt{L\_low}), (iii) stiffness-shock stress tests by clamping fascia strips mid-trial under $F_{\max}\in\{1.0, 1.5\}$~N, and (iv) orientation-generalization trials on a rotary phantom base ($\psi\in\{-30^\circ, 0^\circ, +30^\circ\}$) using stereo point-cloud PCA to lock the fundus grasp without manual pose calibration. In Tier~2, freshly excised ex-vivo porcine liver--gallbladder specimens ($n=10$) will be evaluated using three external metrics excluded from the control objective: 2-D duct--artery pixel separation, unoccluded $\ge 5$~mm clip-window feasibility, and blinded hepatobiliary surgeon Strasberg CVS scores (0--6) together with downstream clipping completion.
+
+% ============================================================================
+\section{Conclusion}\label{Sec:conclusion}
+% ============================================================================
+This article formulated autonomous surgical exposure as a coupled 7-DoF soft-tissue retraction and active laparoscope co-optimization problem under self-induced fascia coupling. Decoupling 7-D $C^1$-smooth online RLS identification from analytical RCM camera kinematics with 2-D signed centering guarantees origin smoothness and uniform Hessian conditioning across binary occlusion boundaries (Proposition~1), while active-subspace covariance-tightened DT-CBFs guarantee forward invariance under unknown nonlinear tissue mechanics and online Jacobian error (Theorem~1). Across two 3-D finite-element SOFA benchmarks, the controller maintains 100\% hard-constraint satisfaction at 19--29~Hz, runs 4.6--6.8$\times$ faster than rollback FD-QP, and cuts camera travel by 60$\times$. Executing the silicone-phantom and ex-vivo porcine protocol on the KUKA iiwa 7 R800 CR and UR5 stereo-laparoscope platform constitutes the immediate next step.
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+\end{document}

@@ -1,0 +1,131 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="forceps_420048_with_adapter">
+  <link name="base_link">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/base_link.stl" />
+      </geometry>
+      <material name="lightblue">
+        <color rgba="0.62 0.79 0.92 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="roll_link">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/rod_link.stl" />
+      </geometry>
+      <material name="black">
+        <color rgba="0.09 0.09 0.10 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/roll_link.stl" />
+      </geometry>
+      <material name="silver">
+        <color rgba="0.82 0.84 0.87 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="pitch_link">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/pitch_link.stl" />
+      </geometry>
+      <material name="silver">
+        <color rgba="0.82 0.84 0.87 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="yaw_link">
+  </link>
+  <link name="jaw_frame">
+  </link>
+  <link name="jaw_left_link">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/jaw_left_link.stl" />
+      </geometry>
+      <material name="silver">
+        <color rgba="0.82 0.84 0.87 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="jaw_right_link">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/jaw_right_link.stl" />
+      </geometry>
+      <material name="silver">
+        <color rgba="0.82 0.84 0.87 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="adapter_base">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/adapter_base.stl" />
+      </geometry>
+      <material name="black">
+        <color rgba="0.09 0.09 0.10 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="roll" type="revolute">
+    <parent link="base_link" />
+    <child link="roll_link" />
+    <origin xyz="0 0 0.4704" rpy="0 -0 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-4.53786" upper="4.53786" effort="0.33" velocity="3.0" />
+  </joint>
+  <joint name="pitch" type="revolute">
+    <parent link="roll_link" />
+    <child link="pitch_link" />
+    <origin xyz="0 0 0" rpy="-1.5708 -1.5707927 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-1.39626" upper="1.39626" effort="0.25" velocity="3.0" />
+  </joint>
+  <joint name="yaw" type="revolute">
+    <parent link="pitch_link" />
+    <child link="yaw_link" />
+    <origin xyz="0.0091 0 0" rpy="-1.5708 -1.5707927 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-1.39626" upper="1.39626" effort="0.2" velocity="3.0" />
+  </joint>
+  <joint name="jaw" type="revolute">
+    <parent link="yaw_link" />
+    <child link="jaw_frame" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-0.349066" upper="1.39626" effort="0.16" velocity="3.0" />
+  </joint>
+  <joint name="jaw_left" type="revolute">
+    <parent link="yaw_link" />
+    <child link="jaw_left_link" />
+    <origin xyz="0 0 0.00195" rpy="0 0 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-0.349066" upper="1.39626" effort="0.16" velocity="3.0" />
+    <mimic joint="jaw" multiplier="0.5" offset="0" />
+  </joint>
+  <joint name="jaw_right" type="revolute">
+    <parent link="yaw_link" />
+    <child link="jaw_right_link" />
+    <origin xyz="-0 0 -0.00195" rpy="3.1415927 0 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-0.349066" upper="1.39626" effort="0.16" velocity="3.0" />
+    <mimic joint="jaw" multiplier="0.5" offset="0" />
+  </joint>
+  <joint name="tool_mount" type="fixed">
+    <parent link="adapter_base" />
+    <child link="base_link" />
+    <origin xyz="0 0 0.074400" rpy="0 0 0" />
+  </joint>
+</robot>

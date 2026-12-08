@@ -1,0 +1,783 @@
+<robot name="touchx_dual_arm">
+  <link name="world" />
+  <gazebo reference="kuka_lbr_link_0">
+    <mu1>0.2</mu1>
+    <mu2>0.2</mu2>
+  </gazebo>
+  <gazebo reference="kuka_lbr_A1">
+    <implicitSpringDamper>true</implicitSpringDamper>
+    <provideFeedback>true</provideFeedback>
+  </gazebo>
+  <gazebo reference="kuka_lbr_link_1">
+    <mu1>0.2</mu1>
+    <mu2>0.2</mu2>
+  </gazebo>
+  <gazebo reference="kuka_lbr_A2">
+    <implicitSpringDamper>true</implicitSpringDamper>
+    <provideFeedback>true</provideFeedback>
+  </gazebo>
+  <gazebo reference="kuka_lbr_link_2">
+    <mu1>0.2</mu1>
+    <mu2>0.2</mu2>
+  </gazebo>
+  <gazebo reference="kuka_lbr_A3">
+    <implicitSpringDamper>true</implicitSpringDamper>
+    <provideFeedback>true</provideFeedback>
+  </gazebo>
+  <gazebo reference="kuka_lbr_link_3">
+    <mu1>0.2</mu1>
+    <mu2>0.2</mu2>
+  </gazebo>
+  <gazebo reference="kuka_lbr_A4">
+    <implicitSpringDamper>true</implicitSpringDamper>
+    <provideFeedback>true</provideFeedback>
+  </gazebo>
+  <gazebo reference="kuka_lbr_link_4">
+    <mu1>0.2</mu1>
+    <mu2>0.2</mu2>
+  </gazebo>
+  <gazebo reference="kuka_lbr_A5">
+    <implicitSpringDamper>true</implicitSpringDamper>
+    <provideFeedback>true</provideFeedback>
+  </gazebo>
+  <gazebo reference="kuka_lbr_link_5">
+    <mu1>0.2</mu1>
+    <mu2>0.2</mu2>
+  </gazebo>
+  <gazebo reference="kuka_lbr_A6">
+    <implicitSpringDamper>true</implicitSpringDamper>
+    <provideFeedback>true</provideFeedback>
+  </gazebo>
+  <gazebo reference="kuka_lbr_link_6">
+    <mu1>0.2</mu1>
+    <mu2>0.2</mu2>
+  </gazebo>
+  <gazebo reference="kuka_lbr_A7">
+    <implicitSpringDamper>true</implicitSpringDamper>
+    <provideFeedback>true</provideFeedback>
+  </gazebo>
+  <gazebo reference="kuka_lbr_link_7">
+    <mu1>0.2</mu1>
+    <mu2>0.2</mu2>
+  </gazebo>
+  <link name="kuka_lbr_link_0">
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.012857 0.0 0.069964" />
+      <mass value="4.855658" />
+      <inertia ixx="0.017839" ixy="0.0" ixz="0.000781" iyy="0.022294" iyz="0.0" izz="0.021334" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="models/kuka_iiwa7_scope/meshes/kuka7/visual/link_0.dae" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="models/kuka_iiwa7_scope/meshes/kuka7/collision/link_0.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="kuka_lbr_A1" type="revolute">
+    <origin rpy="0 0 0" xyz="0.0 0.0 0.1475" />
+    <parent link="kuka_lbr_link_0" />
+    <child link="kuka_lbr_link_1" />
+    <axis xyz="0.0 0.0 1.0" />
+    <limit effort="200" lower="-2.949606435870417" upper="2.949606435870417" velocity="1.710422666954443" />
+    <safety_controller k_position="19.6" k_velocity="10" soft_lower_limit="-2.949606435870417" soft_upper_limit="2.949606435870417" />
+    <dynamics damping="10.0" friction="0.1" />
+  </joint>
+  <link name="kuka_lbr_link_1">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.0 -0.034819 0.123299" />
+      <mass value="3.394011" />
+      <inertia ixx="0.021383" ixy="0.0" ixz="0.0" iyy="0.020403" iyz="0.003797" izz="0.007563" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0.0 0.0 -0.1475" />
+      <geometry>
+        <mesh filename="models/kuka_iiwa7_scope/meshes/kuka7/visual/link_1.dae" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0.0 0.0 -0.1475" />
+      <geometry>
+        <mesh filename="models/kuka_iiwa7_scope/meshes/kuka7/collision/link_1.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="kuka_lbr_A2" type="revolute">
+    <origin rpy="0 0 0" xyz="0.0 -0.0105 0.1925" />
+    <parent link="kuka_lbr_link_1" />
+    <child link="kuka_lbr_link_2" />
+    <axis xyz="0.0 1.0 0.0" />
+    <limit effort="200" lower="-2.076941809873252" upper="2.076941809873252" velocity="1.710422666954443" />
+    <safety_controller k_position="19.6" k_velocity="10" soft_lower_limit="-2.076941809873252" soft_upper_limit="2.076941809873252" />
+    <dynamics damping="10.0" friction="0.1" />
+  </joint>
+  <link name="kuka_lbr_link_2">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.0 0.039793 0.086944" />
+      <mass value="4.031991" />
+      <inertia ixx="0.031697" ixy="0.0" ixz="0.0" iyy="0.03008" iyz="0.005889" izz="0.009666" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0.0 0.0105 -0.34" />
+      <geometry>
+        <mesh filename="models/kuka_iiwa7_scope/meshes/kuka7/visual/link_2.dae" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0.0 0.0105 -0.34" />
+      <geometry>
+        <mesh filename="models/kuka_iiwa7_scope/meshes/kuka7/collision/link_2.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="kuka_lbr_A3" type="revolute">
+    <origin rpy="0 0 0" xyz="0.0 0.0105 0.2075" />
+    <parent link="kuka_lbr_link_2" />
+    <child link="kuka_lbr_link_3" />
+    <axis xyz="0.0 0.0 1.0" />
+    <limit effort="200" lower="-2.949606435870417" upper="2.949606435870417" velocity="1.7453292519943295" />
+    <safety_controller k_position="20.0" k_velocity="10" soft_lower_limit="-2.949606435870417" soft_upper_limit="2.949606435870417" />
+    <dynamics damping="10.0" friction="0.1" />
+  </joint>
+  <link name="kuka_lbr_link_3">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.0 0.034819 0.123299" />
+      <mass value="3.394011" />
+      <inertia ixx="0.021383" ixy="0.0" ixz="0.0" iyy="0.020403" iyz="-0.003797" izz="0.007563" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0.0 0.0 -0.5475" />
+      <geometry>
+        <mesh filename="models/kuka_iiwa7_scope/meshes/kuka7/visual/link_3.dae" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0.0 0.0 -0.5475" />
+      <geometry>
+        <mesh filename="models/kuka_iiwa7_scope/meshes/kuka7/collision/link_3.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="kuka_lbr_A4" type="revolute">
+    <origin rpy="0 0 0" xyz="0.0 0.0105 0.1925" />
+    <parent link="kuka_lbr_link_3" />
+    <child link="kuka_lbr_link_4" />
+    <axis xyz="0.0 -1.0 0.0" />
+    <limit effort="200" lower="-2.076941809873252" upper="2.076941809873252" velocity="2.2689280275926285" />
+    <safety_controller k_position="26.0" k_velocity="10" soft_lower_limit="-2.076941809873252" soft_upper_limit="2.076941809873252" />
+    <dynamics damping="10.0" friction="0.1" />
+  </joint>
+  <link name="kuka_lbr_link_4">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.0 -0.039793 0.086944" />
+      <mass value="4.031989" />
+      <inertia ixx="0.031695" ixy="0.0" ixz="0.0" iyy="0.030079" iyz="-0.005889" izz="0.009665" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0.0 -0.0105 -0.74" />
+      <geometry>
+        <mesh filename="models/kuka_iiwa7_scope/meshes/kuka7/visual/link_4.dae" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0.0 -0.0105 -0.74" />
+      <geometry>
+        <mesh filename="models/kuka_iiwa7_scope/meshes/kuka7/collision/link_4.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="kuka_lbr_A5" type="revolute">
+    <origin rpy="0 0 0" xyz="0.0 -0.0105 0.2075" />
+    <parent link="kuka_lbr_link_4" />
+    <child link="kuka_lbr_link_5" />
+    <axis xyz="0.0 0.0 1.0" />
+    <limit effort="200" lower="-2.949606435870417" upper="2.949606435870417" velocity="2.443460952792061" />
+    <safety_controller k_position="28.0" k_velocity="10" soft_lower_limit="-2.949606435870417" soft_upper_limit="2.949606435870417" />
+    <dynamics damping="10.0" friction="0.1" />
+  </joint>
+  <link name="kuka_lbr_link_5">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.0 -0.029824 0.076267" />
+      <mass value="1.529239" />
+      <inertia ixx="0.008485" ixy="0.0" ixz="0.0" iyy="0.007136" iyz="0.002806" izz="0.003848" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0.0 0.0 -0.9475" />
+      <geometry>
+        <mesh filename="models/kuka_iiwa7_scope/meshes/kuka7/visual/link_5.dae" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0.0 0.0 -0.9475" />
+      <geometry>
+        <mesh filename="models/kuka_iiwa7_scope/meshes/kuka7/collision/link_5.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="kuka_lbr_A6" type="revolute">
+    <origin rpy="0 0 0" xyz="0.0 -0.0707 0.1925" />
+    <parent link="kuka_lbr_link_5" />
+    <child link="kuka_lbr_link_6" />
+    <axis xyz="0.0 1.0 0.0" />
+    <limit effort="200" lower="-2.076941809873252" upper="2.076941809873252" velocity="3.141592653589793" />
+    <safety_controller k_position="36.0" k_velocity="10" soft_lower_limit="-2.076941809873252" soft_upper_limit="2.076941809873252" />
+    <dynamics damping="10.0" friction="0.1" />
+  </joint>
+  <link name="kuka_lbr_link_6">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.0 0.07102 0.00495" />
+      <mass value="2.403626" />
+      <inertia ixx="0.007067" ixy="0.0" ixz="0.0" iyy="0.006804" iyz="0.000311" izz="0.004629" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0.0 0.0707 -1.14" />
+      <geometry>
+        <mesh filename="models/kuka_iiwa7_scope/meshes/kuka7/visual/link_6.dae" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0.0 0.0707 -1.14" />
+      <geometry>
+        <mesh filename="models/kuka_iiwa7_scope/meshes/kuka7/collision/link_6.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="kuka_lbr_A7" type="revolute">
+    <origin rpy="0 0 0" xyz="0.0 0.0707 0.091" />
+    <parent link="kuka_lbr_link_6" />
+    <child link="kuka_lbr_link_7" />
+    <axis xyz="0.0 0.0 1.0" />
+    <limit effort="200" lower="-3.036872898470133" upper="3.036872898470133" velocity="3.141592653589793" />
+    <safety_controller k_position="36.0" k_velocity="10" soft_lower_limit="-3.036872898470133" soft_upper_limit="3.036872898470133" />
+    <dynamics damping="10.0" friction="0.1" />
+  </joint>
+  <link name="kuka_lbr_link_7">
+    <inertial>
+      <origin rpy="0 0 0" xyz="3.0000e-06 -2.0000e-06 1.3782e-02" />
+      <mass value="0.259474" />
+      <inertia ixx="0.000171" ixy="0.0" ixz="0.0" iyy="0.000171" iyz="0.0" izz="0.000299" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0.0 0.0 -1.231" />
+      <geometry>
+        <mesh filename="models/kuka_iiwa7_scope/meshes/kuka7/visual/link_7.dae" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0.0 0.0 -1.231" />
+      <geometry>
+        <mesh filename="models/kuka_iiwa7_scope/meshes/kuka7/collision/link_7.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="kuka_lbr_joint_ee" type="fixed">
+    <parent link="kuka_lbr_link_7" />
+    <child link="kuka_lbr_link_ee" />
+    <origin rpy="0 0 0" xyz="0 0 0.035" />
+  </joint>
+  <link name="kuka_lbr_link_ee">
+        </link>
+  <link name="kuka_scope_shaft">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.15" />
+      <inertia ixx="0.00175781" ixy="0" ixz="0" iyy="0.00175781" iyz="0" izz="2.7e-06" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0.1875" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.006" length="0.375" />
+      </geometry>
+      <material name="scope_steel">
+        <color rgba="0.82 0.85 0.88 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.1875" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.006" length="0.375" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="kuka_scope_tip">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.0001" />
+      <inertia ixx="1e-09" ixy="0" ixz="0" iyy="1e-09" iyz="0" izz="1e-09" />
+    </inertial>
+    <visual>
+      <geometry>
+        <sphere radius="0.003" />
+      </geometry>
+      <material name="scope_tip_mat">
+        <color rgba="0.3 0.95 0.6 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="kuka_scope_rcm">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="1e-06" />
+      <inertia ixx="1e-12" ixy="0" ixz="0" iyy="1e-12" iyz="0" izz="1e-12" />
+    </inertial>
+  </link>
+  <link name="kuka_scope_connector">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="models/kuka_iiwa7_scope/meshes/connector.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="scope_black">
+        <color rgba="0.09 0.09 0.10 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="kuka_lbr_scope_mount" type="fixed">
+    <parent link="kuka_lbr_link_ee" />
+    <child link="kuka_scope_shaft" />
+    <origin xyz="0 0 0.03" rpy="1.5707963 0 0" />
+  </joint>
+  <joint name="kuka_scope_tip_joint" type="fixed">
+    <parent link="kuka_scope_shaft" />
+    <child link="kuka_scope_tip" />
+    <origin xyz="0 0 0.375" rpy="0 0 0" />
+  </joint>
+  <joint name="kuka_scope_rcm_joint" type="fixed">
+    <parent link="kuka_scope_shaft" />
+    <child link="kuka_scope_rcm" />
+    <origin xyz="0 0 0.275" rpy="0 0 0" />
+  </joint>
+  <joint name="kuka_lbr_connector_mount" type="fixed">
+    <parent link="kuka_lbr_link_ee" />
+    <child link="kuka_scope_connector" />
+    <origin xyz="0 -0.000686 0.010686" rpy="0 -1.5707963 1.5707963" />
+  </joint>
+  <joint name="kuka_base_joint" type="fixed">
+    <parent link="world" />
+    <child link="kuka_lbr_link_0" />
+    <origin xyz="0.020000 -0.840000 0.175000" rpy="0 0 1.570796327" />
+  </joint>
+  <link name="ur_base_link" />
+  <link name="ur_base_link_inertia">
+    <visual>
+      <origin rpy="0 0 3.141592653589793" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="models/ur5/meshes/ur5/base.stl" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin rpy="0 0 3.141592653589793" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="models/ur5/meshes/ur5/base.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="4.0" />
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <inertia ixx="0.00443333156" ixy="0.0" ixz="0.0" iyy="0.00443333156" iyz="0.0" izz="0.0072" />
+    </inertial>
+  </link>
+  <link name="ur_shoulder_link">
+    <visual>
+      <origin rpy="0 0 3.141592653589793" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="models/ur5/meshes/ur5/shoulder.stl" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin rpy="0 0 3.141592653589793" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="models/ur5/meshes/ur5/shoulder.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="3.7" />
+      <origin rpy="0 0 0" xyz="0.0 -0.00193 -0.02561" />
+      <inertia ixx="0.014972358333333331" ixy="0" ixz="0" iyy="0.014972358333333331" iyz="0" izz="0.01040625" />
+    </inertial>
+  </link>
+  <link name="ur_upper_arm_link">
+    <visual>
+      <origin rpy="1.5707963267948966 0 -1.5707963267948966" xyz="0 0 0.13585" />
+      <geometry>
+        <mesh filename="models/ur5/meshes/ur5/upperarm.stl" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin rpy="1.5707963267948966 0 -1.5707963267948966" xyz="0 0 0.13585" />
+      <geometry>
+        <mesh filename="models/ur5/meshes/ur5/upperarm.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="8.393" />
+      <origin rpy="0 1.570796326794897 0" xyz="-0.2125 0.0 0.11336" />
+      <inertia ixx="0.13388583541666665" ixy="0" ixz="0" iyy="0.13388583541666665" iyz="0" izz="0.0151074" />
+    </inertial>
+  </link>
+  <link name="ur_forearm_link">
+    <visual>
+      <origin rpy="1.5707963267948966 0 -1.5707963267948966" xyz="0 0 0.0165" />
+      <geometry>
+        <mesh filename="models/ur5/meshes/ur5/forearm.stl" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin rpy="1.5707963267948966 0 -1.5707963267948966" xyz="0 0 0.0165" />
+      <geometry>
+        <mesh filename="models/ur5/meshes/ur5/forearm.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="2.33" />
+      <origin rpy="0 1.570796326794897 0" xyz="-0.24225 0.0 0.0265" />
+      <inertia ixx="0.031216803515624995" ixy="0" ixz="0" iyy="0.031216803515624995" iyz="0" izz="0.004095" />
+    </inertial>
+  </link>
+  <link name="ur_wrist_1_link">
+    <visual>
+      <origin rpy="1.5707963267948966 0 0" xyz="0 0 -0.093" />
+      <geometry>
+        <mesh filename="models/ur5/meshes/ur5/wrist1.stl" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin rpy="1.5707963267948966 0 0" xyz="0 0 -0.093" />
+      <geometry>
+        <mesh filename="models/ur5/meshes/ur5/wrist1.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="1.219" />
+      <origin rpy="0 0 0" xyz="0.0 -0.01634 -0.0018" />
+      <inertia ixx="0.002013889583333333" ixy="0" ixz="0" iyy="0.002013889583333333" iyz="0" izz="0.0021942" />
+    </inertial>
+  </link>
+  <link name="ur_wrist_2_link">
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 -0.095" />
+      <geometry>
+        <mesh filename="models/ur5/meshes/ur5/wrist2.stl" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 -0.095" />
+      <geometry>
+        <mesh filename="models/ur5/meshes/ur5/wrist2.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="1.219" />
+      <origin rpy="0 0 0" xyz="0.0 0.01634 -0.0018" />
+      <inertia ixx="0.0018310395833333333" ixy="0" ixz="0" iyy="0.0018310395833333333" iyz="0" izz="0.0021942" />
+    </inertial>
+  </link>
+  <link name="ur_wrist_3_link">
+    <visual>
+      <origin rpy="1.5707963267948966 0 0" xyz="0 0 -0.0818" />
+      <geometry>
+        <mesh filename="models/ur5/meshes/ur5/wrist3.stl" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin rpy="1.5707963267948966 0 0" xyz="0 0 -0.0818" />
+      <geometry>
+        <mesh filename="models/ur5/meshes/ur5/wrist3.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0.1879" />
+      <origin rpy="0 0 0" xyz="0.0 0.0 -0.001159" />
+      <inertia ixx="8.062475833333332e-05" ixy="0" ixz="0" iyy="8.062475833333332e-05" iyz="0" izz="0.0001321171875" />
+    </inertial>
+  </link>
+  <joint name="ur_base_link-base_link_inertia" type="fixed">
+    <parent link="ur_base_link" />
+    <child link="ur_base_link_inertia" />
+    <origin rpy="0 0 3.141592653589793" xyz="0 0 0" />
+  </joint>
+  <joint name="ur_shoulder_pan_joint" type="revolute">
+    <parent link="ur_base_link_inertia" />
+    <child link="ur_shoulder_link" />
+    <origin rpy="0 0 0" xyz="0 0 0.089159" />
+    <axis xyz="0 0 1" />
+    <limit effort="150.0" lower="-6.283185307179586" upper="6.283185307179586" velocity="3.141592653589793" />
+    <dynamics damping="0" friction="0" />
+  </joint>
+  <joint name="ur_shoulder_lift_joint" type="revolute">
+    <parent link="ur_shoulder_link" />
+    <child link="ur_upper_arm_link" />
+    <origin rpy="1.570796327 0 0" xyz="0 0 0" />
+    <axis xyz="0 0 1" />
+    <limit effort="150.0" lower="-6.283185307179586" upper="6.283185307179586" velocity="3.141592653589793" />
+    <dynamics damping="0" friction="0" />
+  </joint>
+  <joint name="ur_elbow_joint" type="revolute">
+    <parent link="ur_upper_arm_link" />
+    <child link="ur_forearm_link" />
+    <origin rpy="0 0 0" xyz="-0.425 0 0" />
+    <axis xyz="0 0 1" />
+    <limit effort="150.0" lower="-3.141592653589793" upper="3.141592653589793" velocity="3.141592653589793" />
+    <dynamics damping="0" friction="0" />
+  </joint>
+  <joint name="ur_wrist_1_joint" type="revolute">
+    <parent link="ur_forearm_link" />
+    <child link="ur_wrist_1_link" />
+    <origin rpy="0 0 0" xyz="-0.39225 0 0.10915" />
+    <axis xyz="0 0 1" />
+    <limit effort="28.0" lower="-6.283185307179586" upper="6.283185307179586" velocity="3.141592653589793" />
+    <dynamics damping="0" friction="0" />
+  </joint>
+  <joint name="ur_wrist_2_joint" type="revolute">
+    <parent link="ur_wrist_1_link" />
+    <child link="ur_wrist_2_link" />
+    <origin rpy="1.570796327 0 0" xyz="0 -0.09465 -1.941303950897609e-11" />
+    <axis xyz="0 0 1" />
+    <limit effort="28.0" lower="-6.283185307179586" upper="6.283185307179586" velocity="3.141592653589793" />
+    <dynamics damping="0" friction="0" />
+  </joint>
+  <joint name="ur_wrist_3_joint" type="revolute">
+    <parent link="ur_wrist_2_link" />
+    <child link="ur_wrist_3_link" />
+    <origin rpy="1.570796326589793 3.141592653589793 3.141592653589793" xyz="0 0.0823 -1.688001216681175e-11" />
+    <axis xyz="0 0 1" />
+    <limit effort="28.0" lower="-6.283185307179586" upper="6.283185307179586" velocity="3.141592653589793" />
+    <dynamics damping="0" friction="0" />
+  </joint>
+  <link name="ur_ft_frame" />
+  <joint name="ur_wrist_3_link-ft_frame" type="fixed">
+    <parent link="ur_wrist_3_link" />
+    <child link="ur_ft_frame" />
+    <origin rpy="3.141592653589793 0 0" xyz="0 0 0" />
+  </joint>
+  <link name="ur_base" />
+  <joint name="ur_base_link-base_fixed_joint" type="fixed">
+    <origin rpy="0 0 3.141592653589793" xyz="0 0 0" />
+    <parent link="ur_base_link" />
+    <child link="ur_base" />
+  </joint>
+  <link name="ur_flange" />
+  <joint name="ur_wrist_3-flange" type="fixed">
+    <parent link="ur_wrist_3_link" />
+    <child link="ur_flange" />
+    <origin rpy="0 -1.5707963267948966 -1.5707963267948966" xyz="0 0 0" />
+  </joint>
+  <link name="ur_tool0" />
+  <joint name="ur_flange-tool0" type="fixed">
+    <origin rpy="1.5707963267948966 0 1.5707963267948966" xyz="0 0 0" />
+    <parent link="ur_flange" />
+    <child link="ur_tool0" />
+  </joint>
+  <joint name="ur_base_joint" type="fixed">
+    <parent link="world" />
+    <child link="ur_base_link" />
+    <origin xyz="-0.910000 -0.140000 0.000000" rpy="0 0 1.570796327" />
+  </joint>
+  <link name="instr_base_link">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="models/instrument_420048/meshes/base_link.stl" />
+      </geometry>
+      <material name="lightblue">
+        <color rgba="0.62 0.79 0.92 1" />
+      </material>
+    </visual>
+    <inertial>
+      <origin xyz="0.005775 0.000000 -0.007600" rpy="0 0 0" />
+      <mass value="0.060000" />
+      <inertia ixx="0.000070495" ixy="0" ixz="0" iyy="0.000056506" iyz="0" izz="0.000032523" />
+    </inertial>
+  </link>
+  <link name="instr_roll_link">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="models/instrument_420048/meshes/rod_link.stl" />
+      </geometry>
+      <material name="black">
+        <color rgba="0.09 0.09 0.10 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="models/instrument_420048/meshes/roll_link.stl" />
+      </geometry>
+      <material name="silver">
+        <color rgba="0.82 0.84 0.87 1" />
+      </material>
+    </visual>
+    <inertial>
+      <origin xyz="0.000000 0.000000 -0.213750" rpy="0 0 0" />
+      <mass value="0.100000" />
+      <inertia ixx="0.001550752" ixy="0" ixz="0" iyy="0.001550752" iyz="0" izz="0.000001176" />
+    </inertial>
+    <collision>
+      <origin xyz="0 0 -0.2189" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0042" length="0.4210" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="instr_pitch_link">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="models/instrument_420048/meshes/pitch_link.stl" />
+      </geometry>
+      <material name="silver">
+        <color rgba="0.82 0.84 0.87 1" />
+      </material>
+    </visual>
+    <inertial>
+      <origin xyz="0.004100 0.000000 0.000000" rpy="0 0 0" />
+      <mass value="0.015000" />
+      <inertia ixx="0.000000095" ixy="0" ixz="0" iyy="0.000000256" iyz="0" izz="0.000000261" />
+    </inertial>
+  </link>
+  <link name="instr_yaw_link">
+    <inertial>
+      <origin xyz="0.005000 0.005000 0.005000" rpy="0 0 0" />
+      <mass value="0.006000" />
+      <inertia ixx="0.000000100" ixy="0" ixz="0" iyy="0.000000100" iyz="0" izz="0.000000100" />
+    </inertial>
+  </link>
+  <link name="instr_jaw_frame">
+  </link>
+  <link name="instr_jaw_left_link">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="models/instrument_420048/meshes/jaw_left_link.stl" />
+      </geometry>
+      <material name="silver">
+        <color rgba="0.82 0.84 0.87 1" />
+      </material>
+    </visual>
+    <inertial>
+      <origin xyz="-0.000440 0.011200 -0.001948" rpy="0 0 0" />
+      <mass value="0.005000" />
+      <inertia ixx="0.000000278" ixy="0" ixz="0" iyy="0.000000005" iyz="0" izz="0.000000274" />
+    </inertial>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="models/instrument_420048/meshes/jaw_left_link.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="instr_jaw_right_link">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="models/instrument_420048/meshes/jaw_right_link.stl" />
+      </geometry>
+      <material name="silver">
+        <color rgba="0.82 0.84 0.87 1" />
+      </material>
+    </visual>
+    <inertial>
+      <origin xyz="0.000440 -0.011200 -0.001948" rpy="0 0 0" />
+      <mass value="0.005000" />
+      <inertia ixx="0.000000278" ixy="0" ixz="0" iyy="0.000000005" iyz="0" izz="0.000000274" />
+    </inertial>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="models/instrument_420048/meshes/jaw_right_link.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="instr_adapter_base">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="models/instrument_420048/meshes/adapter_base.stl" />
+      </geometry>
+      <material name="black">
+        <color rgba="0.09 0.09 0.10 1" />
+      </material>
+    </visual>
+    <inertial>
+      <origin xyz="0.066952 0.000100 0.060000" rpy="0 0 0" />
+      <mass value="0.350000" />
+      <inertia ixx="0.000735467" ixy="0" ixz="0" iyy="0.001060340" iyz="0" izz="0.000955807" />
+    </inertial>
+  </link>
+  <joint name="instr_roll" type="revolute">
+    <parent link="instr_base_link" />
+    <child link="instr_roll_link" />
+    <origin xyz="0 0 0.4704" rpy="0 -0 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-4.53786" upper="4.53786" effort="0.33" velocity="3.0" />
+    <dynamics damping="0.05" friction="0.0" />
+  </joint>
+  <joint name="instr_pitch" type="revolute">
+    <parent link="instr_roll_link" />
+    <child link="instr_pitch_link" />
+    <origin xyz="0 0 0" rpy="-1.5708 -1.5707927 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-1.39626" upper="1.39626" effort="0.25" velocity="3.0" />
+    <dynamics damping="0.05" friction="0.0" />
+  </joint>
+  <joint name="instr_yaw" type="revolute">
+    <parent link="instr_pitch_link" />
+    <child link="instr_yaw_link" />
+    <origin xyz="0.0091 0 0" rpy="-1.5708 -1.5707927 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-1.39626" upper="1.39626" effort="0.2" velocity="3.0" />
+    <dynamics damping="0.05" friction="0.0" />
+  </joint>
+  <joint name="instr_jaw" type="revolute">
+    <parent link="instr_yaw_link" />
+    <child link="instr_jaw_frame" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-0.349066" upper="1.39626" effort="0.16" velocity="3.0" />
+    <dynamics damping="0.05" friction="0.0" />
+  </joint>
+  <joint name="instr_jaw_left" type="revolute">
+    <parent link="instr_yaw_link" />
+    <child link="instr_jaw_left_link" />
+    <origin xyz="0 0 0.00195" rpy="0 0 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-0.349066" upper="1.39626" effort="0.16" velocity="3.0" />
+    <mimic joint="instr_jaw" multiplier="0.5" offset="0" />
+  </joint>
+  <joint name="instr_jaw_right" type="revolute">
+    <parent link="instr_yaw_link" />
+    <child link="instr_jaw_right_link" />
+    <origin xyz="-0 0 -0.00195" rpy="3.1415927 0 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-0.349066" upper="1.39626" effort="0.16" velocity="3.0" />
+    <mimic joint="instr_jaw" multiplier="0.5" offset="0" />
+  </joint>
+  <joint name="instr_tool_mount" type="fixed">
+    <parent link="instr_adapter_base" />
+    <child link="instr_base_link" />
+    <origin xyz="0 0 0.074400" rpy="0 0 0" />
+  </joint>
+  <joint name="instr_mount_joint" type="fixed">
+    <parent link="ur_tool0" />
+    <child link="instr_adapter_base" />
+    <origin xyz="-0.043594447 -0.041418887 0.141000000" rpy="-0.763057949 1.570796327 0.000000000" />
+  </joint>
+  <joint name="instr_tip_joint" type="fixed">
+    <parent link="instr_yaw_link" />
+    <child link="instr_tip" />
+    <origin xyz="0 0.024000 0" rpy="0 0 0" />
+  </joint>
+  <link name="instr_tip" />
+  <joint name="instr_tcp_joint" type="fixed">
+    <parent link="instr_roll_link" />
+    <child link="instr_tcp_console" />
+    <origin xyz="0 0 -0.006300" rpy="0 0 0" />
+  </joint>
+  <link name="instr_tcp_console" />
+</robot>

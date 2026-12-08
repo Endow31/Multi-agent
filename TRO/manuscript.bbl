@@ -1,0 +1,127 @@
+% IEEEtran citation-ordered bibliography (generated cleanly for tectonic / pdfLaTeX)
+\begin{thebibliography}{99}
+
+\bibitem{attanasio2021autonomy}
+A.~Attanasio, B.~Scaglioni, E.~De~Momi, P.~Fiorini, and P.~Valdastri, ``Autonomy in surgical robotics,'' \emph{Annu. Rev. Control, Robot., Auton. Syst.}, vol.~4, no.~1, pp.~651--679, 2021.
+
+\bibitem{schmidgall2025will}
+S.~Schmidgall, J.~D. Opfermann, J.~W. Kim, and A.~Krieger, ``Will your next surgeon be a robot? Autonomy and {AI} in robotic surgery,'' \emph{Sci. Robot.}, vol.~10, no.~104, Art. no.~eadt0187, 2025.
+
+\bibitem{hu2024organ}
+J.~Hu, D.~Jones, M.~R. Dogar, and P.~Valdastri, ``Occlusion-robust autonomous robotic manipulation of human soft tissues with {3-D} surface feedback,'' \emph{IEEE Trans. Robot.}, vol.~40, pp.~624--638, 2024.
+
+\bibitem{zhou2024dualarm}
+Y.~Ren \emph{et~al.}, ``Enabling versatility and dexterity of the dual-arm manipulators: A general framework toward universal cooperative manipulation,'' \emph{IEEE Trans. Robot.}, vol.~40, pp.~2024--2045, 2024.
+
+\bibitem{sgaramella2020cvs}
+L.~I. Sgaramella \emph{et~al.}, ``The critical view of safety during laparoscopic cholecystectomy: Strasberg yes or no? An Italian multicentre study,'' \emph{Surg. Endosc.}, vol.~35, no.~7, pp.~3698--3708, 2020.
+
+\bibitem{li2023cvs}
+Y.~Li \emph{et~al.}, ``Automated assessment of critical view of safety in laparoscopic cholecystectomy,'' in \emph{Proc. IEEE Int. Conf. Healthcare Inform. (ICHI)}, pp.~330--337, 2023.
+
+\bibitem{attanasio2020retraction}
+A.~Attanasio \emph{et~al.}, ``Autonomous tissue retraction in robotic assisted minimally invasive surgery---A feasibility study,'' \emph{IEEE Robot. Autom. Lett.}, vol.~5, no.~4, pp.~6528--6535, 2020.
+
+\bibitem{pore2021safe}
+A.~Pore \emph{et~al.}, ``Safe reinforcement learning using formal verification for tissue retraction in autonomous robotic-assisted surgery,'' in \emph{Proc. IEEE/RSJ Int. Conf. Intell. Robots Syst. (IROS)}, pp.~4025--4031, 2021.
+
+\bibitem{scheikl2023sim2real}
+P.~M. Scheikl \emph{et~al.}, ``Sim-to-real transfer for visual reinforcement learning of deformable object manipulation for robot-assisted surgery,'' \emph{IEEE Robot. Autom. Lett.}, vol.~8, no.~2, pp.~560--567, 2023.
+
+\bibitem{chen2025tmrb}
+J.~Chen, G.~Ning, L.~Ma, and H.~Liao, ``Autonomous deformable tissue retraction system based on {2-D} visual representation and asymmetric reinforcement learning for robotic surgery,'' \emph{IEEE Trans. Med. Robot. Bionics}, vol.~7, no.~2, pp.~595--606, 2025.
+
+\bibitem{schussler2025gallbladder}
+A.~Sch{\"u}{\ss}ler \emph{et~al.}, ``Semi-autonomous robotic assistance for gallbladder retraction in surgery,'' \emph{IEEE Robot. Autom. Lett.}, vol.~10, no.~7, pp.~7468--7475, 2025.
+
+\bibitem{liu2026rss}
+J.~Liu, K.~Wei, Y.~Wang, H.~Zhao, and H.~Ding, ``Learning-based adaptive control for surgical robotic exposure task on deformable tissues,'' in \emph{Proc. Robot.: Sci. Syst. (RSS)}, 2026.
+
+\bibitem{gruijthuijsen2022endoscope}
+C.~Gruijthuijsen \emph{et~al.}, ``Robotic endoscope control via autonomous instrument tracking,'' \emph{Front. Robot. AI}, vol.~9, Art. no.~832208, 2022.
+
+\bibitem{zhao2026ral}
+E.~Zhao \emph{et~al.}, ``Semantic-coupled perception framework for autonomous laparoscope control,'' \emph{IEEE Robot. Autom. Lett.}, 2026.
+
+\bibitem{banks2026autocam}
+A.~Banks, R.~Moore, S.~N. Zaman, A.~E. Abdelaal, and S.~E. Salcudean, ``{AutoCam}: Hierarchical path planning for an autonomous auxiliary camera in surgical robotics,'' \emph{IEEE Trans. Med. Robot. Bionics}, vol.~8, no.~3, pp.~982--993, 2026.
+
+\bibitem{liang2024real2sim}
+X.~Liang, F.~Liu, Y.~Zhang, Y.~Li, S.~Lin, and M.~Yip, ``Real-to-sim deformable object manipulation: Optimizing physics models with residual mappings for robotic surgery,'' in \emph{Proc. IEEE Int. Conf. Robot. Autom. (ICRA)}, pp.~15\,471--15\,477, 2024.
+
+\bibitem{scheikl2021coop}
+P.~M. Scheikl \emph{et~al.}, ``Cooperative assistance in robotic surgery through multi-agent reinforcement learning,'' in \emph{Proc. IEEE/RSJ Int. Conf. Intell. Robots Syst. (IROS)}, pp.~1859--1864, 2021.
+
+\bibitem{liang2024medic}
+X.~Liang, C.-P. Wang, N.~U. Shinde, F.~Liu, F.~Richter, and M.~Yip, ``{MEDiC}: Autonomous surgical robotic assistance to maximizing exposure for dissection and cautery,'' in \emph{Proc. IEEE Int. Conf. Robot. Autom. (ICRA)}, 2025.
+
+\bibitem{chen2025lra}
+J.~Chen, Y.~Zhu, G.~Ning, and H.~Liao, ``Contact-aware prediction for reliable autonomous deformable tissue retraction in robotic surgery,'' \emph{IEEE Robot. Autom. Lett.}, vol.~10, no.~10, pp.~10\,106--10\,113, 2025.
+
+\bibitem{ho2026iros}
+S.-H. Ho, B.~Thach, T.~Vo, J.~M. Ferguson, and A.~Kuntz, ``Bayesian retraction optimization for tissue attachment mapping in surgical dissection,'' in \emph{Proc. IEEE/RSJ Int. Conf. Intell. Robots Syst. (IROS)}, pp.~10\,028--10\,035, 2026.
+
+\bibitem{marinho2018vfi}
+M.~M. Marinho, B.~V. Adorno, K.~Harada, and M.~Mitsuishi, ``Active constraints using vector field inequalities for surgical robots,'' in \emph{Proc. IEEE Int. Conf. Robot. Autom. (ICRA)}, pp.~5364--5371, 2018.
+
+\bibitem{meli2021logic}
+D.~Meli, E.~Tagliabue, D.~Dall'Alba, and P.~Fiorini, ``Autonomous tissue retraction with a biomechanically informed logic based framework,'' in \emph{Proc. Int. Symp. Med. Robot. (ISMR)}, pp.~1--7, 2021.
+
+\bibitem{pore2021lfd}
+A.~Pore, E.~Tagliabue, M.~Piccinelli, D.~Dall'Alba, A.~Casals, and P.~Fiorini, ``Learning from demonstrations for autonomous soft-tissue retraction,'' in \emph{Proc. Int. Symp. Med. Robot. (ISMR)}, pp.~1--7, 2021.
+
+\bibitem{singh2023retraction}
+A.~Singh, W.~Shi, and M.~D. Wang, ``Autonomous soft tissue retraction using demonstration-guided reinforcement learning,'' in \emph{Proc. MICCAI Workshop Augmented Environ. Comput.-Assist. Interv. (AE-CAI)}, 2023.
+
+\bibitem{scheikl2024mpd}
+P.~M. Scheikl \emph{et~al.}, ``Movement primitive diffusion: Learning gentle robotic manipulation of deformable objects,'' \emph{IEEE Robot. Autom. Lett.}, vol.~9, no.~6, pp.~5338--5345, 2024.
+
+\bibitem{pandya2014review}
+A.~Pandya \emph{et~al.}, ``A review of camera viewpoint automation in robotic and laparoscopic surgery,'' \emph{Robotics}, vol.~3, no.~3, pp.~310--329, 2014.
+
+\bibitem{huber2021homography}
+M.~Huber, J.~B. Mitchell, R.~Henry, S.~Ourselin, T.~Vercauteren, and C.~Bergeles, ``Homography-based visual servoing with remote center of motion for semi-autonomous robotic endoscope manipulation,'' in \emph{Proc. Int. Symp. Med. Robot. (ISMR)}, pp.~1--7, 2021.
+
+\bibitem{wagner2021cognitive}
+M.~Wagner \emph{et~al.}, ``A learning robot for cognitive camera control in minimally invasive surgery,'' \emph{Surg. Endosc.}, vol.~35, no.~9, pp.~5365--5374, 2021.
+
+\bibitem{lin2024icra}
+H.-C. Lin, M.~M. Marinho, and K.~Harada, ``Autonomous field-of-view adjustment using adaptive kinematic constrained control with robot-held microscopic camera feedback,'' in \emph{Proc. IEEE Int. Conf. Robot. Autom. (ICRA)}, pp.~2162--2168, 2024.
+
+\bibitem{zhou2026graph}
+K.~Zhou, P.~Xu, Y.~Wu, J.~Chen, G.~Li, and S.~Li, ``Strategy-supervised autonomous laparoscopic camera control via event-driven graph mining,'' arXiv:2602.20500, 2026.
+
+\bibitem{zhou2026surglat}
+R.~Zhou \emph{et~al.}, ``{SurgLAT}: Surgical latent attention tracking for depth-aware robotic laparoscope control,'' arXiv:2608.07876, 2026.
+
+\bibitem{chuang2025active}
+I.~Chuang, A.~Lee, D.~Gao, M.-M. Naddaf-Sh, and I.~Soltani, ``Active vision might be all you need: Exploring active vision in bimanual robotic manipulation,'' in \emph{Proc. IEEE Int. Conf. Robot. Autom. (ICRA)}, pp.~7952--7959, 2025.
+
+\bibitem{li2020super}
+Y.~Li \emph{et~al.}, ``{SuPer}: A surgical perception framework for endoscopic tissue manipulation with surgical robotics,'' \emph{IEEE Robot. Autom. Lett.}, vol.~5, no.~2, pp.~2294--2301, 2020.
+
+\bibitem{henrich2025ludo}
+P.~Henrich, F.~Mathis-Ullrich, and P.~M. Scheikl, ``{LUDO}: Low-latency understanding of deformable objects using point cloud occupancy functions,'' \emph{IEEE Trans. Robot.}, vol.~41, pp.~4283--4299, 2025.
+
+\bibitem{kilmer2026tro}
+E.~Kilmer \emph{et~al.}, ``Occupancy network-guided autonomous robotic partial nephrectomy,'' \emph{IEEE Trans. Robot.}, vol.~42, pp.~4497--4516, 2026.
+
+\bibitem{zhu2025endogs}
+L.~Zhu, Z.~Wang, J.~Cui, Z.~Jin, G.~Lin, and L.~Yu, ``{EndoGS}: Deformable endoscopic tissues reconstruction with Gaussian splatting,'' in \emph{Proc. MICCAI Workshops (EARTH), LNCS}, vol.~15274, pp.~135--145, 2025.
+
+\bibitem{shinde2024jiggle}
+N.~U. Shinde \emph{et~al.}, ``{JIGGLE}: An active sensing framework for boundary parameters estimation in deformable surgical environments,'' in \emph{Proc. Robot.: Sci. Syst. (RSS)}, 2024.
+
+\bibitem{scheikl2023lapgym}
+P.~M. Scheikl \emph{et~al.}, ``{LapGym}: An open source framework for reinforcement learning in robot-assisted laparoscopic surgery,'' \emph{J. Mach. Learn. Res.}, vol.~24, no.~368, pp.~1--42, 2023.
+
+\bibitem{xu2021surrol}
+J.~Xu, B.~Li, B.~Lu, Y.-H. Liu, Q.~Dou, and P.-A. Heng, ``{SurRoL}: An open-source reinforcement learning centered and {dVRK} compatible platform for surgical robot learning,'' in \emph{Proc. IEEE/RSJ Int. Conf. Intell. Robots Syst. (IROS)}, pp.~1821--1828, 2021.
+
+\bibitem{schmidgall2024surgicalgym}
+S.~Schmidgall, A.~Krieger, and J.~Eshraghian, ``Surgical Gym: A high-performance {GPU}-based platform for reinforcement learning with surgical robots,'' in \emph{Proc. IEEE Int. Conf. Robot. Autom. (ICRA)}, pp.~13\,354--13\,361, 2024.
+
+\bibitem{wang2025vpc}
+J.~Wang \emph{et~al.}, ``{VisionSafeEnhanced VPC}: Cautious predictive control with visibility constraints under uncertainty for autonomous robotic surgery,'' \emph{IEEE Robot. Autom. Lett.}, 2026.
+
+\end{thebibliography}

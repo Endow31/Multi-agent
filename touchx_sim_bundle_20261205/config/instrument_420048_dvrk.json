@@ -1,0 +1,120 @@
+{
+  "DH": {
+    "convention": "modified",
+    "joints": [
+      {
+        "name": "roll",
+        "alpha": 0.0,
+        "A": 0.0,
+        "theta": 0.0,
+        "D": 0.467,
+        "type": "revolute",
+        "mode": "active",
+        "offset": 0.0,
+        "qmin": -4.53786,
+        "qmax": 4.53786,
+        "ftmax": 0.33
+      },
+      {
+        "name": "wrist_pitch",
+        "alpha": -1.5708,
+        "A": 0.0,
+        "theta": 0.0,
+        "D": 0.0,
+        "type": "revolute",
+        "mode": "active",
+        "offset": -1.5708,
+        "qmin": -1.39626,
+        "qmax": 1.39626,
+        "ftmax": 0.25
+      },
+      {
+        "name": "wrist_yaw",
+        "alpha": -1.5708,
+        "A": 0.0091,
+        "theta": 0.0,
+        "D": 0.0,
+        "type": "revolute",
+        "mode": "active",
+        "offset": -1.5708,
+        "qmin": -1.39626,
+        "qmax": 1.39626,
+        "ftmax": 0.2
+      }
+    ]
+  },
+  "jaw": {
+    "qmin": -0.349066,
+    "qmax": 1.39626,
+    "ftmax": 0.16
+  },
+  "tooltip_offset": [
+    [
+      0.0,
+      -1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      -1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "coupling": {
+    "ActuatorToJointPosition": [
+      [
+        -1.5632,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0186,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        -0.8306,
+        0.6089,
+        0.6089
+      ],
+      [
+        0.0,
+        0.0,
+        -1.2177,
+        1.2177
+      ]
+    ]
+  },
+  "tool_engage_position": {
+    "lower": [
+      -4.5378,
+      -0.174533,
+      -0.174533,
+      0.0
+    ],
+    "upper": [
+      4.5378,
+      0.174533,
+      0.174533,
+      0.0
+    ]
+  },
+  "_note": "来自 dVRK 的 LONG_TIP_FORCEPS_420048.json（已去注释）。q 为器械关节角(rad)，a 为适配器执行器角(rad)，q = coupling @ a。DH 的 roll D=0.467 m 用的是 dVRK 自己的原点；本包 URDF 按实测杆长 420 mm 建模，两者差约 2 cm，别混用。"
+}

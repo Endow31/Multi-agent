@@ -1,0 +1,211 @@
+{
+  "meta": {
+    "name": "TouchX 双臂 + 内镜 + 器械 仿真场景",
+    "generated_at": "2026-12-04T17:58:04+00:00",
+    "units": {
+      "length": "m",
+      "angle": "rad",
+      "mass": "kg"
+    },
+    "world": "右手系 Z 向上；基座 = 平移(x,y,z) 后绕 Z 转 yaw",
+    "sources": {
+      "layout": "TouchX3D/touchx_console_v2/layout.json",
+      "poses": "TouchX3D/touchx_console_v2/poses.json",
+      "tool_mount": "TouchX3D/touchx_console_v2/settings.json -> tool.ur",
+      "scope": "TouchX3D/kuka_scope_urdf + server.py DEFAULT_KUKA_CONFIG",
+      "instrument": "TouchX3D/touchx_console_v2/static/tool + InstrumentServoControl/420048_model"
+    }
+  },
+  "bases": {
+    "kuka": {
+      "x": 0.02,
+      "y": -0.84,
+      "z": 0.175,
+      "yaw": 90.0,
+      "yaw_rad": 1.5707963267948966
+    },
+    "ur": {
+      "x": -0.91,
+      "y": -0.14,
+      "z": 0.0,
+      "yaw": 90.0,
+      "yaw_rad": 1.5707963267948966
+    },
+    "relative": {
+      "note": "两台臂 yaw 相同，所以只有平移；kuka_base 在 ur 基座系里的坐标",
+      "kuka_base_in_ur_frame": [
+        -0.6999999999999998,
+        -0.93,
+        0.175
+      ],
+      "distance": 1.1770832595870184
+    }
+  },
+  "endoscope": {
+    "attached_to": "kuka_lbr_link_ee",
+    "mount": {
+      "xyz": [
+        0.0,
+        0.0,
+        0.03
+      ],
+      "rpy": [
+        1.5707963267948966,
+        0.0,
+        0.0
+      ]
+    },
+    "radius": 0.006,
+    "length": 0.375,
+    "rcm_axial_from_shaft_base": 0.275,
+    "tip_to_rcm": 0.09999999999999998,
+    "tip_frame": "kuka_scope_tip",
+    "rcm_frame": "kuka_scope_rcm"
+  },
+  "instrument": {
+    "attached_to": "ur_tool0",
+    "dof": 4,
+    "mount_xyz": [
+      -0.043594446769912976,
+      -0.04141888712683169,
+      0.141
+    ],
+    "mount_rpy_deg_intrinsic_xyz": [
+      -89.99999999999997,
+      46.28,
+      89.99999999999994
+    ],
+    "mount_rpy_urdf_rad": [
+      -0.7630579489719209,
+      1.5707963267948966,
+      0.0
+    ],
+    "mount_rpy_urdf_deg": [
+      -43.720000000000006,
+      90.0,
+      0.0
+    ],
+    "shaft_length": 0.42,
+    "jaw_tip_axial_from_adapter_root": 0.5779,
+    "console_tcp_axial_from_adapter_root": 0.5385,
+    "console_tcp_minus_jaw_tip": -0.03939999999999999,
+    "tip_frame": "instr_tip",
+    "console_tcp_frame": "instr_tcp_console"
+  },
+  "reference_pose": {
+    "note": "TouchX 控制台『位姿记忆』保存的现场关节角（硬件的实际读数）。KUKA 与 UR 的保存时间相差 4.3 小时，不是同一时刻的双臂姿态，仅作单臂参考位姿使用。",
+    "units": "rad",
+    "kuka": {
+      "model": "iiwa7",
+      "names": [
+        "lbr_A1",
+        "lbr_A2",
+        "lbr_A3",
+        "lbr_A4",
+        "lbr_A5",
+        "lbr_A6",
+        "lbr_A7"
+      ],
+      "positions": [
+        1.9553083966627285,
+        0.5742021019117908,
+        -0.26856658551953194,
+        -1.4500618508545675,
+        1.8135093125442352,
+        -1.5628613074318811,
+        1.2488682402296107
+      ],
+      "saved_at": 1795159827.062007,
+      "source": "hardware"
+    },
+    "ur": {
+      "model": "ur5",
+      "names": [
+        "shoulder_pan_joint",
+        "shoulder_lift_joint",
+        "elbow_joint",
+        "wrist_1_joint",
+        "wrist_2_joint",
+        "wrist_3_joint"
+      ],
+      "positions": [
+        0.09930990636348724,
+        -1.0593083540545862,
+        -1.6334188620196741,
+        -2.0631826559649866,
+        1.5460635423660278,
+        -2.2181766668902796
+      ],
+      "saved_at": 1795175146.5865946,
+      "source": "hardware"
+    },
+    "instrument": {
+      "names": [
+        "roll",
+        "pitch",
+        "yaw",
+        "jaw"
+      ],
+      "joints": [
+        0.07386658824015911,
+        -0.6337996430913042,
+        0.7330561327134493,
+        1.0471975511965976
+      ],
+      "note": "器械物理关节角（dVRK 关节空间，rad），= 适配器桥 /touchx_instrument/status 的 joints。控制台显示时会取 -0.5 倍，仿真请用这里的原值。jaw=1.0472 rad = 60°（默认张开）。",
+      "saved_at": 1795159827.0620234
+    }
+  },
+  "expected_frames_world": {
+    "kuka_base": [
+      0.02,
+      -0.84,
+      0.175
+    ],
+    "kuka_flange": [
+      -0.5510058814916872,
+      -0.8288575339384092,
+      0.6734067133235543
+    ],
+    "kuka_scope_tip": [
+      -0.8242360280490872,
+      -0.8362940154153901,
+      0.41492076330237915
+    ],
+    "kuka_scope_rcm": [
+      -0.7518725340746746,
+      -0.826351449417753,
+      0.4832191536289292
+    ],
+    "ur_base": [
+      -0.91,
+      -0.14,
+      0.0
+    ],
+    "ur_tool0": [
+      -0.9972043810293748,
+      -0.3862066769276541,
+      0.5436658039362875
+    ],
+    "instr_tip": [
+      -0.9930306146284767,
+      -0.8859977554335566,
+      0.3671961685805134
+    ],
+    "instr_tcp_console": [
+      -1.0093285595741337,
+      -0.8583597910503293,
+      0.3835390066643797
+    ],
+    "instr_axis": [
+      -0.016412785827319063,
+      -0.9990502035235767,
+      -0.04036472842577673
+    ],
+    "scope_axis": [
+      -0.7236349397441258,
+      -0.09942565997637112,
+      -0.6829839032655004
+    ]
+  }
+}

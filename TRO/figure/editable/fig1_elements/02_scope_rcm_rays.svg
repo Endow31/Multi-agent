@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="252pt" height="133.2pt" viewBox="0 0 252 133.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-08T15:41:19.213616</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 133.2 
+L 252 133.2 
+L 252 0 
+L 0 0 
+L 0 133.2 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 181.44 48.84 
+L 80.64 89.293333 
+L 100.8 111 
+z
+" clip-path="url(#p04a678f044)" style="fill: #94a3b8; opacity: 0.14; stroke-dasharray: 2.22,0.96; stroke-dashoffset: 0; stroke: #64748b; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 173.88 36.506667 
+L 65.52 74 
+L 89.208 100.146667 
+z
+" clip-path="url(#p04a678f044)" style="fill: #2563eb; opacity: 0.14; stroke: #2563eb; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 202.608 22.693333 
+L 220.752 40.453333 
+" clip-path="url(#p04a678f044)" style="fill: none; stroke-dasharray: 4.81,2.08; stroke-dashoffset: 0; stroke: #94a3b8; stroke-width: 1.3"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 234.864 18.253333 
+L 181.44 48.84 
+" clip-path="url(#p04a678f044)" style="fill: none; stroke-dasharray: 5.92,2.56; stroke-dashoffset: 0; stroke: #64748b; stroke-opacity: 0.6; stroke-width: 1.6"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 5.8px; font-family: 'Times New Roman', 'Nimbus Roman', 'Liberation Serif', serif; fill: #64748b" transform="translate(152.573688 66.550431)">Static FoV</text>
+    <!-- $\boldsymbol{q}_c(0)$ -->
+    <g style="fill: #64748b" transform="translate(159.144 71.533333)">
+     <text>
+      <tspan x="0" y="-0.078125" style="font-style: italic; font-weight: 700; font-size: 5.8px; font-family: 'STIXGeneral'; fill: #64748b">q</tspan>
+      <tspan x="2.989803" y="0.791875" style="font-style: italic; font-size: 4.06px; font-family: 'STIXGeneral'; fill: #64748b">c</tspan>
+      <tspan x="5.052478" y="-0.078125" style="font-size: 5.8px; font-family: 'STIXGeneral'; fill: #64748b">(</tspan>
+      <tspan x="6.982852" y="-0.078125" style="font-size: 5.8px; font-family: 'STIXGeneral'; fill: #64748b">0</tspan>
+      <tspan x="9.881305" y="-0.078125" style="font-size: 5.8px; font-family: 'STIXGeneral'; fill: #64748b">)</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="line2d_3">
+    <path d="M 237.384 29.106667 
+L 176.904 35.026667 
+" clip-path="url(#p04a678f044)" style="fill: none; stroke: #1e3a5f; stroke-width: 2.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 179.928 32.313333 
+L 172.368 34.286667 
+L 174.888 38.726667 
+L 181.944 36.013333 
+z
+" clip-path="url(#p04a678f044)" style="fill: #dce8f5; stroke: #111827; stroke-width: 0.82; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 211.68 35.89 
+C 212.849546 35.89 213.971347 35.435169 214.798341 34.625678 
+C 215.625335 33.816186 216.09 32.718127 216.09 31.573333 
+C 216.09 30.42854 215.625335 29.33048 214.798341 28.520989 
+C 213.971347 27.711498 212.849546 27.256667 211.68 27.256667 
+C 210.510454 27.256667 209.388653 27.711498 208.561659 28.520989 
+C 207.734665 29.33048 207.27 30.42854 207.27 31.573333 
+C 207.27 32.718127 207.734665 33.816186 208.561659 34.625678 
+C 209.388653 35.435169 210.510454 35.89 211.68 35.89 
+z
+" clip-path="url(#p04a678f044)" style="fill: #e2e8f0; stroke: #111827; stroke-width: 0.95; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 177.843705 47.118958 
+Q 173.97954 43.643145 174.389851 39.809075 
+" style="fill: none; stroke: #0b5cad; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 172.748139 42.368915 
+L 174.389851 39.809075 
+L 175.452695 42.658349 
+z
+" style="fill: #0b5cad; stroke: #0b5cad; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 5.9px; font-family: 'Times New Roman', 'Nimbus Roman', 'Liberation Serif', serif; fill: #0b5cad" transform="translate(156.704227 19.075019)">Active RCM</text>
+    <!-- steering ($\Delta\boldsymbol{q}_c$) -->
+    <g style="fill: #0b5cad" transform="translate(155.108 24.173333)">
+     <text>
+      <tspan x="0" y="-0.90625" style="font-size: 5.9px; font-family: 'Times New Roman'; fill: #0b5cad">s</tspan>
+      <tspan x="2.292404" y="-0.90625" style="font-size: 5.9px; font-family: 'Times New Roman'; fill: #0b5cad">t</tspan>
+      <tspan x="3.929016" y="-0.90625" style="font-size: 5.9px; font-family: 'Times New Roman'; fill: #0b5cad">e</tspan>
+      <tspan x="6.543564" y="-0.90625" style="font-size: 5.9px; font-family: 'Times New Roman'; fill: #0b5cad">e</tspan>
+      <tspan x="9.158112" y="-0.90625" style="font-size: 5.9px; font-family: 'Times New Roman'; fill: #0b5cad">r</tspan>
+      <tspan x="11.119736" y="-0.90625" style="font-size: 5.9px; font-family: 'Times New Roman'; fill: #0b5cad">i</tspan>
+      <tspan x="12.756348" y="-0.90625" style="font-size: 5.9px; font-family: 'Times New Roman'; fill: #0b5cad">n</tspan>
+      <tspan x="15.70166" y="-0.90625" style="font-size: 5.9px; font-family: 'Times New Roman'; fill: #0b5cad">g</tspan>
+      <tspan x="18.646973" y="-0.90625" style="font-size: 5.9px; font-family: 'Times New Roman'; fill: #0b5cad"> </tspan>
+      <tspan x="20.119629" y="-0.90625" style="font-size: 5.9px; font-family: 'Times New Roman'; fill: #0b5cad">(</tspan>
+      <tspan x="31.468799" y="-0.90625" style="font-size: 5.9px; font-family: 'Times New Roman'; fill: #0b5cad">)</tspan>
+      <tspan x="22.081253" y="-0.90625" style="font-size: 5.9px; font-family: 'STIXGeneral'; fill: #0b5cad">Δ</tspan>
+      <tspan x="26.334274" y="-0.90625" style="font-style: italic; font-weight: 700; font-size: 5.9px; font-family: 'STIXGeneral'; fill: #0b5cad">q</tspan>
+      <tspan x="29.372497" y="-0.02125" style="font-style: italic; font-size: 4.13px; font-family: 'STIXGeneral'; fill: #0b5cad">c</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 6px; font-family: 'Times New Roman', 'Nimbus Roman', 'Liberation Serif', serif; fill: #111827" transform="translate(215.594156 45.937044)">RCM</text>
+    <!-- $\boldsymbol{P}_{\mathrm{port}}$ -->
+    <g style="fill: #111827" transform="translate(216.864 50.813333)">
+     <text>
+      <tspan x="0" y="-0.984375" style="font-style: italic; font-weight: 700; font-size: 6px; font-family: 'STIXGeneral'; fill: #111827">P</tspan>
+      <tspan x="3.760531" y="-0.084375" style="font-size: 4.2px; font-family: 'STIXGeneral'; fill: #111827">p</tspan>
+      <tspan x="5.860542" y="-0.084375" style="font-size: 4.2px; font-family: 'STIXGeneral'; fill: #111827">o</tspan>
+      <tspan x="7.960552" y="-0.084375" style="font-size: 4.2px; font-family: 'STIXGeneral'; fill: #111827">r</tspan>
+      <tspan x="9.359164" y="-0.084375" style="font-size: 4.2px; font-family: 'STIXGeneral'; fill: #111827">t</tspan>
+     </text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p04a678f044">
+   <rect x="0" y="0" width="252" height="133.2"/>
+  </clipPath>
+ </defs>
+</svg>

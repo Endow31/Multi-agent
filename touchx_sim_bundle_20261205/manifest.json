@@ -1,0 +1,313 @@
+{
+  "name": "touchx_sim_bundle",
+  "created_at": "2026-12-04T18:01:50+00:00",
+  "description": "TouchX 双臂（KUKA iiwa7 + UR5）、内镜、420048 器械的仿真素材包",
+  "units": {
+    "length": "m",
+    "angle": "rad",
+    "mass": "kg"
+  },
+  "world": "right-handed, Z-up; base = Trans(x,y,z)*Rz(yaw)",
+  "source_root": "/home/at3d/TouchX3D (working tree, 2026-12-05)",
+  "sources": {
+    "models/kuka_iiwa7_scope/kuka7_scope.urdf": "TouchX3D/kuka_scope_urdf/kuka7_scope.urdf",
+    "models/kuka_iiwa7_scope/meshes": "TouchX3D/kuka_scope_urdf/meshes（KUKA dae + collision stl + connector.stl）",
+    "models/ur5/ur5.urdf": "TouchX3D/touchx_console_v2/static/ur5.urdf",
+    "models/ur5/ur5_visual.urdf": "TouchX3D/touchx_console_v2/static/ur5_visual.urdf",
+    "models/ur5/meshes": "TouchX3D/touchx_console_v2/static/meshes/ur5",
+    "models/instrument_420048/420048_with_adapter.urdf": "TouchX3D/touchx_console_v2/static/tool/420048_with_adapter.urdf（= InstrumentServoControl/420048_model/urdf/420048_with_adapter.urdf）",
+    "config/reference_poses.json": "TouchX3D/touchx_console_v2/poses.json",
+    "config/instrument_420048_dvrk.json": "InstrumentServoControl/420048_model/reference/LONG_TIP_FORCEPS_420048.json",
+    "config/scene.json": "scripts/build_scene.py 生成（参数来自 layout.json / settings.json / server.py）",
+    "scene_dual_arm.urdf": "scripts/build_scene.py 生成",
+    "scene_dual_arm_stl.urdf": "scripts/build_scene.py 生成"
+  },
+  "file_count": 57,
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 18807,
+      "sha256": "6d057b421f161a25fcad3ee0df3380b2e0404845f59e920850d63cddecc2d3c8"
+    },
+    {
+      "path": "config/instrument_420048_dvrk.json",
+      "bytes": 2081,
+      "sha256": "88c4ba9240a566c84c6f781c148d6473e757b63f2a1d8250bc0fffc42c0ab3bf"
+    },
+    {
+      "path": "config/reference_poses.json",
+      "bytes": 1624,
+      "sha256": "495d56d09eadcbf91bec29b52a8f983dbb71e2a7aff1423dbdca1d23dbf7dadd"
+    },
+    {
+      "path": "config/scene.json",
+      "bytes": 5123,
+      "sha256": "4933d3068e3dcd7b5799e7e7491d1309ca3ecfb442a8b96a6f62ea41df306a7a"
+    },
+    {
+      "path": "docs/porting_notes.md",
+      "bytes": 6408,
+      "sha256": "757349e692f658dbde85698c1c888e0120b41ceec1c4f7c12485665219a7d139"
+    },
+    {
+      "path": "docs/scene_reference_pose.png",
+      "bytes": 292456,
+      "sha256": "9d5254fc93e479708d02d3489c5676942415fb8bfc1d9ac494c7bb672c312cf3"
+    },
+    {
+      "path": "models/instrument_420048/420048_with_adapter.urdf",
+      "bytes": 4098,
+      "sha256": "d46f90e86c0c9574676f21a2fe612bb67fe7c68e6e51594f399f8b3818bff7e3"
+    },
+    {
+      "path": "models/instrument_420048/README.md",
+      "bytes": 2573,
+      "sha256": "98d4f7a16619f17899d0998d5fcb890c8fc0fdfb958cad9764be26878f1c36c2"
+    },
+    {
+      "path": "models/instrument_420048/meshes/adapter_base.stl",
+      "bytes": 8025984,
+      "sha256": "234cd15dcd6c9fdec049e88efe6f5137e46fdec0b5df81206ca3680169b9135f"
+    },
+    {
+      "path": "models/instrument_420048/meshes/base_link.stl",
+      "bytes": 218684,
+      "sha256": "5a5bf2a2e92044e97ceb9568c1efbe03f04b591c006cbe5efd4b89b9f2534b71"
+    },
+    {
+      "path": "models/instrument_420048/meshes/jaw_left_link.stl",
+      "bytes": 480084,
+      "sha256": "8b71115da1a057a04bb166ebd20d50766942558c642a5a21a714e6dcfdb4baa5"
+    },
+    {
+      "path": "models/instrument_420048/meshes/jaw_right_link.stl",
+      "bytes": 480084,
+      "sha256": "d0e6f530e2c8a8b3eaff82cf2c481078a7eaf5ee054bce0e3b6903786d03948d"
+    },
+    {
+      "path": "models/instrument_420048/meshes/pitch_link.stl",
+      "bytes": 243984,
+      "sha256": "17e95d0fc9842382848464b1a28b615ad5d5f1fcc45190c043906a08d9aa58b0"
+    },
+    {
+      "path": "models/instrument_420048/meshes/rod_link.stl",
+      "bytes": 7084,
+      "sha256": "a53d35199c3ff25844d2720c7adddd42780c588e11ac1a3fae73db0ac8db9ae1"
+    },
+    {
+      "path": "models/instrument_420048/meshes/roll_link.stl",
+      "bytes": 106784,
+      "sha256": "44c332833ccda1295ced20fc701f30b74a847ce8fd230909bd608fba70df2992"
+    },
+    {
+      "path": "models/kuka_iiwa7_scope/kuka7_scope.urdf",
+      "bytes": 15084,
+      "sha256": "0b075edf8fa998fcebcd238f636a6b5de844c6a9576bb3dff29553e5da1cbc1f"
+    },
+    {
+      "path": "models/kuka_iiwa7_scope/meshes/connector.stl",
+      "bytes": 176084,
+      "sha256": "899211837e9f57aff94866a0a6fc3386e26947524ef723ab928f516c3373eff0"
+    },
+    {
+      "path": "models/kuka_iiwa7_scope/meshes/kuka7/collision/link_0.stl",
+      "bytes": 13684,
+      "sha256": "77f60684d8e0e867e920271875f8057087b3636566d317d82d3052c88fe6e54f"
+    },
+    {
+      "path": "models/kuka_iiwa7_scope/meshes/kuka7/collision/link_1.stl",
+      "bytes": 11284,
+      "sha256": "c75771a028380964bcae9c809da143f96ed7c538004e62d82728950816556b4e"
+    },
+    {
+      "path": "models/kuka_iiwa7_scope/meshes/kuka7/collision/link_2.stl",
+      "bytes": 20084,
+      "sha256": "f11ef4bd3abe1d8bcae1ffc86be5bcf88f40cae0bfefc30ad4aaea48aa35aeec"
+    },
+    {
+      "path": "models/kuka_iiwa7_scope/meshes/kuka7/collision/link_3.stl",
+      "bytes": 11734,
+      "sha256": "9f20826423d9d1b3549bcbd13d1e1ddbbfc112c19da7240098f3b31284e6f41c"
+    },
+    {
+      "path": "models/kuka_iiwa7_scope/meshes/kuka7/collision/link_4.stl",
+      "bytes": 20084,
+      "sha256": "3ace0059c1b5798b4ca4101c432b73b57c67ebc339b3fa89c8221f432c2f7c68"
+    },
+    {
+      "path": "models/kuka_iiwa7_scope/meshes/kuka7/collision/link_5.stl",
+      "bytes": 13734,
+      "sha256": "687c4729d8710888113e59abd1d7256e34b57debba03b3b3f7d0324939eb7b25"
+    },
+    {
+      "path": "models/kuka_iiwa7_scope/meshes/kuka7/collision/link_6.stl",
+      "bytes": 24884,
+      "sha256": "c5f8f00353b332fd994acdc4be2c4ae2e4f55ad488b40b948c6f6aba2dc168af"
+    },
+    {
+      "path": "models/kuka_iiwa7_scope/meshes/kuka7/collision/link_7.stl",
+      "bytes": 19284,
+      "sha256": "60a1fde69a73479b4020337d617ba11e0b3e05ef2f694db34a74ca788353882b"
+    },
+    {
+      "path": "models/kuka_iiwa7_scope/meshes/kuka7/visual/link_0.dae",
+      "bytes": 1169890,
+      "sha256": "fa304c888fd2356ce66ffc5102a4bf695f3785852a5ce2022b5ef278e292be54"
+    },
+    {
+      "path": "models/kuka_iiwa7_scope/meshes/kuka7/visual/link_1.dae",
+      "bytes": 967643,
+      "sha256": "f35d0b7812398a44d73ebfd3142d489bc5b16d22979591209499f7f973a1f6ec"
+    },
+    {
+      "path": "models/kuka_iiwa7_scope/meshes/kuka7/visual/link_2.dae",
+      "bytes": 1885835,
+      "sha256": "64cde1f4eb4fbca27dd59002a8bafc301ab31010e4ee8e028fc9866c95872937"
+    },
+    {
+      "path": "models/kuka_iiwa7_scope/meshes/kuka7/visual/link_3.dae",
+      "bytes": 963181,
+      "sha256": "72985c197fcc1f84ff33969352dc1b1781e838ab6f99f3c453c5ab339d480717"
+    },
+    {
+      "path": "models/kuka_iiwa7_scope/meshes/kuka7/visual/link_4.dae",
+      "bytes": 1890394,
+      "sha256": "40325012b7376c0b8adc44e81a90627f8327de496c8de447183d26b2b4a2bb9f"
+    },
+    {
+      "path": "models/kuka_iiwa7_scope/meshes/kuka7/visual/link_5.dae",
+      "bytes": 1002191,
+      "sha256": "6cea0a6c4fb9cc1b802914b704fd66b89cec394005a2d838f57f3bfe65bc2991"
+    },
+    {
+      "path": "models/kuka_iiwa7_scope/meshes/kuka7/visual/link_6.dae",
+      "bytes": 1559861,
+      "sha256": "c1dbeeb9aa9efb135526dfa0361cb733fb5ea2399420159d6eb511aa4af44ebd"
+    },
+    {
+      "path": "models/kuka_iiwa7_scope/meshes/kuka7/visual/link_7.dae",
+      "bytes": 545133,
+      "sha256": "39dc653d00a51f29ecb78c9ede2663fdeb8de9c456a60aaea4e24ca9d5740f08"
+    },
+    {
+      "path": "models/ur5/meshes/ur5/base.stl",
+      "bytes": 11834,
+      "sha256": "81c2ad265f7140313c305d9bfdf98d5b00f5978e9b01acbf12243602dc4dd151"
+    },
+    {
+      "path": "models/ur5/meshes/ur5/forearm.stl",
+      "bytes": 52584,
+      "sha256": "8e79aa80a532494ba5320c30b40363ff63d228e3d59e2904703dca341dcba2ac"
+    },
+    {
+      "path": "models/ur5/meshes/ur5/shoulder.stl",
+      "bytes": 33784,
+      "sha256": "1d62e23a8c3ff9e6334fb157c805e6202037bcfca65bc6a36c5c9ae866751b3b"
+    },
+    {
+      "path": "models/ur5/meshes/ur5/upperarm.stl",
+      "bytes": 58884,
+      "sha256": "55c11ac0ad1e144f230849b2033532e8b140b2e818ea497296d08dfb88757440"
+    },
+    {
+      "path": "models/ur5/meshes/ur5/visual/base.dae",
+      "bytes": 157910,
+      "sha256": "366e6cb99a2bf5027dae92d2bd428d27224b0a5af96ca9f1e68f5b92860c2011"
+    },
+    {
+      "path": "models/ur5/meshes/ur5/visual/forearm.dae",
+      "bytes": 1469403,
+      "sha256": "2fabc6738b33365b5c54b59304f128907c5e214d25d5e4cc40487b67718a3dbe"
+    },
+    {
+      "path": "models/ur5/meshes/ur5/visual/shoulder.dae",
+      "bytes": 1007765,
+      "sha256": "fd15be6d2edbc6403e00f4f6e00bd3970491d3d53cc77eeb55c98bcd8f6b49ca"
+    },
+    {
+      "path": "models/ur5/meshes/ur5/visual/upperarm.dae",
+      "bytes": 2004987,
+      "sha256": "06b46dce3dadb55a71dc55dc710a3a6206006a902e507f05267dde6ffe4c9c8c"
+    },
+    {
+      "path": "models/ur5/meshes/ur5/visual/wrist1.dae",
+      "bytes": 948689,
+      "sha256": "3eb98c0a440ea8f4e91fd2cbb3bf39bd8b96acbb5ebdb697e64603395f1d0a79"
+    },
+    {
+      "path": "models/ur5/meshes/ur5/visual/wrist2.dae",
+      "bytes": 947502,
+      "sha256": "2a60ae57fd85ee06e77482029b10fe09fd53dc68169138380e64d98d5f134f09"
+    },
+    {
+      "path": "models/ur5/meshes/ur5/visual/wrist3.dae",
+      "bytes": 123930,
+      "sha256": "23430d8b8ec0c94c5a69fe5e70931399d3d8e07d40f277334fe62d82b959cef5"
+    },
+    {
+      "path": "models/ur5/meshes/ur5/wrist1.stl",
+      "bytes": 35184,
+      "sha256": "0a1fd12150140efdee91650dcb4c2d0443065551a9207a2d2dbde58ff1fb4eb7"
+    },
+    {
+      "path": "models/ur5/meshes/ur5/wrist2.stl",
+      "bytes": 35184,
+      "sha256": "c1d9f7843366068cb331f3f5c43fa716d3eceeb8c80216eccbbc878905dab123"
+    },
+    {
+      "path": "models/ur5/meshes/ur5/wrist3.stl",
+      "bytes": 22384,
+      "sha256": "cf7220397b56f1d3047be9465eea1181d471b40fc82728052e31c97588585b4b"
+    },
+    {
+      "path": "models/ur5/ur5.urdf",
+      "bytes": 11354,
+      "sha256": "672a97440dc5aadaddfe2a238a3612fd9380155b0db1510e77e5644321230f1a"
+    },
+    {
+      "path": "models/ur5/ur5_visual.urdf",
+      "bytes": 11452,
+      "sha256": "e81a1f0891ee95fd426db934c346bcf3f92a6e9d0029ee13f091865fde4e398d"
+    },
+    {
+      "path": "scene_dual_arm.urdf",
+      "bytes": 28760,
+      "sha256": "6eaa8bb869a6dc6674bfa1272fcb903b9b6d9493bb9c4aed43fc80ceead7dd9e"
+    },
+    {
+      "path": "scene_dual_arm_stl.urdf",
+      "bytes": 28784,
+      "sha256": "4a818a067062cfa3f2a990168459e1163665d1097f28ea806169a0eb72be52f0"
+    },
+    {
+      "path": "scripts/build_scene.py",
+      "bytes": 20295,
+      "sha256": "b18559ab639618068127f209527d2c5307caa848c896b4d6c21b4ac5263948ac"
+    },
+    {
+      "path": "scripts/capture_pose.py",
+      "bytes": 5223,
+      "sha256": "31581897f46fc341bf3a1a28a06f0995a523d8a33816d083bb9fff385c96d29e"
+    },
+    {
+      "path": "scripts/check_scene.py",
+      "bytes": 4125,
+      "sha256": "5e3cd7fd7c0a3beff0aba3fa3b0b8693019f8abd844aab8925e86ecb5ce6cfd7"
+    },
+    {
+      "path": "scripts/fk.py",
+      "bytes": 6896,
+      "sha256": "67d16d84bae3dcb149f92efbe6ba38f644a43d5031d7d4407abf28eb6ec938f8"
+    },
+    {
+      "path": "scripts/preview_skeleton.py",
+      "bytes": 4929,
+      "sha256": "713c0a271c464103382186d4a7c7887f0d68f29786aa27a58cb5288d8fb4fc91"
+    },
+    {
+      "path": "scripts/pybullet_view.py",
+      "bytes": 3074,
+      "sha256": "ffb8217ca0c7007ad7fac7a79ec621581a855b3757a5d6ff1f81c41f1d81a913"
+    }
+  ]
+}

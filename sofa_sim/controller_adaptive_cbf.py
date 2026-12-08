@@ -276,6 +276,9 @@ class OnlineSmoothRLSEstimator:
         self.forget = float(forget)
         self.P = np.eye(3, dtype=float) * float(p0_scale)
         self.J_phys = np.zeros((7, 3), dtype=float)
+        # Per-channel innovation scale (EWMA RMS of prediction error per unit step)
+        # for uncertainty-aware Robust DT-CBF margin delta_{i,k} (Theorem 1).
+        self.sigma_y = np.array([0.15, 0.15, 0.15, 0.008, 0.015, 0.008, 0.08], dtype=float)
         self.initialized = False
 
     def initialize_with_micro_probes(
@@ -338,11 +341,52 @@ class OnlineSmoothRLSEstimator:
         K = P_dp / max(denom, 1e-9)
 
         err = np.asarray(dy_phys, dtype=float) - self.J_phys @ dp
+        step_norm = max(float(np.linalg.norm(dp)), 0.15)
+        err_per_mm = np.abs(err) / step_norm
+        # EWMA update of per-channel Jacobian residual scale
+        self.sigma_y = np.sqrt(
+            self.forget * (self.sigma_y ** 2) + (1.0 - self.forget) * (err_per_mm ** 2)
+        )
         self.J_phys += np.outer(err, K)
         self.P = (self.P - np.outer(K, P_dp)) / self.forget
         p_norm = float(np.linalg.norm(self.P, ord=2))
         if p_norm > 15.0:
             self.P *= 15.0 / p_norm
+
+    def robust_barrier_margins(
+        self,
+        trust_tis: np.ndarray,
+        active_tis_mask: np.ndarray | None = None,
+        f_max: float = F_MAX_N,
+        eps_safe: float = EPS_SAFE,
+        beta: float = 1.0,
+        lip_h: tuple[float, float, float] = (0.002, 0.001, 0.008),
+    ) -> np.ndarray:
+        """Compute Theorem 1 covariance-tightened DT-CBF margins delta_{i,k} >= 0 (7,).
+
+        Projects the RLS covariance onto the active tissue subspace A (where du_m != 0),
+        so unexcited locked axes (e.g., dy=0) do not artificially inflate lambda_max(P_A):
+            delta_{i,k} = beta * sigma_{i,k} * sqrt(lambda_max(P_{A,k})) * ||tau_{A}||_2
+                          + 0.5 * L_{h,i} * ||tau_{A}||_2^2
+        """
+        if active_tis_mask is None:
+            idx = np.array([0, 1, 2], dtype=int)
+        else:
+            idx = np.flatnonzero(np.asarray(active_tis_mask[:3], dtype=bool))
+        if len(idx) == 0:
+            return np.zeros(7, dtype=float)
+        P_sub = self.P[np.ix_(idx, idx)]
+        lam_max = float(np.max(np.linalg.eigvalsh(0.5 * (P_sub + P_sub.T))))
+        p_rad = float(np.sqrt(max(lam_max, 0.0)))
+        tau_p = float(np.linalg.norm(np.asarray(trust_tis, dtype=float)[idx]))
+        # Map y_phys channels: 4=F_r, 5=eps_max, 6=d_clear
+        d_f = float(beta) * self.sigma_y[4] * p_rad * tau_p + 0.5 * lip_h[0] * (tau_p ** 2)
+        d_e = float(beta) * self.sigma_y[5] * p_rad * tau_p + 0.5 * lip_h[1] * (tau_p ** 2)
+        d_c = float(beta) * self.sigma_y[6] * p_rad * tau_p + 0.5 * lip_h[2] * (tau_p ** 2)
+        d_f = min(d_f, 0.08 * float(f_max))
+        d_e = min(d_e, 0.08 * float(eps_safe))
+        d_c = min(d_c, 0.15)
+        return np.array([d_f, d_e, d_c, 0.0, 0.0, 0.0, 0.0], dtype=float)
 
 
 # Backward-compatible alias
@@ -426,8 +470,10 @@ def solve_cbf_osqp(
     f_max: float = F_MAX_N,
     eps_safe: float = EPS_SAFE,
     arc_slope: float = 0.38,
+    arc_axis_xy: tuple[float, float] = (1.0, 0.0),
     use_arc_cone: bool = True,
     use_cam_cap: bool = True,
+    delta_h: np.ndarray | None = None,
 ) -> tuple[np.ndarray, np.ndarray, float]:
     """Route B: Solve Pareto Gauss-Newton QP with embedded DT-CBF safety inequalities."""
     t0 = time.perf_counter()
@@ -466,6 +512,8 @@ def solve_cbf_osqp(
     )
     h_norm = h0 / h_scale
     J_h_norm = J_h / h_scale[:, None]
+    delta_norm = np.zeros(n_h, dtype=float) if delta_h is None else (np.asarray(delta_h, dtype=float) / h_scale)
+    cbf_lb = -gammas * h_norm + delta_norm
 
     rho_s = 800.0
     M_s = 250.0
@@ -474,18 +522,20 @@ def solve_cbf_osqp(
 
     A_box = sp.eye(n_u + n_h, format="csc")
     A_cbf = sp.hstack([sp.csc_matrix(J_h_norm), sp.eye(n_h, format="csc")], format="csc")
+    ax_x, ax_y = float(arc_axis_xy[0]), float(arc_axis_xy[1])
     arc_row = np.zeros((1, n_u + n_h), dtype=float)
-    arc_row[0, 0] = 1.0
+    arc_row[0, 0] = ax_x
+    arc_row[0, 1] = ax_y
     arc_row[0, 2] = float(arc_slope)
     A_arc = sp.csc_matrix(arc_row)
     if use_arc_cone:
         A_full = sp.vstack([A_box, A_cbf, A_arc], format="csc")
-        arc_rhs = -(float(x[0]) + float(arc_slope) * float(x[2]))
-        l_full = np.concatenate([lb_u, np.zeros(n_h), -gammas * h_norm, np.array([-np.inf])])
+        arc_rhs = -(ax_x * float(x[0]) + ax_y * float(x[1]) + float(arc_slope) * float(x[2]))
+        l_full = np.concatenate([lb_u, np.zeros(n_h), cbf_lb, np.array([-np.inf])])
         u_full = np.concatenate([ub_u, np.full(n_h, np.inf), np.full(n_h, np.inf), np.array([arc_rhs])])
     else:
         A_full = sp.vstack([A_box, A_cbf], format="csc")
-        l_full = np.concatenate([lb_u, np.zeros(n_h), -gammas * h_norm])
+        l_full = np.concatenate([lb_u, np.zeros(n_h), cbf_lb])
         u_full = np.concatenate([ub_u, np.full(n_h, np.inf), np.full(n_h, np.inf)])
 
     prob = osqp.OSQP()
@@ -532,12 +582,16 @@ def adaptive_cbf_step(
     cost_fn=cost_vector,
     viol_fn=hard_violation,
     arc_slope: float = 0.38,
+    arc_axis_xy: tuple[float, float] = (1.0, 0.0),
     trust: np.ndarray | None = None,
     rcov_gain: float = 1.35,
     clear_safe_mm: float = CLEAR_SAFE_MM,
     use_concave_rcov: bool = True,
     use_2d_center_denoise: bool = True,
     use_arc_cone: bool = True,
+    use_robust_cbf: bool = False,
+    robust_beta: float = 1.5,
+    robust_active_subspace: bool = True,
 ) -> dict:
     """Execute ONE model-free Smooth-RLS + Chain-Rule + DT-CBF-OSQP step (zero rollbacks)."""
     t_total0 = time.perf_counter()
@@ -573,11 +627,20 @@ def adaptive_cbf_step(
     ):
         eff_mask[:3] = False
 
+    trust_use = ONLINE_TRUST_STEP if trust is None else np.asarray(trust, dtype=float)
+    delta_h = None
+    if use_robust_cbf and use_cbf:
+        _active = eff_mask[:3] if robust_active_subspace else np.ones(3, dtype=bool)
+        delta_h = estimator.robust_barrier_margins(
+            trust_use[:3], active_tis_mask=_active, f_max=f_max, eps_safe=eps_safe, beta=robust_beta,
+        )
+
     du, slacks, osqp_ms = solve_cbf_osqp(
         obs0["c_vec"], obs0["h_vec"], J_c, J_h, x, eff_mask,
-        weights=weights, trust=(ONLINE_TRUST_STEP if trust is None else trust), use_cbf=use_cbf,
+        weights=weights, trust=trust_use, use_cbf=use_cbf,
         x_lo=x_lo, x_hi=x_hi, f_max=f_max, eps_safe=eps_safe, arc_slope=arc_slope,
-        use_arc_cone=use_arc_cone, use_cam_cap=use_2d_center_denoise,
+        arc_axis_xy=arc_axis_xy, use_arc_cone=use_arc_cone, use_cam_cap=use_2d_center_denoise,
+        delta_h=delta_h,
     )
 
     x_new = np.clip(x + du, x_lo, x_hi)
@@ -640,4 +703,8 @@ def adaptive_cbf_step(
         "sofa_ms": sofa_ms,
         "osqp_ms": osqp_ms,
         "geom_ms": geom_ms,
+        "lam_P": float(np.max(np.linalg.eigvalsh(0.5 * (estimator.P + estimator.P.T)))),
+        "lam_A": float(np.max(np.linalg.eigvalsh(0.5 * (estimator.P[np.ix_(np.flatnonzero(eff_mask[:3] if robust_active_subspace else np.ones(3, dtype=bool)), np.flatnonzero(eff_mask[:3] if robust_active_subspace else np.ones(3, dtype=bool)))] + 0.0)))) if np.any(eff_mask[:3] if robust_active_subspace else np.ones(3, dtype=bool)) else 0.0,
+        "delta_h": (None if delta_h is None else np.asarray(delta_h, dtype=float).tolist()),
+        "innov_norm": float(getattr(estimator, "last_err_norm", 0.0)),
     }

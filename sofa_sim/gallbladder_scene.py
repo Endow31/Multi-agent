@@ -238,6 +238,7 @@ class SofaGallbladderScene:
         rayleigh_stiffness: float = GB_RAYLEIGH_K,
         rayleigh_mass: float = GB_RAYLEIGH_M,
         anatomy_shift_xy_mm: tuple[float, float] = (0.0, 0.0),
+        anatomy_yaw_deg: float = 0.0,
         delta_deg: float = DELTA_DEFAULT,
     ):
         if grasp_point_mm is None:
@@ -261,6 +262,7 @@ class SofaGallbladderScene:
         self.rayleigh_stiffness = float(rayleigh_stiffness)
         self.rayleigh_mass = float(rayleigh_mass)
         self.anatomy_shift_xy_mm = (float(anatomy_shift_xy_mm[0]), float(anatomy_shift_xy_mm[1]))
+        self.anatomy_yaw_deg = float(anatomy_yaw_deg)
         self.delta_deg = float(delta_deg)
         self._gl_initialized = False
         self._gl_size = None
@@ -279,10 +281,29 @@ class SofaGallbladderScene:
         root.addObject("VisualStyle", displayFlags="showVisualModels")
 
         shift = np.array([self.anatomy_shift_xy_mm[0], self.anatomy_shift_xy_mm[1], 0.0])
+        pivot = np.array([float(GB_TARGET_CENTER[0]), float(GB_TARGET_CENTER[1]), 0.0])
+        yaw_rad = np.deg2rad(self.anatomy_yaw_deg)
+        c_y, s_y = float(np.cos(yaw_rad)), float(np.sin(yaw_rad))
+
+        def _xform(arr_mm: np.ndarray) -> np.ndarray:
+            out = np.asarray(arr_mm, dtype=float).copy()
+            if abs(self.anatomy_yaw_deg) > 1e-9:
+                rel = out - pivot[None, :]
+                rx = c_y * rel[:, 0] - s_y * rel[:, 1]
+                ry = s_y * rel[:, 0] + c_y * rel[:, 1]
+                out[:, 0] = rx + pivot[0]
+                out[:, 1] = ry + pivot[1]
+            return out + shift
 
         # ---------------- gallbladder geometry -----------------------------
-        pts_mm, tets = build_gb_grid()
-        pts_mm = pts_mm + shift
+        pts_local, tets = build_gb_grid()
+        # Fossa adhesion & neck cap indices defined in local organ frame before yaw rotation.
+        bottom = np.where((pts_local[:, 2] <= GB_Z_BOTTOM + 1.6) & (pts_local[:, 0] > 8.0))[0]
+        self.fossa_indices = np.asarray(bottom, dtype=int)
+        neck = np.where(pts_local[:, 0] <= GB_X0 + 1.0)[0]
+        self.neck_indices = np.asarray(neck, dtype=int)
+
+        pts_mm = _xform(pts_local)
         self.pos0_mm = pts_mm.copy()
         self.tets = tets
         self.pos0_m = pts_mm * 1e-3
@@ -295,13 +316,6 @@ class SofaGallbladderScene:
         self.grasp_indices = np.asarray(sorted(cand), dtype=int)
         self.grasp_init_pts_m = self.pos0_m[self.grasp_indices].copy()
         self.grasp_center_init_mm = self.grasp_init_pts_m.mean(axis=0) * 1000.0
-
-        # Fossa adhesion: bottom-side nodes (not the fixed neck).
-        bottom = np.where((pts_mm[:, 2] <= GB_Z_BOTTOM + 1.6) & (pts_mm[:, 0] > 8.0))[0]
-        self.fossa_indices = np.asarray(bottom, dtype=int)
-        # Neck cap (u=0) fixed to the liver.
-        neck = np.where(pts_mm[:, 0] <= GB_X0 + 1.0)[0]
-        self.neck_indices = np.asarray(neck, dtype=int)
 
         # ---------------- coupled anatomy solver ---------------------------
         coupled = root.addChild("CoupledAnatomy")
@@ -375,8 +389,8 @@ class SofaGallbladderScene:
 
         # ---------------- Calot bed: duct + artery chains ------------------
         duct_mm, artery_mm = calot_chains_mm()
-        duct_mm = duct_mm + shift
-        artery_mm = artery_mm + shift
+        duct_mm = _xform(duct_mm)
+        artery_mm = _xform(artery_mm)
         self.duct_rest_mm = duct_mm.copy()
         self.artery_rest_mm = artery_mm.copy()
         calot_mm = np.vstack([duct_mm, artery_mm])
@@ -815,24 +829,26 @@ class SofaGallbladderScene:
         self,
         pose: dict,
         out_path: str,
-        size: int = 700,
+        size: int | tuple[int, int] = 700,
         draw_overlay: bool = True,
         label_text: str | None = None,
     ) -> str:
-        if not self._gl_initialized or self._gl_size != size:
+        is_rect = isinstance(size, (tuple, list))
+        W, H = (int(size[0]), int(size[1])) if is_rect else (int(size), int(size))
+        if not self._gl_initialized or self._gl_size != (W, H):
             pygame.init()
             flags = pygame.OPENGL | pygame.DOUBLEBUF
             if hasattr(pygame, "HIDDEN"):
                 flags |= pygame.HIDDEN
-            pygame.display.set_mode((size, size), flags)
+            pygame.display.set_mode((W, H), flags)
             pygame.display.set_caption("SOFA 30-deg Laparoscope View - GB")
             Sofa.SofaGL.glewInit()
             Sofa.Simulation.initVisual(self.root)
             Sofa.Simulation.initTextures(self.root)
             self._gl_initialized = True
-            self._gl_size = size
+            self._gl_size = (W, H)
 
-        GL.glViewport(0, 0, size, size)
+        GL.glViewport(0, 0, W, H)
         GL.glClearColor(0.10, 0.11, 0.13, 1.0)
         GL.glEnable(GL.GL_DEPTH_TEST)
         GL.glEnable(GL.GL_LIGHTING)
@@ -850,7 +866,8 @@ class SofaGallbladderScene:
 
         GL.glMatrixMode(GL.GL_PROJECTION)
         GL.glLoadIdentity()
-        GLU.gluPerspective(2.0 * FOV_HALF, 1.0, 0.003, 1.5)
+        fov_y = 48.9 if is_rect else (2.0 * FOV_HALF)
+        GLU.gluPerspective(fov_y, W / float(H), 0.003, 1.5)
         GL.glMatrixMode(GL.GL_MODELVIEW)
         GL.glLoadIdentity()
         GLU.gluLookAt(
@@ -862,25 +879,33 @@ class SofaGallbladderScene:
         Sofa.SofaGL.draw(self.root)
         GL.glFinish()
 
-        raw = GL.glReadPixels(0, 0, size, size, GL.GL_RGB, GL.GL_UNSIGNED_BYTE)
-        img = Image.frombytes("RGB", (size, size), raw).transpose(Image.FLIP_TOP_BOTTOM)
+        raw = GL.glReadPixels(0, 0, W, H, GL.GL_RGB, GL.GL_UNSIGNED_BYTE)
+        img = Image.frombytes("RGB", (W, H), raw).transpose(Image.FLIP_TOP_BOTTOM)
 
         if draw_overlay:
-            arr = np.asarray(img, dtype=np.uint8).copy()
-            yy, xx = np.ogrid[:size, :size]
-            cx = cy = (size - 1) / 2.0
-            r_px = size * 0.48
-            outside = (xx - cx) ** 2 + (yy - cy) ** 2 > r_px ** 2
-            arr[outside] = 18
-            img = Image.fromarray(arr)
-            draw = ImageDraw.Draw(img)
-            draw.ellipse([cx - r_px, cy - r_px, cx + r_px, cy + r_px], outline=(180, 185, 195), width=2)
-            r_safe = r_px * MARGIN
-            draw.ellipse([cx - r_safe, cy - r_safe, cx + r_safe, cy + r_safe], outline=(255, 220, 90), width=2)
-            draw.line([cx - 8, cy, cx + 8, cy], fill=(255, 220, 90), width=1)
-            draw.line([cx, cy - 8, cx, cy + 8], fill=(255, 220, 90), width=1)
+            cx, cy = (W - 1) / 2.0, (H - 1) / 2.0
+            if is_rect:
+                draw = ImageDraw.Draw(img)
+                draw.rectangle([1, 1, W - 2, H - 2], outline=(160, 170, 185), width=2)
+                hw, hh = 0.5 * W * MARGIN, 0.5 * H * MARGIN
+                draw.rectangle([cx - hw, cy - hh, cx + hw, cy + hh], outline=(255, 220, 90), width=2)
+                draw.line([cx - 8, cy, cx + 8, cy], fill=(255, 220, 90), width=1)
+                draw.line([cx, cy - 8, cx, cy + 8], fill=(255, 220, 90), width=1)
+            else:
+                arr = np.asarray(img, dtype=np.uint8).copy()
+                yy, xx = np.ogrid[:H, :W]
+                r_px = W * 0.48
+                outside = (xx - cx) ** 2 + (yy - cy) ** 2 > r_px ** 2
+                arr[outside] = 18
+                img = Image.fromarray(arr)
+                draw = ImageDraw.Draw(img)
+                draw.ellipse([cx - r_px, cy - r_px, cx + r_px, cy + r_px], outline=(180, 185, 195), width=2)
+                r_safe = r_px * MARGIN
+                draw.ellipse([cx - r_safe, cy - r_safe, cx + r_safe, cy + r_safe], outline=(255, 220, 90), width=2)
+                draw.line([cx - 8, cy, cx + 8, cy], fill=(255, 220, 90), width=1)
+                draw.line([cx, cy - 8, cx, cy + 8], fill=(255, 220, 90), width=1)
             if label_text:
-                draw.rectangle([10, 10, size - 10, 38], fill=(20, 22, 28))
+                draw.rectangle([10, 10, W - 10, 38], fill=(20, 22, 28))
                 draw.text((18, 18), label_text, fill=(240, 244, 250))
         img.save(out_path)
         return out_path

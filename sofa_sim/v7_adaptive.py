@@ -10,6 +10,7 @@ Route B: optional 7-barrier discrete-time CBF inequalities embedded in OSQP
 """
 from __future__ import annotations
 
+import copy
 import gc
 import time
 import numpy as np
@@ -134,6 +135,14 @@ def run_adaptive(
     use_arc_cone: bool = True,
     override_grasp_xy: tuple[float, float] | None = None,
     use_lift_seed: bool | None = None,
+    use_robust_cbf: bool = False,
+    robust_beta: float = 1.5,
+    robust_active_subspace: bool = True,
+    record_diagnostics: bool = False,
+    sensor_noise: dict | None = None,
+    obs_delay_steps: int = 0,
+    shock_cfg: dict | None = None,
+    vision_obs_fn=None,
 ) -> dict:
     cfg, _case_fn, _slow_fn, init_fn, seed_policy, make_scene, pose_fn = model_components(model)
     cfg = dict(cfg)
@@ -144,6 +153,8 @@ def run_adaptive(
     x_lo, x_hi = np.asarray(cfg["x_lo"]), np.asarray(cfg["x_hi"])
 
     grasp_xy = tuple(override_grasp_xy) if override_grasp_xy is not None else slow["best"]["xy_mm"]
+    run_adaptive._shock_done = False
+    run_adaptive._last_ctrl = None
     sc = make_scene(case, grasp_xy)
     pose0 = pose0 or pose_fn(case)
     x = init_fn(pose0)
@@ -179,14 +190,15 @@ def run_adaptive(
         ev0 = sc.evaluate_scope(pose0, with_clearance=True)
         _snap("initial", 0, 0.0, ev_cur=ev0, pose_cur=pose0)
 
+    allow_lat = bool(case.get("allow_lateral", False))
     est = OnlineSmoothRLSEstimator(forget=float(rls_forget), p0_scale=2.0)
     x, ev, pose, probe_sofa_ms = est.initialize_with_micro_probes(
-        sc, case["port"], x, allow_lateral=False, delta=case["delta"], probe_mm=2.0,
+        sc, case["port"], x, allow_lateral=allow_lat, delta=case["delta"], probe_mm=2.0,
         x_lo=x_lo, x_hi=x_hi, f_max=f_max, eps_safe=eps_safe, cost_fn=cfg["cost_fn"],
         clear_safe_mm=float(cfg.get("clear_safe_mm", 0.80)),
         use_concave_rcov=use_concave_rcov, use_2d_center_denoise=use_2d_center_denoise,
     )
-    active_mask = np.array([True, False, True, True, True, True, True], dtype=bool)
+    active_mask = np.array([True, allow_lat, True, True, True, True, True], dtype=bool)
     cam_mask = np.array([False, False, False, True, True, True, True], dtype=bool)
 
     peak_f = float(ev["F_r"])
@@ -198,6 +210,7 @@ def run_adaptive(
     steps_used = 0
     last_rescue = -99
     lift_floor = 0.0
+    diagnostics = []
     n_rescue = 0
     cam_path_deg = 0.0
     tis_backtrack_mm = 0.0
@@ -227,22 +240,62 @@ def run_adaptive(
             n_rescue += 1
             _snap("pulse", k, 0.0)
 
+        # Optional sensor-noise / delay hooks (default None/0 leaves the original path untouched)
+        ev_ctrl, pose_ctrl = ev, pose
+        if vision_obs_fn is not None:
+            ev_ctrl = copy.deepcopy(ev)
+            ev_ctrl["roi_centre_mm"] = np.asarray(vision_obs_fn(sc, pose, ev), float)
+        if sensor_noise is not None or obs_delay_steps:
+            _rng = np.random.default_rng(7919 * int(case.get("seed", 0)) + 104729 * int(k) + 17)
+            ev_ctrl = copy.deepcopy(ev); pose_ctrl = copy.deepcopy(pose)
+            if sensor_noise:
+                for key, sig in (("roi_centre_mm", sensor_noise.get("sigma_O", 0.0)),
+                                 ("F_r", sensor_noise.get("sigma_F", 0.0)),
+                                 ("eps_max", sensor_noise.get("sigma_eps", 0.0))):
+                    if sig:
+                        ev_ctrl[key] = np.asarray(ev_ctrl[key], float) + _rng.normal(0.0, sig, np.asarray(ev_ctrl[key]).shape)
+                if sensor_noise.get("sigma_d", 0.0) and ev_ctrl.get("clearance"):
+                    for ck in ev_ctrl["clearance"]:
+                        ev_ctrl["clearance"][ck] = float(ev_ctrl["clearance"][ck]) + float(_rng.normal(0.0, sensor_noise["sigma_d"]))
+                if sensor_noise.get("outlier_frac", 0.0) and _rng.random() < float(sensor_noise["outlier_frac"]):
+                    ev_ctrl["roi_centre_mm"] = np.asarray(ev_ctrl["roi_centre_mm"], float) + np.array([3.0, 0.0, 0.0])
+            if obs_delay_steps > 0 and k > 1 and hasattr(run_adaptive, "_last_ctrl"):
+                prev = run_adaptive._last_ctrl
+                ev_ctrl["roi_centre_mm"] = np.array(prev["O"], float)
+                ev_ctrl["cover"] = float(prev["cover"])
+            run_adaptive._last_ctrl = {"O": np.asarray(ev_ctrl["roi_centre_mm"], float).copy(),
+                                       "cover": float(ev_ctrl.get("cover", 0.0))}
+        if shock_cfg is not None and int(k) == int(shock_cfg.get("at_step", 5)) and not getattr(run_adaptive, "_shock_done", False):
+            try:
+                obj = sc.root.CoupledAnatomy.fascia_bidirectional
+                obj.stiffness.value = [float(x) * float(shock_cfg.get("mult", 3.0)) for x in obj.stiffness.value]
+                run_adaptive._shock_done = True
+            except Exception:
+                pass
         res = adaptive_cbf_step(
-            sc, case["port"], x, ev, pose, est,
+            sc, case["port"], x, ev_ctrl, pose_ctrl, est,
             active_mask=(cam_mask if cam_mode else active_mask),
             weights=cfg["weights"], delta=case["delta"], use_cbf=use_cbf,
             settle_max_steps=20, lift_floor=lift_floor,
             x_lo=x_lo, x_hi=x_hi, f_max=f_max, eps_safe=eps_safe,
             cost_fn=cfg["cost_fn"], viol_fn=cfg["viol_fn"],
-            arc_slope=float(cfg["arc_slope"]), trust=np.asarray(cfg["trust"]),
+            arc_slope=float(cfg["arc_slope"]),
+            arc_axis_xy=tuple(case.get("arc_axis_xy", (1.0, 0.0))),
+            trust=np.asarray(cfg["trust"]),
             rcov_gain=float(cfg["rcov_gain"]), clear_safe_mm=float(cfg.get("clear_safe_mm", 0.80)),
             use_concave_rcov=use_concave_rcov, use_2d_center_denoise=use_2d_center_denoise,
-            use_arc_cone=use_arc_cone,
+            use_arc_cone=use_arc_cone, use_robust_cbf=use_robust_cbf, robust_beta=robust_beta,
+            robust_active_subspace=robust_active_subspace,
         )
         dx_step = np.asarray(res["x"], dtype=float) - prev_x
         cam_path_deg += abs(float(dx_step[3])) + abs(float(dx_step[4])) + abs(float(dx_step[6]))
         tis_backtrack_mm += max(0.0, -float(dx_step[2]))
         prev_x = np.asarray(res["x"], dtype=float).copy()
+        if record_diagnostics:
+            diagnostics.append({"k": int(k), "V": float(ev.get("V", 0.0)), "cover": float(ev.get("cover", 0.0)),
+                                "F": float(ev.get("F_r", 0.0)), "eps": float(ev.get("eps_max", 0.0)),
+                                "lam_P": res.get("lam_P"), "lam_A": res.get("lam_A"), "delta_h": res.get("delta_h"),
+                                "innov_norm": res.get("innov_norm", 0.0)})
         x, ev, pose = res["x"], res["ev"], res["pose"]
         if verbose:
             print(f"    k={k:2d} x={np.round(x[:3],2)} cov={ev['cover']:.2f} "
@@ -294,6 +347,8 @@ def run_adaptive(
     }
     if record_trajectory:
         out["trajectory"] = trajectory
+    if record_diagnostics:
+        out["diagnostics"] = diagnostics
     if "cover_duct" in ev:
         out["cover_duct"] = round(float(ev["cover_duct"]), 4)
         out["cover_artery"] = round(float(ev["cover_artery"]), 4)

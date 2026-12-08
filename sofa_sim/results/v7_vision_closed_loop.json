@@ -1,0 +1,115 @@
+{
+  "task": "TaskC RGB closed loop",
+  "rows": [
+    {
+      "port": "L_low",
+      "seed": 0,
+      "V": 0.392,
+      "cover": 0.9333,
+      "F_peak_N": 1.5279,
+      "eps_max": 0.6739,
+      "hard_ok": false,
+      "steps": 36,
+      "step_total_ms": 48.51
+    },
+    {
+      "port": "L_low",
+      "seed": 1,
+      "V": 0.33,
+      "cover": 0.9333,
+      "F_peak_N": 1.4229,
+      "eps_max": 0.5405,
+      "hard_ok": true,
+      "steps": 36,
+      "step_total_ms": 46.26
+    },
+    {
+      "port": "L_low",
+      "seed": 2,
+      "V": 0.0251,
+      "cover": 0.0667,
+      "F_peak_N": 0.6394,
+      "eps_max": 0.5982,
+      "hard_ok": true,
+      "steps": 36,
+      "step_total_ms": 45.96
+    },
+    {
+      "port": "L_low",
+      "seed": 3,
+      "V": 0.2103,
+      "cover": 0.7333,
+      "F_peak_N": 1.3955,
+      "eps_max": 0.6047,
+      "hard_ok": false,
+      "steps": 36,
+      "step_total_ms": 48.86
+    },
+    {
+      "port": "L_low",
+      "seed": 4,
+      "V": 0.3878,
+      "cover": 0.9333,
+      "F_peak_N": 1.4407,
+      "eps_max": 0.5172,
+      "hard_ok": true,
+      "steps": 36,
+      "step_total_ms": 46.34
+    },
+    {
+      "port": "U_mid",
+      "seed": 0,
+      "V": 0.3703,
+      "cover": 0.8,
+      "F_peak_N": 1.4453,
+      "eps_max": 0.5815,
+      "hard_ok": true,
+      "steps": 36,
+      "step_total_ms": 45.77
+    },
+    {
+      "port": "U_mid",
+      "seed": 1,
+      "V": 0.702,
+      "cover": 1.0,
+      "F_peak_N": 0.8208,
+      "eps_max": 0.4925,
+      "hard_ok": true,
+      "steps": 19,
+      "step_total_ms": 44.96
+    },
+    {
+      "port": "U_mid",
+      "seed": 2,
+      "V": 0.3847,
+      "cover": 1.0,
+      "F_peak_N": 0.6686,
+      "eps_max": 0.4303,
+      "hard_ok": true,
+      "steps": 14,
+      "step_total_ms": 43.59
+    },
+    {
+      "port": "U_mid",
+      "seed": 3,
+      "V": 0.8215,
+      "cover": 0.8667,
+      "F_peak_N": 1.4541,
+      "eps_max": 0.5943,
+      "hard_ok": true,
+      "steps": 36,
+      "step_total_ms": 47.91
+    },
+    {
+      "port": "U_mid",
+      "seed": 4,
+      "V": 0.3496,
+      "cover": 0.8667,
+      "F_peak_N": 1.2661,
+      "eps_max": 0.424,
+      "hard_ok": true,
+      "steps": 36,
+      "step_total_ms": 42.93
+    }
+  ]
+}

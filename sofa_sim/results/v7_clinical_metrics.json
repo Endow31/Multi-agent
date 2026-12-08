@@ -1,0 +1,6281 @@
+{
+  "task": "Task1 clinical external metrics",
+  "benchmark": "B2",
+  "ports": [
+    "L_low",
+    "U_mid"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "f_px": 791.1,
+  "image_wh": [
+    1280,
+    720
+  ],
+  "rows": [
+    {
+      "port": "L_low",
+      "seed": 0,
+      "method": "B_fixed",
+      "V": 0.4222,
+      "cover": 0.8667,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "L_low",
+        "port": [
+          214.1649323676896,
+          -2.1573982054610107e-14,
+          70.57525274902329
+        ],
+        "tip": [
+          68.39053406522711,
+          7.065800641549374,
+          17.455420248827032
+        ],
+        "shaft": [
+          -0.9385906968068306,
+          0.04549423509805678,
+          -0.3420201433256687
+        ],
+        "axis": [
+          -0.642033849292023,
+          0.031119889617458103,
+          -0.766044443118978
+        ],
+        "right": [
+          0.04841395376714554,
+          0.9988273569945072,
+          -3.469446951953614e-18
+        ],
+        "up": [
+          -0.7651461464608579,
+          0.03708724025274095,
+          0.6427876096865394
+        ],
+        "beta": 20.0,
+        "az_rel": -2.775,
+        "s_ins": 155.312,
+        "roll": 0.0,
+        "delta": 30.0
+      },
+      "dsep_min_px": 55.071,
+      "dsep_median_px": 126.285,
+      "dsep_min_mm": 2.919,
+      "dsep_median_mm": 7.892,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 0.9333,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 32.873626656645214,
+      "clip_artery_1.5mm": 19.643636796525968,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 32.873626656645214,
+      "clip_artery_2.0mm": 19.643636796525968,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "L_low",
+      "seed": 1,
+      "method": "B_fixed",
+      "V": 0.2279,
+      "cover": 0.8,
+      "hard_ok": false,
+      "final_scope_pose": {
+        "port_name": "L_low",
+        "port": [
+          214.1649323676896,
+          -2.1573982054610107e-14,
+          70.57525274902329
+        ],
+        "tip": [
+          73.53899935847977,
+          -8.229110988157888,
+          19.30403912350227
+        ],
+        "shaft": [
+          -0.9380878345188005,
+          -0.05489477468135488,
+          -0.3420201433256687
+        ],
+        "axis": [
+          -0.6416898712283728,
+          -0.03755023740869458,
+          -0.766044443118978
+        ],
+        "right": [
+          -0.05841779904097133,
+          0.9982922221249692,
+          -3.469446951953614e-18
+        ],
+        "up": [
+          -0.7647362093677291,
+          -0.04475063033457725,
+          0.6427876096865393
+        ],
+        "beta": 20.0,
+        "az_rel": 3.349,
+        "s_ins": 149.907,
+        "roll": 0.0,
+        "delta": 30.0
+      },
+      "dsep_min_px": 47.384,
+      "dsep_median_px": 99.679,
+      "dsep_min_mm": 2.873,
+      "dsep_median_mm": 6.851,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 24.068448523669627,
+      "clip_artery_1.5mm": 14.44378374221118,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 24.068448523669627,
+      "clip_artery_2.0mm": 14.44378374221118,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "L_low",
+      "seed": 2,
+      "method": "B_fixed",
+      "V": 0.0607,
+      "cover": 0.2667,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "L_low",
+        "port": [
+          214.1649323676896,
+          -2.1573982054610107e-14,
+          70.57525274902329
+        ],
+        "tip": [
+          74.73838952871336,
+          6.667868598510889,
+          16.006994490910365
+        ],
+        "shaft": [
+          -0.930297937847219,
+          0.044490125629772614,
+          -0.3640966568902533
+        ],
+        "axis": [
+          -0.6238211428069595,
+          0.029833325308894668,
+          -0.7809975380806476
+        ],
+        "right": [
+          0.04776892915372643,
+          0.9988584130934206,
+          0.0
+        ],
+        "up": [
+          -0.780105961517104,
+          0.037307416065809215,
+          0.6245341027613843
+        ],
+        "beta": 21.352,
+        "az_rel": -2.738,
+        "s_ins": 149.873,
+        "roll": 0.0,
+        "delta": 30.0
+      },
+      "dsep_min_px": 52.763,
+      "dsep_median_px": 111.654,
+      "dsep_min_mm": 2.992,
+      "dsep_median_mm": 7.582,
+      "visible_duct_ratio": 0.8667,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 19.702869180627726,
+      "clip_artery_1.5mm": 20.79425154147135,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 19.702869180627726,
+      "clip_artery_2.0mm": 20.79425154147135,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "L_low",
+      "seed": 3,
+      "method": "B_fixed",
+      "V": 0.0103,
+      "cover": 0.0667,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "L_low",
+        "port": [
+          214.1649323676896,
+          -2.1573982054610107e-14,
+          70.57525274902329
+        ],
+        "tip": [
+          69.38601214305547,
+          11.27485737352365,
+          15.27893125477084
+        ],
+        "shaft": [
+          -0.9317192351108131,
+          0.07255891584039842,
+          -0.35585737403710976
+        ],
+        "axis": [
+          -0.6295009426683187,
+          0.04902325099587494,
+          -0.775451664542345
+        ],
+        "right": [
+          0.07764129339934142,
+          0.9969813586819352,
+          -6.938893903907228e-18
+        ],
+        "up": [
+          -0.7731108541075954,
+          0.060207070203739894,
+          0.6314069337269795
+        ],
+        "beta": 20.846,
+        "az_rel": -4.453,
+        "s_ins": 155.389,
+        "roll": 0.0,
+        "delta": 30.0
+      },
+      "dsep_min_px": 59.888,
+      "dsep_median_px": 122.563,
+      "dsep_min_mm": 3.2,
+      "dsep_median_mm": 7.203,
+      "visible_duct_ratio": 0.9333,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 26.574826316406376,
+      "clip_artery_1.5mm": 19.88544494301003,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 26.574826316406376,
+      "clip_artery_2.0mm": 19.88544494301003,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "L_low",
+      "seed": 4,
+      "method": "B_fixed",
+      "V": 0.1099,
+      "cover": 0.5333,
+      "hard_ok": false,
+      "final_scope_pose": {
+        "port_name": "L_low",
+        "port": [
+          214.1649323676896,
+          -2.1573982054610107e-14,
+          70.57525274902329
+        ],
+        "tip": [
+          78.50222722125261,
+          8.535173953018028,
+          19.41718047354933
+        ],
+        "shaft": [
+          -0.9340652658475822,
+          0.05876640539399231,
+          -0.3522337132276727
+        ],
+        "axis": [
+          -0.6331549187892935,
+          0.03983473103563988,
+          -0.7729993809934401
+        ],
+        "right": [
+          0.06279051952931314,
+          0.9980267284282716,
+          0.0
+        ],
+        "up": [
+          -0.7714740432899622,
+          0.048537032728415565,
+          0.6344067756445845
+        ],
+        "beta": 20.624,
+        "az_rel": -3.6,
+        "s_ins": 145.239,
+        "roll": 0.0,
+        "delta": 30.0
+      },
+      "dsep_min_px": 38.795,
+      "dsep_median_px": 84.943,
+      "dsep_min_mm": 2.566,
+      "dsep_median_mm": 7.246,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 22.900851312636647,
+      "clip_artery_1.5mm": 22.42426138722826,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 22.900851312636647,
+      "clip_artery_2.0mm": 22.42426138722826,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "L_low",
+      "seed": 5,
+      "method": "B_fixed",
+      "V": 0.5885,
+      "cover": 1.0,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "L_low",
+        "port": [
+          214.1649323676896,
+          -2.1573982054610107e-14,
+          70.57525274902329
+        ],
+        "tip": [
+          65.83158550209839,
+          2.5839888155540973,
+          16.57813858119669
+        ],
+        "shaft": [
+          -0.9395500729402712,
+          0.016367101069529565,
+          -0.3420201433256687
+        ],
+        "axis": [
+          -0.6426901012173482,
+          0.011195756507252418,
+          -0.766044443118978
+        ],
+        "right": [
+          0.017417505158060093,
+          0.9998483037511585,
+          0.0
+        ],
+        "up": [
+          -0.765928237050511,
+          0.013342583039328072,
+          0.6427876096865394
+        ],
+        "beta": 20.0,
+        "az_rel": -0.998,
+        "s_ins": 157.877,
+        "roll": 0.0,
+        "delta": 30.0
+      },
+      "dsep_min_px": 53.847,
+      "dsep_median_px": 157.823,
+      "dsep_min_mm": 2.625,
+      "dsep_median_mm": 8.887,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 25.28522974035997,
+      "clip_artery_1.5mm": 19.44050810919109,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 25.28522974035997,
+      "clip_artery_2.0mm": 19.44050810919109,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "L_low",
+      "seed": 6,
+      "method": "B_fixed",
+      "V": 0.3413,
+      "cover": 0.8667,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "L_low",
+        "port": [
+          214.1649323676896,
+          -2.1573982054610107e-14,
+          70.57525274902329
+        ],
+        "tip": [
+          67.5623593874191,
+          -1.4277983964789471,
+          15.284297717449896
+        ],
+        "shaft": [
+          -0.9356277274107979,
+          -0.009112307797477332,
+          -0.3528706867206594
+        ],
+        "axis": [
+          -0.6338504041689238,
+          -0.006173224468588985,
+          -0.7734310288801145
+        ],
+        "right": [
+          -0.009738783275526821,
+          0.9999525769256823,
+          0.0
+        ],
+        "up": [
+          -0.7733943504029522,
+          -0.007532277168831161,
+          0.6338804647293111
+        ],
+        "beta": 20.663,
+        "az_rel": 0.558,
+        "s_ins": 156.689,
+        "roll": 0.0,
+        "delta": 30.0
+      },
+      "dsep_min_px": 60.221,
+      "dsep_median_px": 117.94,
+      "dsep_min_mm": 3.109,
+      "dsep_median_mm": 7.03,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 24.779580902337862,
+      "clip_artery_1.5mm": 16.47183923953655,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 24.779580902337862,
+      "clip_artery_2.0mm": 16.47183923953655,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "L_low",
+      "seed": 7,
+      "method": "B_fixed",
+      "V": 0.2124,
+      "cover": 0.8,
+      "hard_ok": false,
+      "final_scope_pose": {
+        "port_name": "L_low",
+        "port": [
+          214.1649323676896,
+          -2.1573982054610107e-14,
+          70.57525274902329
+        ],
+        "tip": [
+          73.60412068852659,
+          -4.741474186848061,
+          17.935864420222124
+        ],
+        "shaft": [
+          -0.9360174981465083,
+          -0.03157425425252908,
+          -0.35053432019125896
+        ],
+        "axis": [
+          -0.6354474035791914,
+          -0.02143525940962527,
+          -0.7718465695580348
+        ],
+        "right": [
+          -0.03371337149178297,
+          0.9994315427194886,
+          0.0
+        ],
+        "up": [
+          -0.7714078077561318,
+          -0.026021550134168334,
+          0.6358088337397444
+        ],
+        "beta": 20.52,
+        "az_rel": 1.932,
+        "s_ins": 150.169,
+        "roll": 0.0,
+        "delta": 30.0
+      },
+      "dsep_min_px": 52.538,
+      "dsep_median_px": 106.132,
+      "dsep_min_mm": 3.017,
+      "dsep_median_mm": 6.514,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 21.645754080534235,
+      "clip_artery_1.5mm": 15.489279724107949,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 19.78013918122781,
+      "clip_artery_2.0mm": 15.489279724107949,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "L_low",
+      "seed": 8,
+      "method": "B_fixed",
+      "V": 0.0285,
+      "cover": 0.2667,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "L_low",
+        "port": [
+          214.1649323676896,
+          -2.1573982054610107e-14,
+          70.57525274902329
+        ],
+        "tip": [
+          77.63153329435985,
+          7.090897269156983,
+          18.720349852564752
+        ],
+        "shaft": [
+          -0.9337468562882879,
+          0.048494383632699846,
+          -0.3546337591485391
+        ],
+        "axis": [
+          -0.6315702718375372,
+          0.0328007648403177,
+          -0.7746244906772246
+        ],
+        "right": [
+          0.05186535736783393,
+          0.9986540866111284,
+          -3.469446951953614e-18
+        ],
+        "up": [
+          -0.7735819132038743,
+          0.040176176034850596,
+          0.6324214563430389
+        ],
+        "beta": 20.771,
+        "az_rel": -2.973,
+        "s_ins": 146.221,
+        "roll": 0.0,
+        "delta": 30.0
+      },
+      "dsep_min_px": 49.156,
+      "dsep_median_px": 84.949,
+      "dsep_min_mm": 3.071,
+      "dsep_median_mm": 6.585,
+      "visible_duct_ratio": 0.9333,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 20.500445298693148,
+      "clip_artery_1.5mm": 15.871430527823117,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 20.500445298693148,
+      "clip_artery_2.0mm": 15.871430527823117,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "L_low",
+      "seed": 9,
+      "method": "B_fixed",
+      "V": 0.5443,
+      "cover": 1.0,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "L_low",
+        "port": [
+          214.1649323676896,
+          -2.1573982054610107e-14,
+          70.57525274902329
+        ],
+        "tip": [
+          69.55061192783523,
+          -2.933285567385678,
+          17.929118147333085
+        ],
+        "shaft": [
+          -0.9394993759369986,
+          -0.0190563420802436,
+          -0.3420201433256687
+        ],
+        "axis": [
+          -0.6426554224246972,
+          -0.013035305699095778,
+          -0.766044443118978
+        ],
+        "right": [
+          -0.020279335666492624,
+          0.9997943531271447,
+          -1.734723475976807e-18
+        ],
+        "up": [
+          -0.7658869084747825,
+          -0.015534872397461172,
+          0.6427876096865394
+        ],
+        "beta": 20.0,
+        "az_rel": 1.162,
+        "s_ins": 153.927,
+        "roll": 0.0,
+        "delta": 30.0
+      },
+      "dsep_min_px": 63.45,
+      "dsep_median_px": 153.619,
+      "dsep_min_mm": 3.317,
+      "dsep_median_mm": 9.687,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 25.81995908860781,
+      "clip_artery_1.5mm": 19.317977029008937,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 25.81995908860781,
+      "clip_artery_2.0mm": 19.317977029008937,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "L_low",
+      "seed": 0,
+      "method": "B_serial_fair",
+      "V": 0.6465,
+      "cover": 0.9333,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "L_low",
+        "port": [
+          214.1649323676896,
+          -2.1573982054610107e-14,
+          70.57525274902329
+        ],
+        "tip": [
+          59.838494724660364,
+          0.26127018220807613,
+          14.404942590505392
+        ],
+        "shaft": [
+          -0.9396912741384345,
+          0.0015908700684286018,
+          -0.3420201433256687
+        ],
+        "axis": [
+          -0.6440901721939147,
+          0.06521137929697673,
+          -0.7621648942934851
+        ],
+        "right": [
+          0.10073076542777681,
+          0.9949137213328272,
+          0.0
+        ],
+        "up": [
+          -0.7582883112507721,
+          0.07677345318436336,
+          0.6473829422425343
+        ],
+        "beta": 20.0,
+        "az_rel": -0.097,
+        "s_ins": 164.231,
+        "roll": -7.368,
+        "delta": 30.0
+      },
+      "dsep_min_px": 69.644,
+      "dsep_median_px": 157.178,
+      "dsep_min_mm": 2.946,
+      "dsep_median_mm": 7.348,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 0.8667,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 32.873626656645214,
+      "clip_artery_1.5mm": 17.87957271166753,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 32.873626656645214,
+      "clip_artery_2.0mm": 17.87957271166753,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "L_low",
+      "seed": 1,
+      "method": "B_serial_fair",
+      "V": 0.623,
+      "cover": 1.0,
+      "hard_ok": false,
+      "final_scope_pose": {
+        "port_name": "L_low",
+        "port": [
+          214.1649323676896,
+          -2.1573982054610107e-14,
+          70.57525274902329
+        ],
+        "tip": [
+          57.610185359972064,
+          -2.1641953129226366,
+          13.588540508387027
+        ],
+        "shaft": [
+          -0.9396028460773598,
+          -0.012988964655215013,
+          -0.3420201433256687
+        ],
+        "axis": [
+          -0.6427518913862482,
+          -0.007104928089916012,
+          -0.7660414650110252
+        ],
+        "right": [
+          -0.01105324488707982,
+          0.9999389110228016,
+          0.0
+        ],
+        "up": [
+          -0.7659946683214363,
+          -0.00846724390642425,
+          0.6427911588406939
+        ],
+        "beta": 20.0,
+        "az_rel": 0.792,
+        "s_ins": 166.618,
+        "roll": -0.204,
+        "delta": 30.0
+      },
+      "dsep_min_px": 68.977,
+      "dsep_median_px": 150.123,
+      "dsep_min_mm": 2.859,
+      "dsep_median_mm": 6.782,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 24.068448523669627,
+      "clip_artery_1.5mm": 14.44378374221118,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 24.068448523669627,
+      "clip_artery_2.0mm": 14.44378374221118,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "L_low",
+      "seed": 2,
+      "method": "B_serial_fair",
+      "V": 0.6722,
+      "cover": 1.0,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "L_low",
+        "port": [
+          214.1649323676896,
+          -2.1573982054610107e-14,
+          70.57525274902329
+        ],
+        "tip": [
+          59.47488931459449,
+          2.1087139008421363,
+          14.267450492888472
+        ],
+        "shaft": [
+          -0.9396053224632673,
+          0.012808573620368687,
+          -0.3420201433256687
+        ],
+        "axis": [
+          -0.64277535314054,
+          0.051770298448004,
+          -0.764303396298655
+        ],
+        "right": [
+          0.08028184991734504,
+          0.9967722029500266,
+          -6.938893903907227e-18
+        ],
+        "up": [
+          -0.7618363800507976,
+          0.061359690552965716,
+          0.644856820082056
+        ],
+        "beta": 20.0,
+        "az_rel": -0.781,
+        "s_ins": 164.633,
+        "roll": -4.934,
+        "delta": 30.0
+      },
+      "dsep_min_px": 69.588,
+      "dsep_median_px": 166.565,
+      "dsep_min_mm": 3.001,
+      "dsep_median_mm": 8.463,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 22.719648354469232,
+      "clip_artery_1.5mm": 20.79425154147135,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 22.719648354469232,
+      "clip_artery_2.0mm": 20.79425154147135,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "L_low",
+      "seed": 3,
+      "method": "B_serial_fair",
+      "V": 0.6445,
+      "cover": 1.0,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "L_low",
+        "port": [
+          214.1649323676896,
+          -2.1573982054610107e-14,
+          70.57525274902329
+        ],
+        "tip": [
+          58.367669442670376,
+          -0.06797938440502539,
+          13.869681066200727
+        ],
+        "shaft": [
+          -0.9396925313338031,
+          -0.0004100182417247932,
+          -0.3420201433256687
+        ],
+        "axis": [
+          -0.6433651670889529,
+          0.040149280533872685,
+          -0.7645059169484669
+        ],
+        "right": [
+          0.06228395867542813,
+          0.9980584694754701,
+          0.0
+        ],
+        "up": [
+          -0.7630216053745278,
+          0.04761645493833861,
+          0.6446167101082502
+        ],
+        "beta": 20.0,
+        "az_rel": 0.025,
+        "s_ins": 165.796,
+        "roll": -4.638,
+        "delta": 30.0
+      },
+      "dsep_min_px": 72.477,
+      "dsep_median_px": 159.539,
+      "dsep_min_mm": 3.197,
+      "dsep_median_mm": 7.699,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 28.792141453745103,
+      "clip_artery_1.5mm": 19.88544494301003,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 28.792141453745103,
+      "clip_artery_2.0mm": 19.88544494301003,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "L_low",
+      "seed": 4,
+      "method": "B_serial_fair",
+      "V": 0.7145,
+      "cover": 1.0,
+      "hard_ok": false,
+      "final_scope_pose": {
+        "port_name": "L_low",
+        "port": [
+          214.1649323676896,
+          -2.1573982054610107e-14,
+          70.57525274902329
+        ],
+        "tip": [
+          61.23820779700813,
+          3.2514229724011794,
+          14.901897858757593
+        ],
+        "shaft": [
+          -0.9394803018263,
+          0.019974584848082674,
+          -0.3420201433256687
+        ],
+        "axis": [
+          -0.6436352081759958,
+          -0.017439055782854776,
+          -0.7651337125820853
+        ],
+        "right": [
+          -0.02708468696909215,
+          0.9996331425737076,
+          0.0
+        ],
+        "up": [
+          -0.7648530175975179,
+          -0.020723407094785106,
+          0.6438714171869682
+        ],
+        "beta": 20.0,
+        "az_rel": -1.218,
+        "s_ins": 162.778,
+        "roll": 3.568,
+        "delta": 30.0
+      },
+      "dsep_min_px": 57.772,
+      "dsep_median_px": 132.998,
+      "dsep_min_mm": 2.507,
+      "dsep_median_mm": 7.259,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 22.900851312636647,
+      "clip_artery_1.5mm": 22.42426138722826,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 22.900851312636647,
+      "clip_artery_2.0mm": 22.42426138722826,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "L_low",
+      "seed": 5,
+      "method": "B_serial_fair",
+      "V": 0.6559,
+      "cover": 1.0,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "L_low",
+        "port": [
+          214.1649323676896,
+          -2.1573982054610107e-14,
+          70.57525274902329
+        ],
+        "tip": [
+          60.21047512078681,
+          -2.95070059222086,
+          14.530121962962582
+        ],
+        "shaft": [
+          -0.9395200759582754,
+          -0.018006899534499972,
+          -0.3420201433256687
+        ],
+        "axis": [
+          -0.6440893376101283,
+          0.029884633313654985,
+          -0.7643662956126824
+        ],
+        "right": [
+          0.046348411003596,
+          0.998925334946232,
+          0.0
+        ],
+        "up": [
+          -0.7635448578665094,
+          0.03542716322635276,
+          0.6447822625750069
+        ],
+        "beta": 20.0,
+        "az_rel": 1.098,
+        "s_ins": 163.865,
+        "roll": -4.844,
+        "delta": 30.0
+      },
+      "dsep_min_px": 62.598,
+      "dsep_median_px": 180.136,
+      "dsep_min_mm": 2.627,
+      "dsep_median_mm": 8.944,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 25.28522974035997,
+      "clip_artery_1.5mm": 19.44050810919109,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 25.28522974035997,
+      "clip_artery_2.0mm": 19.44050810919109,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "L_low",
+      "seed": 6,
+      "method": "B_serial_fair",
+      "V": 0.653,
+      "cover": 1.0,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "L_low",
+        "port": [
+          214.1649323676896,
+          -2.1573982054610107e-14,
+          70.57525274902329
+        ],
+        "tip": [
+          59.919633404054196,
+          -3.166340517057407,
+          14.422727637958324
+        ],
+        "shaft": [
+          -0.9394946915478557,
+          -0.019285904513106945,
+          -0.3420201433256687
+        ],
+        "axis": [
+          -0.6433611993621481,
+          0.011319039309792115,
+          -0.7654790960597173
+        ],
+        "right": [
+          0.01759087727021682,
+          0.999845268547521,
+          0.0
+        ],
+        "up": [
+          -0.7653606523673416,
+          0.013465448831703,
+          0.6434607629806172
+        ],
+        "beta": 20.0,
+        "az_rel": 1.176,
+        "s_ins": 164.179,
+        "roll": -2.811,
+        "delta": 30.0
+      },
+      "dsep_min_px": 68.876,
+      "dsep_median_px": 139.724,
+      "dsep_min_mm": 3.103,
+      "dsep_median_mm": 6.972,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 24.779580902337862,
+      "clip_artery_1.5mm": 16.47183923953655,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 24.779580902337862,
+      "clip_artery_2.0mm": 16.47183923953655,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "L_low",
+      "seed": 7,
+      "method": "B_serial_fair",
+      "V": 0.6807,
+      "cover": 1.0,
+      "hard_ok": false,
+      "final_scope_pose": {
+        "port_name": "L_low",
+        "port": [
+          214.1649323676896,
+          -2.1573982054610107e-14,
+          70.57525274902329
+        ],
+        "tip": [
+          59.05331822317416,
+          0.4412761555820127,
+          14.119013750685134
+        ],
+        "shaft": [
+          -0.9396888181436351,
+          0.0026733154148438775,
+          -0.3420201433256687
+        ],
+        "axis": [
+          -0.6430398754768197,
+          -0.021619335713303618,
+          -0.7655274801534374
+        ],
+        "right": [
+          -0.03360153591095546,
+          0.9994353089542238,
+          3.469446951953614e-18
+        ],
+        "up": [
+          -0.7650951936400991,
+          -0.025722899115198972,
+          0.6434031995024027
+        ],
+        "beta": 20.0,
+        "az_rel": -0.163,
+        "s_ins": 165.067,
+        "roll": 2.688,
+        "delta": 30.0
+      },
+      "dsep_min_px": 71.525,
+      "dsep_median_px": 145.856,
+      "dsep_min_mm": 3.017,
+      "dsep_median_mm": 6.5,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 21.645754080534235,
+      "clip_artery_1.5mm": 15.489279724107949,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 19.78013918122781,
+      "clip_artery_2.0mm": 15.489279724107949,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "L_low",
+      "seed": 8,
+      "method": "B_serial_fair",
+      "V": 0.6956,
+      "cover": 1.0,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "L_low",
+        "port": [
+          214.1649323676896,
+          -2.1573982054610107e-14,
+          70.57525274902329
+        ],
+        "tip": [
+          55.77071953329846,
+          -4.642925470977627,
+          12.899711939729123
+        ],
+        "shaft": [
+          -0.9392891790074904,
+          -0.027532885045410155,
+          -0.3420201433256687
+        ],
+        "axis": [
+          -0.649890894949231,
+          0.09069896121163704,
+          -0.7545962649637339
+        ],
+        "right": [
+          0.13822071289790366,
+          0.9904014511934014,
+          0.0
+        ],
+        "up": [
+          -0.7473532358852024,
+          0.10430083369338271,
+          0.6561893605528684
+        ],
+        "beta": 20.0,
+        "az_rel": 1.679,
+        "s_ins": 168.632,
+        "roll": -12.674,
+        "delta": 30.0
+      },
+      "dsep_min_px": 73.674,
+      "dsep_median_px": 151.055,
+      "dsep_min_mm": 3.06,
+      "dsep_median_mm": 6.611,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 22.375612975717377,
+      "clip_artery_1.5mm": 15.871430527823117,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 22.375612975717377,
+      "clip_artery_2.0mm": 15.871430527823117,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "L_low",
+      "seed": 9,
+      "method": "B_serial_fair",
+      "V": 0.6109,
+      "cover": 1.0,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "L_low",
+        "port": [
+          214.1649323676896,
+          -2.1573982054610107e-14,
+          70.57525274902329
+        ],
+        "tip": [
+          65.26935711163603,
+          -3.573923412198855,
+          16.366086092334776
+        ],
+        "shaft": [
+          -0.9394220411493818,
+          -0.022548839487175357,
+          -0.3420201433256687
+        ],
+        "axis": [
+          -0.6430387748382468,
+          -0.00044906180606350826,
+          -0.765833488689298
+        ],
+        "right": [
+          -0.000698343107966589,
+          0.9999997561584222,
+          5.421010862427522e-20
+        ],
+        "up": [
+          -0.7658333019472517,
+          -0.00053481453867618,
+          0.6430389316378742
+        ],
+        "beta": 20.0,
+        "az_rel": 1.375,
+        "s_ins": 158.497,
+        "roll": -1.717,
+        "delta": 30.0
+      },
+      "dsep_min_px": 70.052,
+      "dsep_median_px": 170.506,
+      "dsep_min_mm": 3.317,
+      "dsep_median_mm": 9.642,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 25.81995908860781,
+      "clip_artery_1.5mm": 19.317977029008937,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 25.81995908860781,
+      "clip_artery_2.0mm": 19.317977029008937,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "L_low",
+      "seed": 0,
+      "method": "C_pareto_3d",
+      "V": 0.5795,
+      "cover": 0.8667,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "L_low",
+        "port": [
+          214.1649323676896,
+          -2.1573982054610107e-14,
+          70.57525274902329
+        ],
+        "tip": [
+          64.03550800586731,
+          3.889324845683225,
+          15.914277483001563
+        ],
+        "shaft": [
+          -0.9393774441040575,
+          0.024335962442798974,
+          -0.3420201433256687
+        ],
+        "axis": [
+          -0.6449044612401402,
+          0.1439833534178612,
+          -0.7505777973075888
+        ],
+        "right": [
+          0.2178983898660874,
+          0.9759714604914258,
+          0.0
+        ],
+        "up": [
+          -0.7325425090507248,
+          0.1635496935025581,
+          0.6607820897912474
+        ],
+        "beta": 20.0,
+        "az_rel": -1.484,
+        "s_ins": 159.818,
+        "roll": -14.742,
+        "delta": 30.0
+      },
+      "dsep_min_px": 50.973,
+      "dsep_median_px": 149.782,
+      "dsep_min_mm": 2.771,
+      "dsep_median_mm": 8.298,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 0.8667,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 33.72988377260107,
+      "clip_artery_1.5mm": 29.28507038515196,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 33.72988377260107,
+      "clip_artery_2.0mm": 29.28507038515196,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "L_low",
+      "seed": 1,
+      "method": "C_pareto_3d",
+      "V": 0.5665,
+      "cover": 0.8,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "L_low",
+        "port": [
+          214.1649323676896,
+          -2.1573982054610107e-14,
+          70.57525274902329
+        ],
+        "tip": [
+          65.32208351828925,
+          -3.02685156057586,
+          16.38968548222425
+        ],
+        "shaft": [
+          -0.9394983768614156,
+          -0.01910553412639078,
+          -0.3420201433256687
+        ],
+        "axis": [
+          -0.6433342542569324,
+          0.010771755167260196,
+          -0.7655096384698845
+        ],
+        "right": [
+          0.01674129037273278,
+          0.9998598547779863,
+          -1.734723475976807e-18
+        ],
+        "up": [
+          -0.7654023559516475,
+          0.012815619140750028,
+          0.6434244271161196
+        ],
+        "beta": 20.0,
+        "az_rel": 1.165,
+        "s_ins": 158.428,
+        "roll": -2.734,
+        "delta": 30.0
+      },
+      "dsep_min_px": 63.334,
+      "dsep_median_px": 141.862,
+      "dsep_min_mm": 2.994,
+      "dsep_median_mm": 7.288,
+      "visible_duct_ratio": 0.7333,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": false,
+      "clinical_resolvable_15": false,
+      "clinical_resolvable_20": false,
+      "clip_duct_1.5mm": 18.0305306814416,
+      "clip_artery_1.5mm": 17.295250091253266,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 16.643805641097615,
+      "clip_artery_2.0mm": 17.295250091253266,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "L_low",
+      "seed": 2,
+      "method": "C_pareto_3d",
+      "V": 0.6264,
+      "cover": 0.8667,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "L_low",
+        "port": [
+          214.1649323676896,
+          -2.1573982054610107e-14,
+          70.57525274902329
+        ],
+        "tip": [
+          63.700548901955756,
+          2.613231107670157,
+          15.802436896134076
+        ],
+        "shaft": [
+          -0.9395509286317639,
+          0.016317906320335814,
+          -0.3420201433256687
+        ],
+        "axis": [
+          -0.6444168527451122,
+          0.11136144038120806,
+          -0.7565220085987632
+        ],
+        "right": [
+          0.17028570298434392,
+          0.9853947327640471,
+          1.3877787807814457e-17
+        ],
+        "up": [
+          -0.7454728024932985,
+          0.12882488205736828,
+          0.6539682335600812
+        ],
+        "beta": 20.0,
+        "az_rel": -0.995,
+        "s_ins": 160.145,
+        "roll": -11.555,
+        "delta": 30.0
+      },
+      "dsep_min_px": 63.082,
+      "dsep_median_px": 139.769,
+      "dsep_min_mm": 2.976,
+      "dsep_median_mm": 7.531,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 0.8667,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 31.223672062097986,
+      "clip_artery_1.5mm": 18.954173147962585,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 31.223672062097986,
+      "clip_artery_2.0mm": 18.954173147962585,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "L_low",
+      "seed": 3,
+      "method": "C_pareto_3d",
+      "V": 0.5568,
+      "cover": 0.8667,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "L_low",
+        "port": [
+          214.1649323676896,
+          -2.1573982054610107e-14,
+          70.57525274902329
+        ],
+        "tip": [
+          63.93707294278448,
+          5.519107545785269,
+          15.859896280212787
+        ],
+        "shaft": [
+          -0.9390591111528852,
+          0.03449938144724111,
+          -0.3420201433256687
+        ],
+        "axis": [
+          -0.6419538170926374,
+          0.035913344240713435,
+          -0.7659017746588924
+        ],
+        "right": [
+          0.05585647390557481,
+          0.9984388085019712,
+          0.0
+        ],
+        "up": [
+          -0.7647060553199698,
+          0.04278057249046787,
+          0.6429575970267083
+        ],
+        "beta": 20.0,
+        "az_rel": -2.104,
+        "s_ins": 159.977,
+        "roll": -1.412,
+        "delta": 30.0
+      },
+      "dsep_min_px": 66.482,
+      "dsep_median_px": 170.841,
+      "dsep_min_mm": 3.168,
+      "dsep_median_mm": 8.886,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 0.8667,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 28.154436331610395,
+      "clip_artery_1.5mm": 19.816704398256764,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 28.154436331610395,
+      "clip_artery_2.0mm": 19.816704398256764,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "L_low",
+      "seed": 4,
+      "method": "C_pareto_3d",
+      "V": 0.5782,
+      "cover": 0.8,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "L_low",
+        "port": [
+          214.1649323676896,
+          -2.1573982054610107e-14,
+          70.57525274902329
+        ],
+        "tip": [
+          70.36080294847423,
+          1.7118023220382692,
+          18.231121933889646
+        ],
+        "shaft": [
+          -0.9396260514571977,
+          0.011185033859793855,
+          -0.3420201433256687
+        ],
+        "axis": [
+          -0.645698762647958,
+          0.11885974814758463,
+          -0.7542847394619547
+        ],
+        "right": [
+          0.18103756433791748,
+          0.9834761818664417,
+          -1.3877787807814454e-17
+        ],
+        "up": [
+          -0.7418210756061672,
+          0.136553872049453,
+          0.6565474330273564
+        ],
+        "beta": 20.0,
+        "az_rel": -0.682,
+        "s_ins": 153.044,
+        "roll": -12.846,
+        "delta": 30.0
+      },
+      "dsep_min_px": 31.184,
+      "dsep_median_px": 139.961,
+      "dsep_min_mm": 1.455,
+      "dsep_median_mm": 7.495,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 0.6,
+      "clinical_resolvable_10": false,
+      "clinical_resolvable_15": false,
+      "clinical_resolvable_20": false,
+      "clip_duct_1.5mm": 27.08590450648171,
+      "clip_artery_1.5mm": 9.831813757694691,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 25.18457691759675,
+      "clip_artery_2.0mm": 9.831813757694691,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "L_low",
+      "seed": 5,
+      "method": "C_pareto_3d",
+      "V": 0.5909,
+      "cover": 0.8667,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "L_low",
+        "port": [
+          214.1649323676896,
+          -2.1573982054610107e-14,
+          70.57525274902329
+        ],
+        "tip": [
+          65.12752155457304,
+          1.9275918743939635,
+          16.184081924264483
+        ],
+        "shaft": [
+          -0.9393271996994692,
+          0.012148892467062378,
+          -0.3428072582612238
+        ],
+        "axis": [
+          -0.6424206954718537,
+          -0.009090056037974116,
+          -0.7662982584546871
+        ],
+        "right": [
+          -0.01414827738457045,
+          0.9998999081143319,
+          0.0
+        ],
+        "up": [
+          -0.7662215582170142,
+          -0.010841800319930171,
+          0.642485003007318
+        ],
+        "beta": 20.048,
+        "az_rel": -0.741,
+        "s_ins": 158.664,
+        "roll": 1.994,
+        "delta": 30.0
+      },
+      "dsep_min_px": 67.311,
+      "dsep_median_px": 150.072,
+      "dsep_min_mm": 3.189,
+      "dsep_median_mm": 8.28,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 0.8,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 28.871067854298495,
+      "clip_artery_1.5mm": 16.68248237236889,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 28.871067854298495,
+      "clip_artery_2.0mm": 16.68248237236889,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "L_low",
+      "seed": 6,
+      "method": "C_pareto_3d",
+      "V": 0.6677,
+      "cover": 1.0,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "L_low",
+        "port": [
+          214.1649323676896,
+          -2.1573982054610107e-14,
+          70.57525274902329
+        ],
+        "tip": [
+          65.91416198745961,
+          -3.2892063703206533,
+          16.603106051659466
+        ],
+        "shaft": [
+          -0.9394614229058199,
+          -0.02084361847811609,
+          -0.3420201433256687
+        ],
+        "axis": [
+          -0.6430278183460147,
+          0.00038683441110470493,
+          -0.765842722229769
+        ],
+        "right": [
+          0.0006015825910949055,
+          0.9999998190491768,
+          0.0
+        ],
+        "up": [
+          -0.765842583649898,
+          0.0004607176492101605,
+          0.6430279347024488
+        ],
+        "beta": 20.0,
+        "az_rel": 1.271,
+        "s_ins": 157.804,
+        "roll": -1.679,
+        "delta": 30.0
+      },
+      "dsep_min_px": 63.836,
+      "dsep_median_px": 159.755,
+      "dsep_min_mm": 3.133,
+      "dsep_median_mm": 8.836,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 28.123370822680215,
+      "clip_artery_1.5mm": 23.67703048578972,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 28.123370822680215,
+      "clip_artery_2.0mm": 23.67703048578972,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "L_low",
+      "seed": 7,
+      "method": "C_pareto_3d",
+      "V": 0.5854,
+      "cover": 0.8,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "L_low",
+        "port": [
+          214.1649323676896,
+          -2.1573982054610107e-14,
+          70.57525274902329
+        ],
+        "tip": [
+          76.15641738549425,
+          -1.4765912682605524,
+          20.341386218209024
+        ],
+        "shaft": [
+          -0.9396388399730065,
+          -0.01005345580743039,
+          -0.3420201433256687
+        ],
+        "axis": [
+          -0.6450858733817431,
+          0.06142659337492652,
+          -0.7616370458359185
+        ],
+        "right": [
+          0.09479356002882652,
+          0.9954969517668355,
+          0.0
+        ],
+        "up": [
+          -0.7582073574823545,
+          0.07219828702462523,
+          0.6480038660458247
+        ],
+        "beta": 20.0,
+        "az_rel": 0.613,
+        "s_ins": 146.874,
+        "roll": -7.854,
+        "delta": 30.0
+      },
+      "dsep_min_px": 55.617,
+      "dsep_median_px": 99.544,
+      "dsep_min_mm": 3.013,
+      "dsep_median_mm": 6.01,
+      "visible_duct_ratio": 0.6667,
+      "visible_artery_ratio": 0.8,
+      "clinical_resolvable_10": false,
+      "clinical_resolvable_15": false,
+      "clinical_resolvable_20": false,
+      "clip_duct_1.5mm": 11.763576548504437,
+      "clip_artery_1.5mm": 16.16317901525355,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 11.763576548504437,
+      "clip_artery_2.0mm": 8.203465100564411,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "L_low",
+      "seed": 8,
+      "method": "C_pareto_3d",
+      "V": 0.5967,
+      "cover": 0.8667,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "L_low",
+        "port": [
+          214.1649323676896,
+          -2.1573982054610107e-14,
+          70.57525274902329
+        ],
+        "tip": [
+          63.644381319499075,
+          5.6140422568063695,
+          15.752159935065201
+        ],
+        "shaft": [
+          -0.9390396966048868,
+          0.03502384558684395,
+          -0.3420201433256687
+        ],
+        "axis": [
+          -0.6500468730163199,
+          -0.08066264050701613,
+          -0.755600821405152
+        ],
+        "right": [
+          -0.12314298478143822,
+          0.9923889385211417,
+          -1.3877787807814457e-17
+        ],
+        "up": [
+          -0.7498498970999615,
+          -0.09304694045113683,
+          0.6550323646140392
+        ],
+        "beta": 20.0,
+        "az_rel": -2.136,
+        "s_ins": 160.292,
+        "roll": 12.103,
+        "delta": 30.0
+      },
+      "dsep_min_px": 68.317,
+      "dsep_median_px": 164.681,
+      "dsep_min_mm": 3.192,
+      "dsep_median_mm": 8.584,
+      "visible_duct_ratio": 0.8667,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 25.413191732160094,
+      "clip_artery_1.5mm": 21.08025536120705,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 25.413191732160094,
+      "clip_artery_2.0mm": 21.08025536120705,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "L_low",
+      "seed": 9,
+      "method": "C_pareto_3d",
+      "V": 0.6277,
+      "cover": 0.8667,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "L_low",
+        "port": [
+          214.1649323676896,
+          -2.1573982054610107e-14,
+          70.57525274902329
+        ],
+        "tip": [
+          64.44663957542744,
+          -3.8603701155647565,
+          16.025653346815858
+        ],
+        "shaft": [
+          -0.9393028099870269,
+          -0.02421919479252373,
+          -0.34223334401264444
+        ],
+        "axis": [
+          -0.643816855661048,
+          0.020292128748189083,
+          -0.764910508411009
+        ],
+        "right": [
+          0.03150283628789723,
+          0.9995036624774408,
+          0.0
+        ],
+        "up": [
+          -0.7645308546242848,
+          0.024096850521364253,
+          0.6441365648078143
+        ],
+        "beta": 20.013,
+        "az_rel": 1.477,
+        "s_ins": 159.393,
+        "roll": -4.23,
+        "delta": 30.0
+      },
+      "dsep_min_px": 69.764,
+      "dsep_median_px": 148.287,
+      "dsep_min_mm": 3.23,
+      "dsep_median_mm": 7.645,
+      "visible_duct_ratio": 0.8,
+      "visible_artery_ratio": 0.8667,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 22.4671283028881,
+      "clip_artery_1.5mm": 17.76825698816905,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 22.4671283028881,
+      "clip_artery_2.0mm": 17.76825698816905,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "L_low",
+      "seed": 0,
+      "method": "C_adaptive_nocbf",
+      "V": 0.7161,
+      "cover": 1.0,
+      "hard_ok": false,
+      "final_scope_pose": {
+        "port_name": "L_low",
+        "port": [
+          214.1649323676896,
+          -2.1573982054610107e-14,
+          70.57525274902329
+        ],
+        "tip": [
+          65.7147495298272,
+          2.1610136299237808,
+          16.538079929888355
+        ],
+        "shaft": [
+          -0.9395930702478303,
+          0.013677810242949999,
+          -0.3420201453850544
+        ],
+        "axis": [
+          -0.6427645479365516,
+          0.006459630901262924,
+          -0.766036558582252
+        ],
+        "right": [
+          0.010049254805207438,
+          0.9999495049640557,
+          0.0
+        ],
+        "up": [
+          -0.7659978775386916,
+          0.007698096567297264,
+          0.6427970059944742
+        ],
+        "beta": 20.000000125566704,
+        "az_rel": -0.8340051399773128,
+        "s_ins": 157.99412270963924,
+        "roll": 0.3319611123453628,
+        "delta": 30.0
+      },
+      "dsep_min_px": 59.386,
+      "dsep_median_px": 157.833,
+      "dsep_min_mm": 2.6,
+      "dsep_median_mm": 8.635,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 29.91596809996651,
+      "clip_artery_1.5mm": 30.053760789411992,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 25.341326810274026,
+      "clip_artery_2.0mm": 30.053760789411992,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "L_low",
+      "seed": 1,
+      "method": "C_adaptive_nocbf",
+      "V": 0.7673,
+      "cover": 0.9333,
+      "hard_ok": false,
+      "final_scope_pose": {
+        "port_name": "L_low",
+        "port": [
+          214.1649323676896,
+          -2.1573982054610107e-14,
+          70.57525274902329
+        ],
+        "tip": [
+          75.95929684937764,
+          -1.5296785766848449,
+          20.269434170758736
+        ],
+        "shaft": [
+          -0.9396350682013813,
+          -0.010400007411702045,
+          -0.34202014334249686
+        ],
+        "axis": [
+          -0.6427860890015287,
+          -0.0039951642023673675,
+          -0.7660353010463128
+        ],
+        "right": [
+          -0.0062152667960620155,
+          0.9999806850427932,
+          -4.336808689942018e-19
+        ],
+        "up": [
+          -0.7660205051072542,
+          -0.004761113771204518,
+          0.6427985046271382
+        ],
+        "beta": 20.00000000102606,
+        "az_rel": 0.6341315061637598,
+        "s_ins": 147.08437370569902,
+        "roll": -0.357423441307811,
+        "delta": 30.0
+      },
+      "dsep_min_px": 50.204,
+      "dsep_median_px": 120.924,
+      "dsep_min_mm": 2.563,
+      "dsep_median_mm": 6.742,
+      "visible_duct_ratio": 0.9333,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 24.347279918050287,
+      "clip_artery_1.5mm": 26.914911079256832,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 24.347279918050287,
+      "clip_artery_2.0mm": 20.223749171423158,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "L_low",
+      "seed": 2,
+      "method": "C_adaptive_nocbf",
+      "V": 0.6616,
+      "cover": 1.0,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "L_low",
+        "port": [
+          214.1649323676896,
+          -2.1573982054610107e-14,
+          70.57525274902329
+        ],
+        "tip": [
+          60.4502978847778,
+          2.7912396290959114,
+          14.618478079682184
+        ],
+        "shaft": [
+          -0.9395377347562431,
+          0.017060671985491306,
+          -0.3420201433256687
+        ],
+        "axis": [
+          -0.6426743335580953,
+          0.012076850544490229,
+          -0.7660442876665711
+        ],
+        "right": [
+          0.018788238730446633,
+          0.9998234854640131,
+          1.7347234759768067e-18
+        ],
+        "up": [
+          -0.7659090697145884,
+          0.014392622954774476,
+          0.6427877949474582
+        ],
+        "beta": 20.0,
+        "az_rel": -1.0402957184972956,
+        "s_ins": 163.60666399715393,
+        "roll": -0.04660778428382224,
+        "delta": 30.0
+      },
+      "dsep_min_px": 67.823,
+      "dsep_median_px": 165.093,
+      "dsep_min_mm": 2.963,
+      "dsep_median_mm": 8.436,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 23.298869456115003,
+      "clip_artery_1.5mm": 21.501787775337807,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 23.298869456115003,
+      "clip_artery_2.0mm": 21.501787775337807,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "L_low",
+      "seed": 3,
+      "method": "C_adaptive_nocbf",
+      "V": 0.6123,
+      "cover": 0.8,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "L_low",
+        "port": [
+          214.1649323676896,
+          -2.1573982054610107e-14,
+          70.57525274902329
+        ],
+        "tip": [
+          63.897112610089124,
+          2.400430110954995,
+          15.875261313626922
+        ],
+        "shaft": [
+          -0.9395727483821772,
+          0.015009059958995404,
+          -0.34202014358325317
+        ],
+        "axis": [
+          -0.6428701468779731,
+          0.0015824809942301885,
+          -0.7659735439341208
+        ],
+        "right": [
+          0.002461579850121947,
+          0.9999969703077313,
+          0.0
+        ],
+        "up": [
+          -0.7659712232699967,
+          0.0018855050414747295,
+          0.6428720945825876
+        ],
+        "beta": 20.00000001570567,
+        "az_rel": -0.915184752886092,
+        "s_ins": 159.932075527246,
+        "roll": 0.9953741134331726,
+        "delta": 30.0
+      },
+      "dsep_min_px": 64.629,
+      "dsep_median_px": 132.186,
+      "dsep_min_mm": 2.985,
+      "dsep_median_mm": 6.182,
+      "visible_duct_ratio": 0.9333,
+      "visible_artery_ratio": 0.8,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 28.844864474270086,
+      "clip_artery_1.5mm": 18.182232370687675,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 28.844864474270086,
+      "clip_artery_2.0mm": 18.182232370687675,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "L_low",
+      "seed": 4,
+      "method": "C_adaptive_nocbf",
+      "V": 0.7622,
+      "cover": 0.9333,
+      "hard_ok": false,
+      "final_scope_pose": {
+        "port_name": "L_low",
+        "port": [
+          214.1649323676896,
+          -2.1573982054610107e-14,
+          70.57525274902329
+        ],
+        "tip": [
+          75.67162497225897,
+          1.607301570101212,
+          20.164416547033
+        ],
+        "shaft": [
+          -0.939629343148888,
+          0.010904987013157485,
+          -0.34202014378078993
+        ],
+        "axis": [
+          -0.6428009985352134,
+          0.003128965860279662,
+          -0.7660268179736124
+        ],
+        "right": [
+          0.004867647683094829,
+          0.9999881529328403,
+          0.0
+        ],
+        "up": [
+          -0.7660177428024536,
+          0.0037287486656977587,
+          0.6428086139320335
+        ],
+        "beta": 20.000000027750055,
+        "az_rel": -0.664923553452131,
+        "s_ins": 147.39142450714826,
+        "roll": 0.496285134666053,
+        "delta": 30.0
+      },
+      "dsep_min_px": 48.814,
+      "dsep_median_px": 120.006,
+      "dsep_min_mm": 2.293,
+      "dsep_median_mm": 6.977,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 0.9333,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 29.060913409749176,
+      "clip_artery_1.5mm": 22.248674428881213,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 29.060913409749176,
+      "clip_artery_2.0mm": 22.248674428881213,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "L_low",
+      "seed": 5,
+      "method": "C_adaptive_nocbf",
+      "V": 0.7014,
+      "cover": 1.0,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "L_low",
+        "port": [
+          214.1649323676896,
+          -2.1573982054610107e-14,
+          70.57525274902329
+        ],
+        "tip": [
+          63.746483723066376,
+          0.7829013406714987,
+          15.826672908099624
+        ],
+        "shaft": [
+          -0.9396798922410305,
+          0.00489086713808406,
+          -0.3420201449279312
+        ],
+        "axis": [
+          -0.6427800188325725,
+          0.0031339060630267645,
+          -0.7660444021219566
+        ],
+        "right": [
+          0.004875491962806461,
+          0.9999881147184304,
+          0.0
+        ],
+        "up": [
+          -0.7660352974685425,
+          0.0037348433256984793,
+          0.6427876585448836
+        ],
+        "beta": 20.00000009769458,
+        "az_rel": -0.29821167513378866,
+        "s_ins": 160.07413789167308,
+        "roll": 0.02425296475127531,
+        "delta": 30.0
+      },
+      "dsep_min_px": 68.07,
+      "dsep_median_px": 181.543,
+      "dsep_min_mm": 3.12,
+      "dsep_median_mm": 9.401,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 29.399525723989008,
+      "clip_artery_1.5mm": 24.347857161750184,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 29.399525723989008,
+      "clip_artery_2.0mm": 24.347857161750184,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "L_low",
+      "seed": 6,
+      "method": "C_adaptive_nocbf",
+      "V": 0.7022,
+      "cover": 1.0,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "L_low",
+        "port": [
+          214.1649323676896,
+          -2.1573982054610107e-14,
+          70.57525274902329
+        ],
+        "tip": [
+          66.76639558748462,
+          -1.5563038256260455,
+          16.923582447806915
+        ],
+        "shaft": [
+          -0.939640246024558,
+          -0.009921168429106059,
+          -0.3420201433657225
+        ],
+        "axis": [
+          -0.6427200911961879,
+          -0.010155854461798819,
+          -0.7660337740549792
+        ],
+        "right": [
+          -0.01579939224795886,
+          0.9998751818125077,
+          0.0
+        ],
+        "up": [
+          -0.7659381591077438,
+          -0.012102868071478905,
+          0.6428003243675946
+        ],
+        "beta": 20.000000002442196,
+        "az_rel": 0.6049335999683009,
+        "s_ins": 156.86698968442508,
+        "roll": 0.3861217443053628,
+        "delta": 30.0
+      },
+      "dsep_min_px": 62.168,
+      "dsep_median_px": 159.723,
+      "dsep_min_mm": 3.031,
+      "dsep_median_mm": 9.225,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 32.739695084622106,
+      "clip_artery_1.5mm": 24.964222660295,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 32.739695084622106,
+      "clip_artery_2.0mm": 24.964222660295,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "L_low",
+      "seed": 7,
+      "method": "C_adaptive_nocbf",
+      "V": 0.7045,
+      "cover": 1.0,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "L_low",
+        "port": [
+          214.1649323676896,
+          -2.1573982054610107e-14,
+          70.57525274902329
+        ],
+        "tip": [
+          61.160193437092744,
+          0.2854102322655312,
+          14.885984996107979
+        ],
+        "shaft": [
+          -0.9396909855328711,
+          0.0017528700373158875,
+          -0.34202014437002637
+        ],
+        "axis": [
+          -0.6427839580135082,
+          0.0037475337521727797,
+          -0.7660383406274552
+        ],
+        "right": [
+          0.005830061588021562,
+          0.9999830050465257,
+          0.0
+        ],
+        "up": [
+          -0.7660253218414967,
+          0.004466050704643904,
+          0.6427948822826257
+        ],
+        "beta": 20.000000063677508,
+        "az_rel": -0.10687762278429812,
+        "s_ins": 162.82452560064985,
+        "roll": -0.2920378894282445,
+        "delta": 30.0
+      },
+      "dsep_min_px": 70.548,
+      "dsep_median_px": 171.609,
+      "dsep_min_mm": 3.086,
+      "dsep_median_mm": 8.114,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 22.773478793790755,
+      "clip_artery_1.5mm": 15.663788673734102,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 22.773478793790755,
+      "clip_artery_2.0mm": 15.663788673734102,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "L_low",
+      "seed": 8,
+      "method": "C_adaptive_nocbf",
+      "V": 0.691,
+      "cover": 1.0,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "L_low",
+        "port": [
+          214.1649323676896,
+          -2.1573982054610107e-14,
+          70.57525274902329
+        ],
+        "tip": [
+          57.873045892350945,
+          -0.5195232759840809,
+          13.68934359902373
+        ],
+        "shaft": [
+          -0.939687428667068,
+          -0.0031235753969812365,
+          -0.3420201451403314
+        ],
+        "axis": [
+          -0.6427759841354901,
+          -0.0070955960342719265,
+          -0.7660213356921404
+        ],
+        "right": [
+          -0.011038314929170758,
+          0.9999390759458922,
+          -8.673617379884035e-19
+        ],
+        "up": [
+          -0.7659746665668369,
+          -0.008455584745833878,
+          0.6428151470402895
+        ],
+        "beta": 20.00000011064524,
+        "az_rel": 0.19045378561320744,
+        "s_ins": 166.32327059758185,
+        "roll": 0.5682624480551586,
+        "delta": 30.0
+      },
+      "dsep_min_px": 78.16,
+      "dsep_median_px": 195.381,
+      "dsep_min_mm": 3.215,
+      "dsep_median_mm": 9.259,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 26.232499625722635,
+      "clip_artery_1.5mm": 19.498995840753537,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 26.232499625722635,
+      "clip_artery_2.0mm": 19.498995840753537,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "L_low",
+      "seed": 9,
+      "method": "C_adaptive_nocbf",
+      "V": 0.7024,
+      "cover": 1.0,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "L_low",
+        "port": [
+          214.1649323676896,
+          -2.1573982054610107e-14,
+          70.57525274902329
+        ],
+        "tip": [
+          64.82070633586719,
+          -1.4529439368841586,
+          16.21582722463451
+        ],
+        "shaft": [
+          -0.9396481525402862,
+          -0.009141673048323137,
+          -0.34202014449664286
+        ],
+        "axis": [
+          -0.6427690427639741,
+          -0.005083194408336543,
+          -0.7660431572691526
+        ],
+        "right": [
+          -0.007908027804783758,
+          0.9999687310592461,
+          0.0
+        ],
+        "up": [
+          -0.766019203911053,
+          -0.006057890587348797,
+          0.6427891420995755
+        ],
+        "beta": 20.000000071397682,
+        "az_rel": 0.5574030637265481,
+        "s_ins": 158.93632699439536,
+        "roll": -0.13408807915776766,
+        "delta": 30.0
+      },
+      "dsep_min_px": 66.086,
+      "dsep_median_px": 177.063,
+      "dsep_min_mm": 3.058,
+      "dsep_median_mm": 9.593,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 30.76655615351944,
+      "clip_artery_1.5mm": 24.297724679468836,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 30.76655615351944,
+      "clip_artery_2.0mm": 24.297724679468836,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "L_low",
+      "seed": 0,
+      "method": "C_adaptive_cbf",
+      "V": 0.6583,
+      "cover": 1.0,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "L_low",
+        "port": [
+          214.1649323676896,
+          -2.1573982054610107e-14,
+          70.57525274902329
+        ],
+        "tip": [
+          60.91312814274386,
+          2.781876357129058,
+          14.786968584423576
+        ],
+        "shaft": [
+          -0.9395378413785122,
+          0.017054795020374252,
+          -0.3420201435363402
+        ],
+        "axis": [
+          -0.6427199393297152,
+          0.009638944318314918,
+          -0.7660405800872666
+        ],
+        "right": [
+          0.01499542794198636,
+          0.9998875622492944,
+          1.7347234759768067e-18
+        ],
+        "up": [
+          -0.7659544482074926,
+          0.01148710631933604,
+          0.6427922134403652
+        ],
+        "beta": 20.00000001284525,
+        "az_rel": -1.03993732395258,
+        "s_ins": 163.11403061753327,
+        "roll": 0.23234442404506428,
+        "delta": 30.0
+      },
+      "dsep_min_px": 66.456,
+      "dsep_median_px": 157.953,
+      "dsep_min_mm": 2.843,
+      "dsep_median_mm": 8.42,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 22.504468867841776,
+      "clip_artery_1.5mm": 21.347832381020243,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 22.504468867841776,
+      "clip_artery_2.0mm": 21.347832381020243,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "L_low",
+      "seed": 1,
+      "method": "C_adaptive_cbf",
+      "V": 0.7006,
+      "cover": 1.0,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "L_low",
+        "port": [
+          214.1649323676896,
+          -2.1573982054610107e-14,
+          70.57525274902329
+        ],
+        "tip": [
+          60.18889957488915,
+          -2.106118244467611,
+          14.527317264808985
+        ],
+        "shaft": [
+          -0.939604727063894,
+          -0.012852121348782967,
+          -0.3420201453950067
+        ],
+        "axis": [
+          -0.6427521585000175,
+          -0.007062339703388757,
+          -0.766041634704983
+        ],
+        "right": [
+          -0.010986992941910545,
+          0.9999396411714532,
+          8.673617379884034e-19
+        ],
+        "up": [
+          -0.7659953973292942,
+          -0.008416494033713267,
+          0.6427909566091587
+        ],
+        "beta": 20.000000126173525,
+        "az_rel": 0.7836554792370565,
+        "s_ins": 163.87319939731415,
+        "roll": -0.19815266643911064,
+        "delta": 30.0
+      },
+      "dsep_min_px": 67.799,
+      "dsep_median_px": 157.766,
+      "dsep_min_mm": 2.891,
+      "dsep_median_mm": 7.512,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 26.337683269609112,
+      "clip_artery_1.5mm": 16.47843880067917,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 26.337683269609112,
+      "clip_artery_2.0mm": 16.47843880067917,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "L_low",
+      "seed": 2,
+      "method": "C_adaptive_cbf",
+      "V": 0.5988,
+      "cover": 1.0,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "L_low",
+        "port": [
+          214.1649323676896,
+          -2.1573982054610107e-14,
+          70.57525274902329
+        ],
+        "tip": [
+          64.46008580556318,
+          2.4956805404175024,
+          16.0795737386634
+        ],
+        "shaft": [
+          -0.9395620723171815,
+          0.015663132051127404,
+          -0.3420201434965379
+        ],
+        "axis": [
+          -0.642727142627388,
+          0.009042015819137161,
+          -0.7660418148377801
+        ],
+        "right": [
+          0.01406681090628098,
+          0.9999010575206564,
+          0.0
+        ],
+        "up": [
+          -0.7659660207613391,
+          0.010775765355627359,
+          0.6427907419370944
+        ],
+        "beta": 20.00000001041839,
+        "az_rel": -0.9550707349036727,
+        "s_ins": 159.33470600076373,
+        "roll": 0.19164853020479694,
+        "delta": 30.0
+      },
+      "dsep_min_px": 61.934,
+      "dsep_median_px": 149.081,
+      "dsep_min_mm": 2.974,
+      "dsep_median_mm": 8.525,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 23.557631341268365,
+      "clip_artery_1.5mm": 21.64560772413894,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 23.557631341268365,
+      "clip_artery_2.0mm": 21.64560772413894,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "L_low",
+      "seed": 3,
+      "method": "C_adaptive_cbf",
+      "V": 0.5727,
+      "cover": 1.0,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "L_low",
+        "port": [
+          214.1649323676896,
+          -2.1573982054610107e-14,
+          70.57525274902329
+        ],
+        "tip": [
+          63.99270530454734,
+          3.3852848062104575,
+          15.903145864564003
+        ],
+        "shaft": [
+          -0.9394539485981391,
+          0.0211778119065019,
+          -0.3420201437725823
+        ],
+        "axis": [
+          -0.6426505409920003,
+          0.013344356126960251,
+          -0.7660432170068778
+        ],
+        "right": [
+          0.02076008558783755,
+          0.9997844862000939,
+          0.0
+        ],
+        "up": [
+          -0.7658781241222885,
+          0.0159031227490452,
+          0.6427890709072093
+        ],
+        "beta": 20.000000027249612,
+        "az_rel": -1.2913818365471506,
+        "s_ins": 159.85054646609393,
+        "roll": 0.13091187350968364,
+        "delta": 30.0
+      },
+      "dsep_min_px": 65.515,
+      "dsep_median_px": 171.62,
+      "dsep_min_mm": 3.195,
+      "dsep_median_mm": 9.626,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 25.781419298600625,
+      "clip_artery_1.5mm": 21.75328071939737,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 25.781419298600625,
+      "clip_artery_2.0mm": 21.75328071939737,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "L_low",
+      "seed": 4,
+      "method": "C_adaptive_cbf",
+      "V": 0.6694,
+      "cover": 1.0,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "L_low",
+        "port": [
+          214.1649323676896,
+          -2.1573982054610107e-14,
+          70.57525274902329
+        ],
+        "tip": [
+          67.5030359395011,
+          2.023576929530843,
+          17.18960703415373
+        ],
+        "shaft": [
+          -0.9396031874995828,
+          0.012964235288398853,
+          -0.34202014362316574
+        ],
+        "axis": [
+          -0.6427096540748878,
+          0.010123242230177267,
+          -0.7660429625847934
+        ],
+        "right": [
+          0.015748925912357162,
+          0.9998759779755723,
+          -8.673617379884035e-19
+        ],
+        "up": [
+          -0.765947956385775,
+          0.0120643538634305,
+          0.6427893741143461
+        ],
+        "beta": 20.000000018139254,
+        "az_rel": -0.7904920352132561,
+        "s_ins": 156.0891857109133,
+        "roll": -0.14384636725833527,
+        "delta": 30.0
+      },
+      "dsep_min_px": 52.694,
+      "dsep_median_px": 123.988,
+      "dsep_min_mm": 2.58,
+      "dsep_median_mm": 7.596,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 22.860023787417965,
+      "clip_artery_1.5mm": 22.728836632774556,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 22.860023787417965,
+      "clip_artery_2.0mm": 22.728836632774556,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "L_low",
+      "seed": 5,
+      "method": "C_adaptive_cbf",
+      "V": 0.6824,
+      "cover": 1.0,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "L_low",
+        "port": [
+          214.1649323676896,
+          -2.1573982054610107e-14,
+          70.57525274902329
+        ],
+        "tip": [
+          61.50038352234816,
+          0.9099424370483196,
+          15.00891410399322
+        ],
+        "shaft": [
+          -0.9396759292192031,
+          0.00560084847160951,
+          -0.34202014347465753
+        ],
+        "axis": [
+          -0.6427771315588477,
+          0.00367495648526436,
+          -0.7660444202784922
+        ],
+        "right": [
+          0.00571721712469305,
+          0.9999836565806209,
+          -4.336808689942019e-19
+        ],
+        "up": [
+          -0.7660319004932685,
+          0.004379642277891755,
+          0.6427876369067694
+        ],
+        "beta": 20.00000000908428,
+        "az_rel": -0.34150196787684733,
+        "s_ins": 162.46510536051903,
+        "roll": 0.01790519878671705,
+        "delta": 30.0
+      },
+      "dsep_min_px": 74.341,
+      "dsep_median_px": 184.505,
+      "dsep_min_mm": 3.276,
+      "dsep_median_mm": 9.263,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 25.83463396905383,
+      "clip_artery_1.5mm": 19.82371678098969,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 25.83463396905383,
+      "clip_artery_2.0mm": 19.82371678098969,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "L_low",
+      "seed": 6,
+      "method": "C_adaptive_cbf",
+      "V": 0.7041,
+      "cover": 1.0,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "L_low",
+        "port": [
+          214.1649323676896,
+          -2.1573982054610107e-14,
+          70.57525274902329
+        ],
+        "tip": [
+          60.972350989666126,
+          -2.3096349297534586,
+          14.811376308660329
+        ],
+        "shaft": [
+          -0.9395858399249336,
+          -0.014165831372978376,
+          -0.3420201436086321
+        ],
+        "axis": [
+          -0.6426830514162797,
+          -0.011890214826719729,
+          -0.7660398933564976
+        ],
+        "right": [
+          -0.018497734477024328,
+          0.9998289022723926,
+          0.0
+        ],
+        "up": [
+          -0.7659088256714875,
+          -0.014170002546116521,
+          0.6427930318433498
+        ],
+        "beta": 20.000000017253097,
+        "az_rel": 0.8637644670270286,
+        "s_ins": 163.04266717159393,
+        "roll": 0.25215272773771324,
+        "delta": 30.0
+      },
+      "dsep_min_px": 72.917,
+      "dsep_median_px": 173.014,
+      "dsep_min_mm": 3.223,
+      "dsep_median_mm": 8.346,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 26.679262439925576,
+      "clip_artery_1.5mm": 19.279585881106378,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 26.679262439925576,
+      "clip_artery_2.0mm": 19.279585881106378,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "L_low",
+      "seed": 7,
+      "method": "C_adaptive_cbf",
+      "V": 0.7057,
+      "cover": 1.0,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "L_low",
+        "port": [
+          214.1649323676896,
+          -2.1573982054610107e-14,
+          70.57525274902329
+        ],
+        "tip": [
+          62.33084442474046,
+          0.0743819756773957,
+          15.312157530251291
+        ],
+        "shaft": [
+          -0.9396925079684078,
+          0.00046034580388970667,
+          -0.3420201434854163
+        ],
+        "axis": [
+          -0.6427998692969177,
+          0.007079330019189597,
+          -0.7660014432873772
+        ],
+        "right": [
+          0.011012604486592366,
+          0.9999393594325718,
+          0.0
+        ],
+        "up": [
+          -0.7659549925252054,
+          0.008435670931082797,
+          0.6428388514096322
+        ],
+        "beta": 20.000000009740273,
+        "az_rel": -0.02806861749536453,
+        "s_ins": 161.57848089180868,
+        "roll": -0.7751700083246975,
+        "delta": 30.0
+      },
+      "dsep_min_px": 68.857,
+      "dsep_median_px": 166.395,
+      "dsep_min_mm": 3.048,
+      "dsep_median_mm": 8.093,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 24.774432666313203,
+      "clip_artery_1.5mm": 17.84441891494015,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 21.472469780861136,
+      "clip_artery_2.0mm": 16.118918114754628,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "L_low",
+      "seed": 8,
+      "method": "C_adaptive_cbf",
+      "V": 0.6858,
+      "cover": 1.0,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "L_low",
+        "port": [
+          214.1649323676896,
+          -2.1573982054610107e-14,
+          70.57525274902329
+        ],
+        "tip": [
+          57.366312210958796,
+          -0.6299212973264273,
+          13.504761680156157
+        ],
+        "shaft": [
+          -0.9396850377872951,
+          -0.003775081805500035,
+          -0.3420201434361017
+        ],
+        "axis": [
+          -0.6427718498907,
+          -0.006563340075338341,
+          -0.7660295500534839
+        ],
+        "right": [
+          -0.010210462610950218,
+          0.9999478718679642,
+          0.0
+        ],
+        "up": [
+          -0.7659896183639554,
+          -0.007821516079704115,
+          0.6428053581332819
+        ],
+        "beta": 20.00000000673342,
+        "az_rel": 0.23017828575818802,
+        "s_ins": 166.86295285274446,
+        "roll": 0.4561986735187441,
+        "delta": 30.0
+      },
+      "dsep_min_px": 82.393,
+      "dsep_median_px": 198.215,
+      "dsep_min_mm": 3.276,
+      "dsep_median_mm": 9.16,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 25.58250882769176,
+      "clip_artery_1.5mm": 18.84645789512756,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 25.58250882769176,
+      "clip_artery_2.0mm": 18.84645789512756,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "L_low",
+      "seed": 9,
+      "method": "C_adaptive_cbf",
+      "V": 0.6891,
+      "cover": 1.0,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "L_low",
+        "port": [
+          214.1649323676896,
+          -2.1573982054610107e-14,
+          70.57525274902329
+        ],
+        "tip": [
+          61.36262042532772,
+          -1.5612617280141166,
+          14.95685645115158
+        ],
+        "shaft": [
+          -0.9396435736188722,
+          -0.00960083346133476,
+          -0.34202014349099785
+        ],
+        "axis": [
+          -0.6427528084470135,
+          -0.006690290471808764,
+          -0.7660444290293347
+        ],
+        "right": [
+          -0.010408244023718085,
+          0.9999458327611265,
+          0.0
+        ],
+        "up": [
+          -0.7660029345177597,
+          -0.007973177350347105,
+          0.6427876264779221
+        ],
+        "beta": 20.000000010080594,
+        "az_rel": 0.5854007957297664,
+        "s_ins": 162.6173117471241,
+        "roll": 0.014087882260237179,
+        "delta": 30.0
+      },
+      "dsep_min_px": 76.078,
+      "dsep_median_px": 188.135,
+      "dsep_min_mm": 3.264,
+      "dsep_median_mm": 9.407,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 26.16121780157912,
+      "clip_artery_1.5mm": 19.43324019031549,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 26.16121780157912,
+      "clip_artery_2.0mm": 19.43324019031549,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "U_mid",
+      "seed": 0,
+      "method": "B_fixed",
+      "V": 0.6336,
+      "cover": 0.9333,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "U_mid",
+        "port": [
+          223.41899450037468,
+          -2.2707277811600452e-14,
+          97.98902818503707
+        ],
+        "tip": [
+          89.00486510534611,
+          4.63747373187385,
+          48.584771107709216
+        ],
+        "shaft": [
+          -0.9381155170261832,
+          0.0323662853544704,
+          -0.3448067578906335
+        ],
+        "axis": [
+          -0.6401310087721923,
+          0.022085406880214205,
+          -0.7679482576392962
+        ],
+        "right": [
+          0.034480869802319326,
+          0.9994053580092892,
+          0.0
+        ],
+        "up": [
+          -0.7674916033586107,
+          0.02647952388657855,
+          0.6405118840339882
+        ],
+        "beta": 20.17,
+        "az_rel": -1.976,
+        "s_ins": 143.281,
+        "roll": 0.0,
+        "delta": 30.0
+      },
+      "dsep_min_px": 26.848,
+      "dsep_median_px": 62.319,
+      "dsep_min_mm": 2.584,
+      "dsep_median_mm": 6.46,
+      "visible_duct_ratio": 0.8667,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 23.555557662268335,
+      "clip_artery_1.5mm": 15.57880903791427,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 23.555557662268335,
+      "clip_artery_2.0mm": 15.57880903791427,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "U_mid",
+      "seed": 1,
+      "method": "B_fixed",
+      "V": 0.9492,
+      "cover": 1.0,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "U_mid",
+        "port": [
+          223.41899450037468,
+          -2.2707277811600452e-14,
+          97.98902818503707
+        ],
+        "tip": [
+          81.78655915110485,
+          -1.540086993885805,
+          46.4359899614157
+        ],
+        "shaft": [
+          -0.939637071002447,
+          -0.010217453568846372,
+          -0.3420201433256687
+        ],
+        "axis": [
+          -0.642749611396737,
+          -0.006989149868080405,
+          -0.766044443118978
+        ],
+        "right": [
+          -0.010873186979270994,
+          0.9999408851551745,
+          0.0
+        ],
+        "up": [
+          -0.7659991585205936,
+          -0.008329344464464171,
+          0.6427876096865394
+        ],
+        "beta": 20.0,
+        "az_rel": 0.623,
+        "s_ins": 150.731,
+        "roll": 0.0,
+        "delta": 30.0
+      },
+      "dsep_min_px": 34.554,
+      "dsep_median_px": 85.597,
+      "dsep_min_mm": 3.188,
+      "dsep_median_mm": 8.599,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 23.43646105345252,
+      "clip_artery_1.5mm": 16.990555373520767,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 23.43646105345252,
+      "clip_artery_2.0mm": 16.990555373520767,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "U_mid",
+      "seed": 2,
+      "method": "B_fixed",
+      "V": 0.9666,
+      "cover": 1.0,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "U_mid",
+        "port": [
+          223.41899450037468,
+          -2.2707277811600452e-14,
+          97.98902818503707
+        ],
+        "tip": [
+          77.12922682459566,
+          1.005991671544236,
+          44.74264823181032
+        ],
+        "shaft": [
+          -0.9396704029738764,
+          0.006461836766898285,
+          -0.3420201433256687
+        ],
+        "axis": [
+          -0.6427724118080284,
+          0.004420156674323256,
+          -0.766044443118978
+        ],
+        "right": [
+          0.006876543056700768,
+          0.9999763562982825,
+          -4.336808689942018e-19
+        ],
+        "up": [
+          -0.7660263309926626,
+          0.005267737596454014,
+          0.6427876096865393
+        ],
+        "beta": 20.0,
+        "az_rel": -0.394,
+        "s_ins": 155.682,
+        "roll": 0.0,
+        "delta": 30.0
+      },
+      "dsep_min_px": 36.591,
+      "dsep_median_px": 80.033,
+      "dsep_min_mm": 3.16,
+      "dsep_median_mm": 7.238,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 22.302020965394977,
+      "clip_artery_1.5mm": 16.44748464145302,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 22.302020965394977,
+      "clip_artery_2.0mm": 16.44748464145302,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "U_mid",
+      "seed": 3,
+      "method": "B_fixed",
+      "V": 0.3174,
+      "cover": 0.3333,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "U_mid",
+        "port": [
+          223.41899450037468,
+          -2.2707277811600452e-14,
+          97.98902818503707
+        ],
+        "tip": [
+          78.82284784559369,
+          7.0390454550354296,
+          43.86560324101666
+        ],
+        "shaft": [
+          -0.9355703938738629,
+          0.04554424638013544,
+          -0.3501910331924144
+        ],
+        "axis": [
+          -0.6353393153283619,
+          0.03092877938611078,
+          -0.7716134816109512
+        ],
+        "right": [
+          0.048623146616241786,
+          0.9988171952930804,
+          0.0
+        ],
+        "up": [
+          -0.7707008135529791,
+          0.03751827544743806,
+          0.6360916875704525
+        ],
+        "beta": 20.499,
+        "az_rel": -2.787,
+        "s_ins": 154.554,
+        "roll": 0.0,
+        "delta": 30.0
+      },
+      "dsep_min_px": 35.049,
+      "dsep_median_px": 36.524,
+      "dsep_min_mm": 2.949,
+      "dsep_median_mm": 3.156,
+      "visible_duct_ratio": 0.3333,
+      "visible_artery_ratio": 0.3333,
+      "clinical_resolvable_10": false,
+      "clinical_resolvable_15": false,
+      "clinical_resolvable_20": false,
+      "clip_duct_1.5mm": 6.465953143873549,
+      "clip_artery_1.5mm": 0.0,
+      "dual_clip_1.5mm": false,
+      "clip_duct_2.0mm": 6.465953143873549,
+      "clip_artery_2.0mm": 0.0,
+      "dual_clip_2.0mm": false
+    },
+    {
+      "port": "U_mid",
+      "seed": 4,
+      "method": "B_fixed",
+      "V": 0.9613,
+      "cover": 1.0,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "U_mid",
+        "port": [
+          223.41899450037468,
+          -2.2707277811600452e-14,
+          97.98902818503707
+        ],
+        "tip": [
+          73.15371523934598,
+          -0.09179184702624833,
+          43.296929085972714
+        ],
+        "shaft": [
+          -0.9396924454597847,
+          -0.0005740255209289386,
+          -0.3420201433256687
+        ],
+        "axis": [
+          -0.6427874897564075,
+          -0.0003926565818814145,
+          -0.766044443118978
+        ],
+        "right": [
+          -0.0006108652002064828,
+          0.9999998134218362,
+          0.0
+        ],
+        "up": [
+          -0.7660443001918125,
+          -0.00046794989211293816,
+          0.6427876096865393
+        ],
+        "beta": 20.0,
+        "az_rel": 0.035,
+        "s_ins": 159.909,
+        "roll": 0.0,
+        "delta": 30.0
+      },
+      "dsep_min_px": 39.033,
+      "dsep_median_px": 88.258,
+      "dsep_min_mm": 3.149,
+      "dsep_median_mm": 7.304,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 22.991660140990433,
+      "clip_artery_1.5mm": 16.87744799310714,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 22.991660140990433,
+      "clip_artery_2.0mm": 16.87744799310714,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "U_mid",
+      "seed": 5,
+      "method": "B_fixed",
+      "V": 0.7386,
+      "cover": 1.0,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "U_mid",
+        "port": [
+          223.41899450037468,
+          -2.2707277811600452e-14,
+          97.98902818503707
+        ],
+        "tip": [
+          84.8607557089556,
+          5.264746757294042,
+          47.52156189633138
+        ],
+        "shaft": [
+          -0.9390150165117148,
+          0.03567941037899975,
+          -0.3420201433256687
+        ],
+        "axis": [
+          -0.6423241010645839,
+          0.024406154103201697,
+          -0.766044443118978
+        ],
+        "right": [
+          0.03796923546037789,
+          0.9992789085928686,
+          0.0
+        ],
+        "up": [
+          -0.7654920550535641,
+          0.02908612183389853,
+          0.6427876096865393
+        ],
+        "beta": 20.0,
+        "az_rel": -2.176,
+        "s_ins": 147.557,
+        "roll": 0.0,
+        "delta": 30.0
+      },
+      "dsep_min_px": 31.216,
+      "dsep_median_px": 72.234,
+      "dsep_min_mm": 2.823,
+      "dsep_median_mm": 7.173,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 26.94722059875131,
+      "clip_artery_1.5mm": 17.442501256875886,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 26.94722059875131,
+      "clip_artery_2.0mm": 17.442501256875886,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "U_mid",
+      "seed": 6,
+      "method": "B_fixed",
+      "V": 0.8408,
+      "cover": 1.0,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "U_mid",
+        "port": [
+          223.41899450037468,
+          -2.2707277811600452e-14,
+          97.98902818503707
+        ],
+        "tip": [
+          84.96209185751687,
+          -9.414767363663147,
+          47.47846735827234
+        ],
+        "shaft": [
+          -0.9375276954209882,
+          -0.06374983825940105,
+          -0.3420201433256687
+        ],
+        "axis": [
+          -0.6413067135193408,
+          -0.0436074576369371,
+          -0.766044443118978
+        ],
+        "right": [
+          -0.06784116087458908,
+          0.9976961345475828,
+          -6.938893903907228e-18
+        ],
+        "up": [
+          -0.76427957979146,
+          -0.05196934430271959,
+          0.6427876096865393
+        ],
+        "beta": 20.0,
+        "az_rel": 3.89,
+        "s_ins": 147.683,
+        "roll": 0.0,
+        "delta": 30.0
+      },
+      "dsep_min_px": 34.026,
+      "dsep_median_px": 83.651,
+      "dsep_min_mm": 3.169,
+      "dsep_median_mm": 8.384,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 23.720841116899827,
+      "clip_artery_1.5mm": 16.747774448347926,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 23.720841116899827,
+      "clip_artery_2.0mm": 16.747774448347926,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "U_mid",
+      "seed": 7,
+      "method": "B_fixed",
+      "V": 0.1071,
+      "cover": 0.1333,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "U_mid",
+        "port": [
+          223.41899450037468,
+          -2.2707277811600452e-14,
+          97.98902818503707
+        ],
+        "tip": [
+          77.3596206358747,
+          12.444670299600302,
+          40.79526376578879
+        ],
+        "shaft": [
+          -0.9282392476978218,
+          0.07908860000635728,
+          -0.3634788747402195
+        ],
+        "axis": [
+          -0.6227954324114665,
+          0.053063926096574135,
+          -0.7805831596406829
+        ],
+        "right": [
+          0.08489522627527912,
+          0.9963898838083762,
+          6.938893903907228e-18
+        ],
+        "up": [
+          -0.7777651637371552,
+          0.06626778396436811,
+          0.6250519425498716
+        ],
+        "beta": 21.314,
+        "az_rel": -4.87,
+        "s_ins": 157.351,
+        "roll": 0.0,
+        "delta": 30.0
+      },
+      "dsep_min_px": 36.598,
+      "dsep_median_px": 46.668,
+      "dsep_min_mm": 3.083,
+      "dsep_median_mm": 3.878,
+      "visible_duct_ratio": 0.1333,
+      "visible_artery_ratio": 0.3333,
+      "clinical_resolvable_10": false,
+      "clinical_resolvable_15": false,
+      "clinical_resolvable_20": false,
+      "clip_duct_1.5mm": 0.0,
+      "clip_artery_1.5mm": 0.0,
+      "dual_clip_1.5mm": false,
+      "clip_duct_2.0mm": 0.0,
+      "clip_artery_2.0mm": 0.0,
+      "dual_clip_2.0mm": false
+    },
+    {
+      "port": "U_mid",
+      "seed": 8,
+      "method": "B_fixed",
+      "V": 0.8832,
+      "cover": 1.0,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "U_mid",
+        "port": [
+          223.41899450037468,
+          -2.2707277811600452e-14,
+          97.98902818503707
+        ],
+        "tip": [
+          86.07180516591862,
+          -5.405989237307702,
+          47.96003172007488
+        ],
+        "shaft": [
+          -0.9389655739836339,
+          -0.03695771141553703,
+          -0.3420201433256687
+        ],
+        "axis": [
+          -0.6422902803835027,
+          -0.02528056351066136,
+          -0.766044443118978
+        ],
+        "right": [
+          -0.03932957500999378,
+          0.9992262929534699,
+          0.0
+        ],
+        "up": [
+          -0.7654517491353815,
+          -0.03012820238663676,
+          0.6427876096865393
+        ],
+        "beta": 20.0,
+        "az_rel": 2.254,
+        "s_ins": 146.275,
+        "roll": 0.0,
+        "delta": 30.0
+      },
+      "dsep_min_px": 32.133,
+      "dsep_median_px": 74.475,
+      "dsep_min_mm": 3.015,
+      "dsep_median_mm": 7.536,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 20.624096903999522,
+      "clip_artery_1.5mm": 17.854597024035975,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 20.624096903999522,
+      "clip_artery_2.0mm": 17.854597024035975,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "U_mid",
+      "seed": 9,
+      "method": "B_fixed",
+      "V": 0.9188,
+      "cover": 1.0,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "U_mid",
+        "port": [
+          223.41899450037468,
+          -2.2707277811600452e-14,
+          97.98902818503707
+        ],
+        "tip": [
+          85.22733847937306,
+          5.2604793976433015,
+          47.65494975222838
+        ],
+        "shaft": [
+          -0.939012523330649,
+          0.03574496590705338,
+          -0.3420201433256687
+        ],
+        "axis": [
+          -0.642322395628293,
+          0.02445099672540308,
+          -0.766044443118978
+        ],
+        "right": [
+          0.03803899819619548,
+          0.9992762554049957,
+          0.0
+        ],
+        "up": [
+          -0.7654900225937374,
+          0.029139563190008377,
+          0.6427876096865393
+        ],
+        "beta": 20.0,
+        "az_rel": -2.18,
+        "s_ins": 147.167,
+        "roll": 0.0,
+        "delta": 30.0
+      },
+      "dsep_min_px": 33.926,
+      "dsep_median_px": 79.432,
+      "dsep_min_mm": 3.216,
+      "dsep_median_mm": 7.94,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 23.310061653553486,
+      "clip_artery_1.5mm": 17.520648431764812,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 23.310061653553486,
+      "clip_artery_2.0mm": 17.520648431764812,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "U_mid",
+      "seed": 0,
+      "method": "B_serial_fair",
+      "V": 0.6808,
+      "cover": 0.9333,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "U_mid",
+        "port": [
+          223.41899450037468,
+          -2.2707277811600452e-14,
+          97.98902818503707
+        ],
+        "tip": [
+          85.92383996901069,
+          -2.3687808067600966,
+          47.93745839061538
+        ],
+        "shaft": [
+          -0.9395531978827805,
+          -0.016186720104140833,
+          -0.3420201433256687
+        ],
+        "axis": [
+          -0.6425224604704354,
+          -0.024517579673758248,
+          -0.7658745171880044
+        ],
+        "right": [
+          -0.03813057308566591,
+          0.999272765262898,
+          -3.469446951953615e-18
+        ],
+        "up": [
+          -0.765317546634844,
+          -0.029203234252086294,
+          0.6429900651814466
+        ],
+        "beta": 20.0,
+        "az_rel": 0.987,
+        "s_ins": 146.341,
+        "roll": 1.541,
+        "delta": 30.0
+      },
+      "dsep_min_px": 26.921,
+      "dsep_median_px": 64.534,
+      "dsep_min_mm": 2.625,
+      "dsep_median_mm": 6.512,
+      "visible_duct_ratio": 0.8667,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 23.555557662268335,
+      "clip_artery_1.5mm": 15.57880903791427,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 23.555557662268335,
+      "clip_artery_2.0mm": 15.57880903791427,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "U_mid",
+      "seed": 1,
+      "method": "B_serial_fair",
+      "V": 0.9555,
+      "cover": 1.0,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "U_mid",
+        "port": [
+          223.41899450037468,
+          -2.2707277811600452e-14,
+          97.98902818503707
+        ],
+        "tip": [
+          80.30512784757937,
+          0.32971126287370817,
+          45.89970237668105
+        ],
+        "shaft": [
+          -0.9396901270053992,
+          0.0021648944699159604,
+          -0.3420201433256687
+        ],
+        "axis": [
+          -0.6427822498296125,
+          0.0056608925753017575,
+          -0.766028024029952
+        ],
+        "right": [
+          0.008806517382824862,
+          0.9999612218739216,
+          8.673617379884035e-19
+        ],
+        "up": [
+          -0.7659983188986565,
+          0.006746039109350753,
+          0.6428071766873541
+        ],
+        "beta": 20.0,
+        "az_rel": -0.132,
+        "s_ins": 152.299,
+        "roll": -0.479,
+        "delta": 30.0
+      },
+      "dsep_min_px": 35.17,
+      "dsep_median_px": 87.379,
+      "dsep_min_mm": 3.189,
+      "dsep_median_mm": 8.561,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 23.43646105345252,
+      "clip_artery_1.5mm": 16.990555373520767,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 23.43646105345252,
+      "clip_artery_2.0mm": 16.990555373520767,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "U_mid",
+      "seed": 2,
+      "method": "B_serial_fair",
+      "V": 0.9671,
+      "cover": 1.0,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "U_mid",
+        "port": [
+          223.41899450037468,
+          -2.2707277811600452e-14,
+          97.98902818503707
+        ],
+        "tip": [
+          76.15328520023513,
+          -0.7633774735932799,
+          44.3879733431816
+        ],
+        "shaft": [
+          -0.9396799960447653,
+          -0.004870995052248018,
+          -0.3420201433256687
+        ],
+        "axis": [
+          -0.6427599545164214,
+          -0.009562606135541742,
+          -0.7660079617301274
+        ],
+        "right": [
+          -0.014875768103697536,
+          0.9998893496399115,
+          0.0
+        ],
+        "up": [
+          -0.7659232026733312,
+          -0.01139495680428339,
+          0.6428310840073429
+        ],
+        "beta": 20.0,
+        "az_rel": 0.297,
+        "s_ins": 156.719,
+        "roll": 0.714,
+        "delta": 30.0
+      },
+      "dsep_min_px": 37.127,
+      "dsep_median_px": 81.351,
+      "dsep_min_mm": 3.158,
+      "dsep_median_mm": 7.26,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 22.302020965394977,
+      "clip_artery_1.5mm": 16.44748464145302,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 22.302020965394977,
+      "clip_artery_2.0mm": 16.44748464145302,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "U_mid",
+      "seed": 3,
+      "method": "B_serial_fair",
+      "V": 0.6767,
+      "cover": 0.8,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "U_mid",
+        "port": [
+          223.41899450037468,
+          -2.2707277811600452e-14,
+          97.98902818503707
+        ],
+        "tip": [
+          108.84506943742595,
+          -3.1122862710503583,
+          56.27214726331861
+        ],
+        "shaft": [
+          -0.939346120937172,
+          -0.025516399428150198,
+          -0.3420201433256687
+        ],
+        "axis": [
+          -0.6483237473633647,
+          0.07827419586853179,
+          -0.7573304885357903
+        ],
+        "right": [
+          0.1198627630854606,
+          0.9927904703539003,
+          6.938893903907227e-18
+        ],
+        "up": [
+          -0.7518704919267966,
+          0.09077572492476159,
+          0.6530317994815728
+        ],
+        "beta": 20.0,
+        "az_rel": 1.556,
+        "s_ins": 121.972,
+        "roll": -11.052,
+        "delta": 30.0
+      },
+      "dsep_min_px": 24.642,
+      "dsep_median_px": 54.204,
+      "dsep_min_mm": 2.98,
+      "dsep_median_mm": 7.14,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 0.8,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 22.290933491024532,
+      "clip_artery_1.5mm": 14.959599241549963,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 22.290933491024532,
+      "clip_artery_2.0mm": 14.959599241549963,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "U_mid",
+      "seed": 4,
+      "method": "B_serial_fair",
+      "V": 0.9658,
+      "cover": 1.0,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "U_mid",
+        "port": [
+          223.41899450037468,
+          -2.2707277811600452e-14,
+          97.98902818503707
+        ],
+        "tip": [
+          74.65901636497546,
+          -1.3397535504232883,
+          43.64553614983864
+        ],
+        "shaft": [
+          -0.9392539391429479,
+          -0.00845905475040103,
+          -0.3431187581540616
+        ],
+        "axis": [
+          -0.6418327452288186,
+          -0.010117701807068787,
+          -0.766777907390518
+        ],
+        "right": [
+          -0.015761808680747277,
+          0.9998757749776277,
+          8.673617379884035e-19
+        ],
+        "up": [
+          -0.7666826543878178,
+          -0.012085806676913098,
+          0.641912486821855
+        ],
+        "beta": 20.067,
+        "az_rel": 0.516,
+        "s_ins": 158.381,
+        "roll": 0.497,
+        "delta": 30.0
+      },
+      "dsep_min_px": 38.306,
+      "dsep_median_px": 86.744,
+      "dsep_min_mm": 3.149,
+      "dsep_median_mm": 7.279,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 22.991660140990433,
+      "clip_artery_1.5mm": 16.87744799310714,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 22.991660140990433,
+      "clip_artery_2.0mm": 16.87744799310714,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "U_mid",
+      "seed": 5,
+      "method": "B_serial_fair",
+      "V": 0.8143,
+      "cover": 1.0,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "U_mid",
+        "port": [
+          223.41899450037468,
+          -2.2707277811600452e-14,
+          97.98902818503707
+        ],
+        "tip": [
+          84.63086601247326,
+          -2.592172843832706,
+          47.46547059282596
+        ],
+        "shaft": [
+          -0.939528763600987,
+          -0.01754776127857707,
+          -0.3420201433256687
+        ],
+        "axis": [
+          -0.6424604712367314,
+          -0.028510052325418627,
+          -0.7657882996068033
+        ],
+        "right": [
+          -0.044332722604799916,
+          0.9990168215332742,
+          -3.469446951953614e-18
+        ],
+        "up": [
+          -0.7650353930405593,
+          -0.033949480260469816,
+          0.6430927461768797
+        ],
+        "beta": 20.0,
+        "az_rel": 1.07,
+        "s_ins": 147.721,
+        "roll": 1.892,
+        "delta": 30.0
+      },
+      "dsep_min_px": 30.454,
+      "dsep_median_px": 70.162,
+      "dsep_min_mm": 2.873,
+      "dsep_median_mm": 7.286,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 26.94722059875131,
+      "clip_artery_1.5mm": 17.442501256875886,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 26.94722059875131,
+      "clip_artery_2.0mm": 17.442501256875886,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "U_mid",
+      "seed": 6,
+      "method": "B_serial_fair",
+      "V": 0.9544,
+      "cover": 1.0,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "U_mid",
+        "port": [
+          223.41899450037468,
+          -2.2707277811600452e-14,
+          97.98902818503707
+        ],
+        "tip": [
+          84.38657203421673,
+          -1.9656555200179766,
+          47.38030757713787
+        ],
+        "shaft": [
+          -0.9395987191062914,
+          -0.013284148949232641,
+          -0.3420201433256687
+        ],
+        "axis": [
+          -0.6430189866881554,
+          0.006179710169990898,
+          -0.7658253024944741
+        ],
+        "right": [
+          0.009610019199406794,
+          0.999953822699322,
+          0.0
+        ],
+        "up": [
+          -0.765789938749214,
+          0.007359595860363412,
+          0.6430486809404458
+        ],
+        "beta": 20.0,
+        "az_rel": 0.81,
+        "s_ins": 147.97,
+        "roll": -1.75,
+        "delta": 30.0
+      },
+      "dsep_min_px": 33.83,
+      "dsep_median_px": 83.641,
+      "dsep_min_mm": 3.173,
+      "dsep_median_mm": 8.297,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 23.720841116899827,
+      "clip_artery_1.5mm": 16.747774448347926,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 23.720841116899827,
+      "clip_artery_2.0mm": 16.747774448347926,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "U_mid",
+      "seed": 7,
+      "method": "B_serial_fair",
+      "V": 0.4989,
+      "cover": 0.6,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "U_mid",
+        "port": [
+          223.41899450037468,
+          -2.2707277811600452e-14,
+          97.98902818503707
+        ],
+        "tip": [
+          87.09324321996525,
+          1.3229507944915768,
+          42.16405975667793
+        ],
+        "shaft": [
+          -0.9253779300728993,
+          0.008980177672205212,
+          -0.378939365786892
+        ],
+        "axis": [
+          -0.6119022410315795,
+          0.010729185559317718,
+          -0.7908606274165915
+        ],
+        "right": [
+          0.017531455019116828,
+          0.9998463122324914,
+          0.0
+        ],
+        "up": [
+          -0.7907390818123535,
+          0.013864937515944488,
+          0.6119962973762465
+        ],
+        "beta": 22.268,
+        "az_rel": -0.556,
+        "s_ins": 147.319,
+        "roll": -0.549,
+        "delta": 30.0
+      },
+      "dsep_min_px": 33.395,
+      "dsep_median_px": 52.465,
+      "dsep_min_mm": 3.066,
+      "dsep_median_mm": 5.29,
+      "visible_duct_ratio": 0.7333,
+      "visible_artery_ratio": 0.6,
+      "clinical_resolvable_10": false,
+      "clinical_resolvable_15": false,
+      "clinical_resolvable_20": false,
+      "clip_duct_1.5mm": 17.549845911151884,
+      "clip_artery_1.5mm": 10.294745081289918,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 17.549845911151884,
+      "clip_artery_2.0mm": 10.294745081289918,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "U_mid",
+      "seed": 8,
+      "method": "B_serial_fair",
+      "V": 0.9549,
+      "cover": 1.0,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "U_mid",
+        "port": [
+          223.41899450037468,
+          -2.2707277811600452e-14,
+          97.98902818503707
+        ],
+        "tip": [
+          82.50315109199943,
+          2.708182771883016,
+          46.55662680633088
+        ],
+        "shaft": [
+          -0.9392323249443474,
+          0.018050580684802937,
+          -0.3428072582612238
+        ],
+        "axis": [
+          -0.6417867823309237,
+          0.03117399033774567,
+          -0.7662492468849427
+        ],
+        "right": [
+          0.04851654793455113,
+          0.9988223788925209,
+          0.0
+        ],
+        "up": [
+          -0.765346895598221,
+          0.03717576831630703,
+          0.642543455066082
+        ],
+        "beta": 20.048,
+        "az_rel": -1.101,
+        "s_ins": 150.033,
+        "roll": -2.159,
+        "delta": 30.0
+      },
+      "dsep_min_px": 33.129,
+      "dsep_median_px": 79.065,
+      "dsep_min_mm": 3.034,
+      "dsep_median_mm": 7.413,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 20.624096903999522,
+      "clip_artery_1.5mm": 17.854597024035975,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 20.624096903999522,
+      "clip_artery_2.0mm": 17.854597024035975,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "U_mid",
+      "seed": 9,
+      "method": "B_serial_fair",
+      "V": 0.9488,
+      "cover": 1.0,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "U_mid",
+        "port": [
+          223.41899450037468,
+          -2.2707277811600452e-14,
+          97.98902818503707
+        ],
+        "tip": [
+          84.023521955702,
+          -0.3381751476456712,
+          47.253076083820716
+        ],
+        "shaft": [
+          -0.939689855500618,
+          -0.0022796992601262518,
+          -0.3420201433256687
+        ],
+        "axis": [
+          -0.6428074935068315,
+          -0.013836652365381149,
+          -0.7659027832191136
+        ],
+        "right": [
+          -0.021520358860774823,
+          0.9997684102603481,
+          -1.734723475976807e-18
+        ],
+        "up": [
+          -0.7657254079929493,
+          -0.01648250274734155,
+          0.6429563956110983
+        ],
+        "beta": 20.0,
+        "az_rel": 0.139,
+        "s_ins": 148.342,
+        "roll": 1.407,
+        "delta": 30.0
+      },
+      "dsep_min_px": 34.498,
+      "dsep_median_px": 80.729,
+      "dsep_min_mm": 3.21,
+      "dsep_median_mm": 8.027,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 23.310061653553486,
+      "clip_artery_1.5mm": 17.520648431764812,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 23.310061653553486,
+      "clip_artery_2.0mm": 17.520648431764812,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "U_mid",
+      "seed": 0,
+      "method": "C_pareto_3d",
+      "V": 0.6427,
+      "cover": 0.7333,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "U_mid",
+        "port": [
+          223.41899450037468,
+          -2.2707277811600452e-14,
+          97.98902818503707
+        ],
+        "tip": [
+          84.57106597208664,
+          3.393370281635251,
+          47.43742494107326
+        ],
+        "shaft": [
+          -0.939412112936057,
+          0.022958737519774793,
+          -0.3420201433256687
+        ],
+        "axis": [
+          -0.659516762544811,
+          -0.1706014088586566,
+          -0.7320743126335283
+        ],
+        "right": [
+          -0.25043335751490836,
+          0.9681338406665734,
+          -1.3877787807814457e-17
+        ],
+        "up": [
+          -0.7087459159432395,
+          -0.1833358280632332,
+          0.6812247799237393
+        ],
+        "beta": 20.0,
+        "az_rel": -1.4,
+        "s_ins": 147.803,
+        "roll": 21.921,
+        "delta": 30.0
+      },
+      "dsep_min_px": 9.428,
+      "dsep_median_px": 64.097,
+      "dsep_min_mm": 0.889,
+      "dsep_median_mm": 6.145,
+      "visible_duct_ratio": 0.7333,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": false,
+      "clinical_resolvable_15": false,
+      "clinical_resolvable_20": false,
+      "clip_duct_1.5mm": 6.231386706614639,
+      "clip_artery_1.5mm": 17.1264746490083,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 6.231386706614639,
+      "clip_artery_2.0mm": 15.112546495314554,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "U_mid",
+      "seed": 1,
+      "method": "C_pareto_3d",
+      "V": 0.6741,
+      "cover": 1.0,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "U_mid",
+        "port": [
+          223.41899450037468,
+          -2.2707277811600452e-14,
+          97.98902818503707
+        ],
+        "tip": [
+          93.95345795822524,
+          -7.326650459635646,
+          45.49516124902546
+        ],
+        "shaft": [
+          -0.9254479183827115,
+          -0.052372496941532024,
+          -0.3752376206155446
+        ],
+        "axis": [
+          -0.6141172389987346,
+          -0.03519959407909569,
+          -0.7884294548919631
+        ],
+        "right": [
+          -0.05722346421604135,
+          0.9983613950584806,
+          -3.469446951953614e-18
+        ],
+        "up": [
+          -0.7871375304911378,
+          -0.045116664698883244,
+          0.6151251861684431
+        ],
+        "beta": 22.039,
+        "az_rel": 3.239,
+        "s_ins": 139.895,
+        "roll": 0.051,
+        "delta": 30.0
+      },
+      "dsep_min_px": 17.181,
+      "dsep_median_px": 74.256,
+      "dsep_min_mm": 2.068,
+      "dsep_median_mm": 8.075,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 0.9333,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 35.927604654841616,
+      "clip_artery_1.5mm": 14.189244687307177,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 35.927604654841616,
+      "clip_artery_2.0mm": 14.189244687307177,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "U_mid",
+      "seed": 2,
+      "method": "C_pareto_3d",
+      "V": 0.9427,
+      "cover": 1.0,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "U_mid",
+        "port": [
+          223.41899450037468,
+          -2.2707277811600452e-14,
+          97.98902818503707
+        ],
+        "tip": [
+          84.8204958991241,
+          -1.1296980816606874,
+          46.71818372423817
+        ],
+        "shaft": [
+          -0.9378577810643419,
+          -0.007644355074776797,
+          -0.34693565157325584
+        ],
+        "axis": [
+          -0.6387999207474528,
+          0.00012528302016575656,
+          -0.7693728910984665
+        ],
+        "right": [
+          0.00019612246916017107,
+          0.9999999807679884,
+          1.3552527156068805e-20
+        ],
+        "up": [
+          -0.7693728763018782,
+          0.00015089131110713067,
+          0.6387999330328605
+        ],
+        "beta": 20.3,
+        "az_rel": 0.467,
+        "s_ins": 147.782,
+        "roll": -0.611,
+        "delta": 30.0
+      },
+      "dsep_min_px": 33.941,
+      "dsep_median_px": 85.049,
+      "dsep_min_mm": 3.149,
+      "dsep_median_mm": 8.402,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 24.7920428857274,
+      "clip_artery_1.5mm": 19.303927918029988,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 24.7920428857274,
+      "clip_artery_2.0mm": 19.303927918029988,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "U_mid",
+      "seed": 3,
+      "method": "C_pareto_3d",
+      "V": 0.5799,
+      "cover": 0.6,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "U_mid",
+        "port": [
+          223.41899450037468,
+          -2.2707277811600452e-14,
+          97.98902818503707
+        ],
+        "tip": [
+          81.17870391875394,
+          2.241938570336937,
+          45.380324316732796
+        ],
+        "shaft": [
+          -0.9378027254613232,
+          0.01478129785155636,
+          -0.3468538040026918
+        ],
+        "axis": [
+          -0.6387425282915689,
+          0.010914211646507166,
+          -0.7693431370564305
+        ],
+        "right": [
+          0.017084534408910817,
+          0.9998540486911232,
+          0.0
+        ],
+        "up": [
+          -0.7692308504186017,
+          0.013143869297299977,
+          0.6388357672079502
+        ],
+        "beta": 20.295,
+        "az_rel": -0.903,
+        "s_ins": 151.674,
+        "roll": -0.097,
+        "delta": 30.0
+      },
+      "dsep_min_px": 33.148,
+      "dsep_median_px": 61.125,
+      "dsep_min_mm": 2.764,
+      "dsep_median_mm": 5.541,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 0.6,
+      "clinical_resolvable_10": false,
+      "clinical_resolvable_15": false,
+      "clinical_resolvable_20": false,
+      "clip_duct_1.5mm": 25.177004185263776,
+      "clip_artery_1.5mm": 9.126659466141941,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 25.177004185263776,
+      "clip_artery_2.0mm": 9.126659466141941,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "U_mid",
+      "seed": 4,
+      "method": "C_pareto_3d",
+      "V": 0.9356,
+      "cover": 1.0,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "U_mid",
+        "port": [
+          223.41899450037468,
+          -2.2707277811600452e-14,
+          97.98902818503707
+        ],
+        "tip": [
+          87.98136922313853,
+          -4.197145475685533,
+          48.37528382806574
+        ],
+        "shaft": [
+          -0.9385836817549281,
+          -0.02908624723274781,
+          -0.3438235922174035
+        ],
+        "axis": [
+          -0.6418667997320571,
+          0.002356422549112676,
+          -0.7668125316363168
+        ],
+        "right": [
+          0.0036711770583119207,
+          0.9999932612067977,
+          -2.168404344971009e-19
+        ],
+        "up": [
+          -0.7668073642452411,
+          0.0028151045741693303,
+          0.6418711251688322
+        ],
+        "beta": 20.11,
+        "az_rel": 1.775,
+        "s_ins": 144.3,
+        "roll": -2.549,
+        "delta": 30.0
+      },
+      "dsep_min_px": 32.943,
+      "dsep_median_px": 78.583,
+      "dsep_min_mm": 3.17,
+      "dsep_median_mm": 8.115,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 25.39136173325466,
+      "clip_artery_1.5mm": 18.53725904356792,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 25.39136173325466,
+      "clip_artery_2.0mm": 18.53725904356792,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "U_mid",
+      "seed": 5,
+      "method": "C_pareto_3d",
+      "V": 0.489,
+      "cover": 0.9333,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "U_mid",
+        "port": [
+          223.41899450037468,
+          -2.2707277811600452e-14,
+          97.98902818503707
+        ],
+        "tip": [
+          82.51868596933363,
+          -1.153378507563242,
+          46.7037917336397
+        ],
+        "shaft": [
+          -0.9396611394019329,
+          -0.0076918565606958365,
+          -0.3420201433256687
+        ],
+        "axis": [
+          -0.645505725360619,
+          -0.10694590987727984,
+          -0.7562307391842664
+        ],
+        "right": [
+          -0.16344962268329707,
+          0.9865516817910189,
+          0.0
+        ],
+        "up": [
+          -0.7460607075643034,
+          -0.12360562898117919,
+          0.6543050275772133
+        ],
+        "beta": 20.0,
+        "az_rel": 0.469,
+        "s_ins": 149.948,
+        "roll": 11.731,
+        "delta": 30.0
+      },
+      "dsep_min_px": 9.055,
+      "dsep_median_px": 75.235,
+      "dsep_min_mm": 0.887,
+      "dsep_median_mm": 7.106,
+      "visible_duct_ratio": 0.9333,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 21.49213582306758,
+      "clip_artery_1.5mm": 12.382946453737155,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 15.392958492665533,
+      "clip_artery_2.0mm": 11.625703861648672,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "U_mid",
+      "seed": 6,
+      "method": "C_pareto_3d",
+      "V": 0.8574,
+      "cover": 1.0,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "U_mid",
+        "port": [
+          223.41899450037468,
+          -2.2707277811600452e-14,
+          97.98902818503707
+        ],
+        "tip": [
+          91.35092795833384,
+          -4.134255163479763,
+          46.59478813724266
+        ],
+        "shaft": [
+          -0.9315262565035044,
+          -0.029160472601002563,
+          -0.3625031038243032
+        ],
+        "axis": [
+          -0.6262754685917796,
+          -0.0008727342519857588,
+          -0.779601356960769
+        ],
+        "right": [
+          -0.0013935296021663137,
+          0.9999990290371525,
+          1.0842021724855042e-19
+        ],
+        "up": [
+          -0.7796005999968157,
+          -0.001086397568813859,
+          0.6262760766825821
+        ],
+        "beta": 21.254,
+        "az_rel": 1.793,
+        "s_ins": 141.776,
+        "roll": -2.146,
+        "delta": 30.0
+      },
+      "dsep_min_px": 32.416,
+      "dsep_median_px": 83.259,
+      "dsep_min_mm": 3.164,
+      "dsep_median_mm": 9.0,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 24.94721954911649,
+      "clip_artery_1.5mm": 18.743703096896436,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 24.94721954911649,
+      "clip_artery_2.0mm": 18.743703096896436,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "U_mid",
+      "seed": 7,
+      "method": "C_pareto_3d",
+      "V": 0.7133,
+      "cover": 0.8667,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "U_mid",
+        "port": [
+          223.41899450037468,
+          -2.2707277811600452e-14,
+          97.98902818503707
+        ],
+        "tip": [
+          82.71156981015437,
+          1.2893352019665667,
+          46.77356384287813
+        ],
+        "shaft": [
+          -0.9396531726828474,
+          0.008610262861727945,
+          -0.3420201433256687
+        ],
+        "axis": [
+          -0.6452012113210541,
+          0.1042829443800887,
+          -0.7568622493038373
+        ],
+        "right": [
+          0.15955787067214308,
+          0.9871885766694081,
+          0.0
+        ],
+        "up": [
+          -0.7471657666250618,
+          0.12076332889104899,
+          0.6535744300221177
+        ],
+        "beta": 20.0,
+        "az_rel": -0.525,
+        "s_ins": 149.744,
+        "roll": -11.346,
+        "delta": 30.0
+      },
+      "dsep_min_px": 29.728,
+      "dsep_median_px": 82.028,
+      "dsep_min_mm": 2.772,
+      "dsep_median_mm": 8.077,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 0.8667,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 33.23189331690851,
+      "clip_artery_1.5mm": 21.75845098918559,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 33.23189331690851,
+      "clip_artery_2.0mm": 21.75845098918559,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "U_mid",
+      "seed": 8,
+      "method": "C_pareto_3d",
+      "V": 0.6098,
+      "cover": 0.8667,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "U_mid",
+        "port": [
+          223.41899450037468,
+          -2.2707277811600452e-14,
+          97.98902818503707
+        ],
+        "tip": [
+          82.03954879493958,
+          -6.380441563128974,
+          46.47874247933141
+        ],
+        "shaft": [
+          -0.9387371399906718,
+          -0.04236512199466788,
+          -0.3420201433256687
+        ],
+        "axis": [
+          -0.6503460319966137,
+          0.07293363184509491,
+          -0.756128774754766
+        ],
+        "right": [
+          0.1114472562287618,
+          0.9937703502716716,
+          0.0
+        ],
+        "up": [
+          -0.7514183573385337,
+          0.08426847730203411,
+          0.6544228571710009
+        ],
+        "beta": 20.0,
+        "az_rel": 2.584,
+        "s_ins": 150.606,
+        "roll": -11.792,
+        "delta": 30.0
+      },
+      "dsep_min_px": 28.805,
+      "dsep_median_px": 63.923,
+      "dsep_min_mm": 2.881,
+      "dsep_median_mm": 6.295,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 0.8667,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 21.199215884883838,
+      "clip_artery_1.5mm": 9.678431292057576,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 11.891250524435414,
+      "clip_artery_2.0mm": 9.678431292057576,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "U_mid",
+      "seed": 9,
+      "method": "C_pareto_3d",
+      "V": 0.9247,
+      "cover": 1.0,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "U_mid",
+        "port": [
+          223.41899450037468,
+          -2.2707277811600452e-14,
+          97.98902818503707
+        ],
+        "tip": [
+          90.90607306217586,
+          1.542698472560584,
+          49.28297666844926
+        ],
+        "shaft": [
+          -0.938549897217197,
+          0.010926477789067184,
+          -0.34497058210333537
+        ],
+        "axis": [
+          -0.6404790913060172,
+          -0.002204075370328979,
+          -0.7679724445913281
+        ],
+        "right": [
+          -0.003441271306893056,
+          0.9999940788083659,
+          -2.1684043449710084e-19
+        ],
+        "up": [
+          -0.767967897279314,
+          -0.0026428015380566554,
+          0.6404828837279101
+        ],
+        "beta": 20.18,
+        "az_rel": -0.667,
+        "s_ins": 141.189,
+        "roll": 1.107,
+        "delta": 30.0
+      },
+      "dsep_min_px": 31.601,
+      "dsep_median_px": 77.557,
+      "dsep_min_mm": 3.155,
+      "dsep_median_mm": 8.536,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 25.472819086477802,
+      "clip_artery_1.5mm": 20.19919294915795,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 25.472819086477802,
+      "clip_artery_2.0mm": 20.19919294915795,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "U_mid",
+      "seed": 0,
+      "method": "C_adaptive_nocbf",
+      "V": 0.7142,
+      "cover": 0.7333,
+      "hard_ok": false,
+      "final_scope_pose": {
+        "port_name": "U_mid",
+        "port": [
+          223.41899450037468,
+          -2.2707277811600452e-14,
+          97.98902818503707
+        ],
+        "tip": [
+          89.46020659184671,
+          -1.1146229449281577,
+          47.61387322642208
+        ],
+        "shaft": [
+          -0.9359773898814576,
+          -0.007787931579436188,
+          -0.35197396743567283
+        ],
+        "axis": [
+          -0.6345557504112807,
+          -0.013105187865896317,
+          -0.7727659760050103
+        ],
+        "right": [
+          -0.020648136732360968,
+          0.99978680449858,
+          0.0
+        ],
+        "up": [
+          -0.7726012257752756,
+          -0.01595617753466783,
+          0.6346910636908509
+        ],
+        "beta": 20.60809940306015,
+        "az_rel": 0.4767265943232431,
+        "s_ins": 143.12182041651025,
+        "roll": 0.8967163106259919,
+        "delta": 30.0
+      },
+      "dsep_min_px": 27.321,
+      "dsep_median_px": 53.672,
+      "dsep_min_mm": 2.325,
+      "dsep_median_mm": 4.954,
+      "visible_duct_ratio": 0.7333,
+      "visible_artery_ratio": 0.9333,
+      "clinical_resolvable_10": false,
+      "clinical_resolvable_15": false,
+      "clinical_resolvable_20": false,
+      "clip_duct_1.5mm": 17.578716607669957,
+      "clip_artery_1.5mm": 18.260809243108977,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 17.578716607669957,
+      "clip_artery_2.0mm": 18.260809243108977,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "U_mid",
+      "seed": 1,
+      "method": "C_adaptive_nocbf",
+      "V": 0.9605,
+      "cover": 1.0,
+      "hard_ok": false,
+      "final_scope_pose": {
+        "port_name": "U_mid",
+        "port": [
+          223.41899450037468,
+          -2.2707277811600452e-14,
+          97.98902818503707
+        ],
+        "tip": [
+          79.50663279956126,
+          -0.3014860312007942,
+          45.60909724216997
+        ],
+        "shaft": [
+          -0.9396905587658541,
+          -0.001968584031079461,
+          -0.342020143329643
+        ],
+        "axis": [
+          -0.6427885321018778,
+          -0.0003841990934290338,
+          -0.7660435727746626
+        ],
+        "right": [
+          -0.0005977067194159795,
+          0.9999998213733229,
+          0.0
+        ],
+        "up": [
+          -0.7660434359388446,
+          -0.0004578693908128397,
+          0.642788646921078
+        ],
+        "beta": 20.000000000242323,
+        "az_rel": 0.12003035525081099,
+        "s_ins": 153.1486725692139,
+        "roll": -0.11028235046173436,
+        "delta": 30.0
+      },
+      "dsep_min_px": 32.023,
+      "dsep_median_px": 87.45,
+      "dsep_min_mm": 2.722,
+      "dsep_median_mm": 7.946,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 29.782864794228946,
+      "clip_artery_1.5mm": 24.56582584404276,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 29.782864794228946,
+      "clip_artery_2.0mm": 24.56582584404276,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "U_mid",
+      "seed": 2,
+      "method": "C_adaptive_nocbf",
+      "V": 0.9482,
+      "cover": 1.0,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "U_mid",
+        "port": [
+          223.41899450037468,
+          -2.2707277811600452e-14,
+          97.98902818503707
+        ],
+        "tip": [
+          79.91447280024335,
+          -0.4875381161145587,
+          43.27990880924651
+        ],
+        "shaft": [
+          -0.9343947711854637,
+          -0.003174485800544757,
+          -0.35622511733616863
+        ],
+        "axis": [
+          -0.631097722036471,
+          -0.002250097551059199,
+          -0.7757000723871232
+        ],
+        "right": [
+          -0.00356534839400178,
+          0.9999936441252162,
+          2.168404344971009e-19
+        ],
+        "up": [
+          -0.7756951421345935,
+          -0.0027656410073124945,
+          0.6311017332400629
+        ],
+        "beta": 20.86854768343639,
+        "az_rel": 0.1946542771111455,
+        "s_ins": 153.5801848698999,
+        "roll": 0.012149429308146605,
+        "delta": 30.0
+      },
+      "dsep_min_px": 35.466,
+      "dsep_median_px": 93.449,
+      "dsep_min_mm": 2.995,
+      "dsep_median_mm": 8.541,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 28.05923591157282,
+      "clip_artery_1.5mm": 22.19034830599092,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 28.05923591157282,
+      "clip_artery_2.0mm": 22.19034830599092,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "U_mid",
+      "seed": 3,
+      "method": "C_adaptive_nocbf",
+      "V": 0.7653,
+      "cover": 0.8,
+      "hard_ok": false,
+      "final_scope_pose": {
+        "port_name": "U_mid",
+        "port": [
+          223.41899450037468,
+          -2.2707277811600452e-14,
+          97.98902818503707
+        ],
+        "tip": [
+          79.2098382321602,
+          2.54433327912218,
+          43.32199578427704
+        ],
+        "shaft": [
+          -0.9349412203612072,
+          0.01649549947136375,
+          -0.35441897941093237
+        ],
+        "axis": [
+          -0.6325668270845564,
+          0.007669471240875231,
+          -0.7744678098430318
+        ],
+        "right": [
+          0.012123474181116057,
+          0.9999265079863519,
+          -8.673617379884037e-19
+        ],
+        "up": [
+          -0.7744108926441806,
+          0.009389240496737493,
+          0.6326133191112384
+        ],
+        "beta": 20.757839179775374,
+        "az_rel": -1.010784881426017,
+        "s_ins": 154.24408842782694,
+        "roll": 0.39999498026330405,
+        "delta": 30.0
+      },
+      "dsep_min_px": 30.981,
+      "dsep_median_px": 69.348,
+      "dsep_min_mm": 2.345,
+      "dsep_median_mm": 5.719,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 0.8,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 29.205178842822708,
+      "clip_artery_1.5mm": 15.90552767767157,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 25.063286956964692,
+      "clip_artery_2.0mm": 15.90552767767157,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "U_mid",
+      "seed": 4,
+      "method": "C_adaptive_nocbf",
+      "V": 0.9598,
+      "cover": 1.0,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "U_mid",
+        "port": [
+          223.41899450037468,
+          -2.2707277811600452e-14,
+          97.98902818503707
+        ],
+        "tip": [
+          74.78454077161919,
+          -0.7422068475421851,
+          41.8428245576239
+        ],
+        "shaft": [
+          -0.9354714372762243,
+          -0.004671281045601859,
+          -0.353371432311312
+        ],
+        "axis": [
+          -0.633456090954884,
+          -0.003666729598431779,
+          -0.7737699502605473
+        ],
+        "right": [
+          -0.005788354115315137,
+          0.9999832473379922,
+          -4.336808689942018e-19
+        ],
+        "up": [
+          -0.7737569875540987,
+          -0.004478854475897827,
+          0.633466703208456
+        ],
+        "beta": 20.693666198365406,
+        "az_rel": 0.2861043679362164,
+        "s_ins": 158.88721750984575,
+        "roll": 0.057703429801582794,
+        "delta": 30.0
+      },
+      "dsep_min_px": 38.173,
+      "dsep_median_px": 97.113,
+      "dsep_min_mm": 3.027,
+      "dsep_median_mm": 7.982,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 26.79051974773638,
+      "clip_artery_1.5mm": 19.971317505496025,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 26.79051974773638,
+      "clip_artery_2.0mm": 19.971317505496025,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "U_mid",
+      "seed": 5,
+      "method": "C_adaptive_nocbf",
+      "V": 0.9484,
+      "cover": 1.0,
+      "hard_ok": false,
+      "final_scope_pose": {
+        "port_name": "U_mid",
+        "port": [
+          223.41899450037468,
+          -2.2707277811600452e-14,
+          97.98902818503707
+        ],
+        "tip": [
+          81.11482215359649,
+          -1.3983860209317371,
+          46.192044537146494
+        ],
+        "shaft": [
+          -0.9396472534529112,
+          -0.009233668712350864,
+          -0.3420201433256687
+        ],
+        "axis": [
+          -0.6427050352964476,
+          -0.013220660638360623,
+          -0.7659996421258155
+        ],
+        "right": [
+          -0.020565988614035358,
+          0.9997884976895501,
+          0.0
+        ],
+        "up": [
+          -0.7658376314317021,
+          -0.01575353991831468,
+          0.6428409976527031
+        ],
+        "beta": 20.0,
+        "az_rel": 0.5630125735699931,
+        "s_ins": 151.44424870487796,
+        "roll": 0.7912377361054719,
+        "delta": 30.0
+      },
+      "dsep_min_px": 29.783,
+      "dsep_median_px": 79.6,
+      "dsep_min_mm": 2.587,
+      "dsep_median_mm": 7.618,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 32.19304362801903,
+      "clip_artery_1.5mm": 21.579917031051963,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 32.19304362801903,
+      "clip_artery_2.0mm": 21.579917031051963,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "U_mid",
+      "seed": 6,
+      "method": "C_adaptive_nocbf",
+      "V": 0.9624,
+      "cover": 1.0,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "U_mid",
+        "port": [
+          223.41899450037468,
+          -2.2707277811600452e-14,
+          97.98902818503707
+        ],
+        "tip": [
+          82.79146933495406,
+          -1.7563790556555448,
+          46.80080295359157
+        ],
+        "shaft": [
+          -0.939619338184077,
+          -0.011735453098062629,
+          -0.34202014334114966
+        ],
+        "axis": [
+          -0.64285014939489,
+          -0.0005416763605746479,
+          -0.7659917701971009
+        ],
+        "right": [
+          -0.0008426165394667302,
+          0.9999996449986207,
+          5.421010862427522e-20
+        ],
+        "up": [
+          -0.765991498268966,
+          -0.000645437334663476,
+          0.6428503776076605
+        ],
+        "beta": 20.000000000943917,
+        "az_rel": 0.7155631510302612,
+        "s_ins": 149.66435816146523,
+        "roll": -0.8579412039605928,
+        "delta": 30.0
+      },
+      "dsep_min_px": 33.047,
+      "dsep_median_px": 87.552,
+      "dsep_min_mm": 2.955,
+      "dsep_median_mm": 8.324,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 27.800330740947444,
+      "clip_artery_1.5mm": 21.02444878971504,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 27.800330740947444,
+      "clip_artery_2.0mm": 21.02444878971504,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "U_mid",
+      "seed": 7,
+      "method": "C_adaptive_nocbf",
+      "V": 0.5737,
+      "cover": 0.6,
+      "hard_ok": false,
+      "final_scope_pose": {
+        "port_name": "U_mid",
+        "port": [
+          223.41899450037468,
+          -2.2707277811600452e-14,
+          97.98902818503707
+        ],
+        "tip": [
+          75.67260293161107,
+          2.148450456696983,
+          42.52288440373479
+        ],
+        "shaft": [
+          -0.936114780185044,
+          0.013612489656461972,
+          -0.3514311005651881
+        ],
+        "axis": [
+          -0.635144602944058,
+          0.001057693274419895,
+          -0.7723925262688475
+        ],
+        "right": [
+          0.0016652771714443936,
+          0.9999986134250098,
+          0.0
+        ],
+        "up": [
+          -0.7723914552886879,
+          0.0012862476413897758,
+          0.6351454836209006
+        ],
+        "beta": 20.574872623219864,
+        "az_rel": -0.8331064263157424,
+        "s_ins": 157.82935457931583,
+        "roll": 0.9371006797536295,
+        "delta": 30.0
+      },
+      "dsep_min_px": 33.756,
+      "dsep_median_px": 66.454,
+      "dsep_min_mm": 2.649,
+      "dsep_median_mm": 5.239,
+      "visible_duct_ratio": 0.7333,
+      "visible_artery_ratio": 0.6,
+      "clinical_resolvable_10": false,
+      "clinical_resolvable_15": false,
+      "clinical_resolvable_20": false,
+      "clip_duct_1.5mm": 19.000347088596712,
+      "clip_artery_1.5mm": 10.742897193977834,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 19.000347088596712,
+      "clip_artery_2.0mm": 10.742897193977834,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "U_mid",
+      "seed": 8,
+      "method": "C_adaptive_nocbf",
+      "V": 0.9078,
+      "cover": 0.9333,
+      "hard_ok": false,
+      "final_scope_pose": {
+        "port_name": "U_mid",
+        "port": [
+          223.41899450037468,
+          -2.2707277811600452e-14,
+          97.98902818503707
+        ],
+        "tip": [
+          88.8015096786543,
+          0.16715738322644316,
+          48.18585796739154
+        ],
+        "shaft": [
+          -0.9378732212993812,
+          0.0011645770508801367,
+          -0.34697617285602533
+        ],
+        "axis": [
+          -0.638754721292877,
+          0.010499252228480603,
+          -0.7693387886547135
+        ],
+        "right": [
+          0.016434843981977233,
+          0.9998649388308843,
+          0.0
+        ],
+        "up": [
+          -0.7692348808584718,
+          0.012643962960823573,
+          0.6388410039057433
+        ],
+        "beta": 20.30247547118971,
+        "az_rel": -0.0711453468591607,
+        "s_ins": 143.5348421988357,
+        "roll": -1.1123057912112178,
+        "delta": 30.0
+      },
+      "dsep_min_px": 31.053,
+      "dsep_median_px": 69.014,
+      "dsep_min_mm": 2.738,
+      "dsep_median_mm": 5.921,
+      "visible_duct_ratio": 0.9333,
+      "visible_artery_ratio": 0.9333,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 21.023348725225922,
+      "clip_artery_1.5mm": 20.197183544919202,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 21.023348725225922,
+      "clip_artery_2.0mm": 20.197183544919202,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "U_mid",
+      "seed": 9,
+      "method": "C_adaptive_nocbf",
+      "V": 0.8394,
+      "cover": 0.8667,
+      "hard_ok": false,
+      "final_scope_pose": {
+        "port_name": "U_mid",
+        "port": [
+          223.41899450037468,
+          -2.2707277811600452e-14,
+          97.98902818503707
+        ],
+        "tip": [
+          81.80585344315466,
+          1.0159231050104678,
+          46.44473373728504
+        ],
+        "shaft": [
+          -0.9396684409311804,
+          0.006741117900954154,
+          -0.3420201433357548
+        ],
+        "axis": [
+          -0.642797304942198,
+          0.0014351381429265906,
+          -0.7660349633910698
+        ],
+        "right": [
+          0.0022326393639749936,
+          0.9999975076576293,
+          2.1684043449710084e-19
+        ],
+        "up": [
+          -0.7660330541696733,
+          0.001710279813448046,
+          0.6427989070171498
+        ],
+        "beta": 20.00000000061498,
+        "az_rel": -0.4110289995490653,
+        "s_ins": 150.70543490519492,
+        "roll": 0.3639640962627161,
+        "delta": 30.0
+      },
+      "dsep_min_px": 33.245,
+      "dsep_median_px": 76.746,
+      "dsep_min_mm": 2.933,
+      "dsep_median_mm": 6.709,
+      "visible_duct_ratio": 0.9333,
+      "visible_artery_ratio": 0.8667,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 24.82271223007198,
+      "clip_artery_1.5mm": 20.415027572252058,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 24.82271223007198,
+      "clip_artery_2.0mm": 20.415027572252058,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "U_mid",
+      "seed": 0,
+      "method": "C_adaptive_cbf",
+      "V": 0.6657,
+      "cover": 0.8,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "U_mid",
+        "port": [
+          223.41899450037468,
+          -2.2707277811600452e-14,
+          97.98902818503707
+        ],
+        "tip": [
+          82.04725922549108,
+          -1.7155015625569185,
+          46.53013599728756
+        ],
+        "shaft": [
+          -0.9396234425863742,
+          -0.01140203507326116,
+          -0.3420201452229369
+        ],
+        "axis": [
+          -0.6426498882415378,
+          -0.01844277323228409,
+          -0.7659379774228731
+        ],
+        "right": [
+          -0.028686200287979566,
+          0.9995884662765162,
+          0.0
+        ],
+        "up": [
+          -0.7656227681150666,
+          -0.02197185022852251,
+          0.6429144692269402
+        ],
+        "beta": 20.00000011568193,
+        "az_rel": 0.695232148408751,
+        "s_ins": 150.45573457144573,
+        "roll": 1.2197628927514077,
+        "delta": 30.0
+      },
+      "dsep_min_px": 29.233,
+      "dsep_median_px": 69.374,
+      "dsep_min_mm": 2.636,
+      "dsep_median_mm": 6.587,
+      "visible_duct_ratio": 0.8,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 23.244424011955722,
+      "clip_artery_1.5mm": 16.638861924654556,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 23.244424011955722,
+      "clip_artery_2.0mm": 16.638861924654556,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "U_mid",
+      "seed": 1,
+      "method": "C_adaptive_cbf",
+      "V": 0.9498,
+      "cover": 1.0,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "U_mid",
+        "port": [
+          223.41899450037468,
+          -2.2707277811600452e-14,
+          97.98902818503707
+        ],
+        "tip": [
+          82.7166768902473,
+          -1.1773659071546632,
+          46.77577980417211
+        ],
+        "shaft": [
+          -0.9396597239951106,
+          -0.007862864963061222,
+          -0.34202014334832
+        ],
+        "axis": [
+          -0.6428277408608465,
+          0.0006304895181182355,
+          -0.7660105078017585
+        ],
+        "right": [
+          0.0009808058594587778,
+          0.9999995190098174,
+          1.0842021724855044e-19
+        ],
+        "up": [
+          -0.7660101393582245,
+          0.0007513075944589585,
+          0.6428280500548278
+        ],
+        "beta": 20.000000001381114,
+        "az_rel": 0.4794272345233732,
+        "s_ins": 149.7375209527013,
+        "roll": -0.6886338862246421,
+        "delta": 30.0
+      },
+      "dsep_min_px": 33.75,
+      "dsep_median_px": 85.304,
+      "dsep_min_mm": 3.136,
+      "dsep_median_mm": 8.607,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 23.862027684043536,
+      "clip_artery_1.5mm": 17.77036599247096,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 23.862027684043536,
+      "clip_artery_2.0mm": 17.77036599247096,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "U_mid",
+      "seed": 2,
+      "method": "C_adaptive_cbf",
+      "V": 0.9632,
+      "cover": 1.0,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "U_mid",
+        "port": [
+          223.41899450037468,
+          -2.2707277811600452e-14,
+          97.98902818503707
+        ],
+        "tip": [
+          75.19316763695426,
+          -0.4975677726367653,
+          42.876884973430236
+        ],
+        "shaft": [
+          -0.9373032703440236,
+          -0.0031463605930155416,
+          -0.3485006166671975
+        ],
+        "axis": [
+          -0.6374980791812672,
+          0.001853432846185471,
+          -0.7704497153136468
+        ],
+        "right": [
+          0.0029073421136431464,
+          0.9999957736719862,
+          0.0
+        ],
+        "up": [
+          -0.7704464591404317,
+          0.0022399609037757383,
+          0.637500773468645
+        ],
+        "beta": 20.395633526419136,
+        "az_rel": 0.19233103243413993,
+        "s_ins": 158.14073369125904,
+        "roll": -0.4576122948778224,
+        "delta": 30.0
+      },
+      "dsep_min_px": 38.514,
+      "dsep_median_px": 94.673,
+      "dsep_min_mm": 3.156,
+      "dsep_median_mm": 8.1,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 23.872633248163876,
+      "clip_artery_1.5mm": 18.25854967049926,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 23.872633248163876,
+      "clip_artery_2.0mm": 18.25854967049926,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "U_mid",
+      "seed": 3,
+      "method": "C_adaptive_cbf",
+      "V": 0.5903,
+      "cover": 0.6,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "U_mid",
+        "port": [
+          223.41899450037468,
+          -2.2707277811600452e-14,
+          97.98902818503707
+        ],
+        "tip": [
+          77.01656483509504,
+          3.1998793926419316,
+          44.690175239402315
+        ],
+        "shaft": [
+          -0.9394682476266328,
+          0.020533710352314244,
+          -0.3420201433256687
+        ],
+        "axis": [
+          -0.6426490988474651,
+          0.013368188064955159,
+          -0.7660440113325089
+        ],
+        "right": [
+          0.02079719204543863,
+          0.9997837150119145,
+          1.7347234759768075e-18
+        ],
+        "up": [
+          -0.7658783275126448,
+          0.01593156441894035,
+          0.6427881242692641
+        ],
+        "beta": 20.0,
+        "az_rel": -1.252099422971794,
+        "s_ins": 155.83542076609223,
+        "roll": 0.07767732611346902,
+        "delta": 30.0
+      },
+      "dsep_min_px": 34.091,
+      "dsep_median_px": 52.847,
+      "dsep_min_mm": 2.781,
+      "dsep_median_mm": 4.533,
+      "visible_duct_ratio": 0.6,
+      "visible_artery_ratio": 0.6,
+      "clinical_resolvable_10": false,
+      "clinical_resolvable_15": false,
+      "clinical_resolvable_20": false,
+      "clip_duct_1.5mm": 13.576165671273568,
+      "clip_artery_1.5mm": 8.474570386153164,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 13.576165671273568,
+      "clip_artery_2.0mm": 8.474570386153164,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "U_mid",
+      "seed": 4,
+      "method": "C_adaptive_cbf",
+      "V": 0.9612,
+      "cover": 1.0,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "U_mid",
+        "port": [
+          223.41899450037468,
+          -2.2707277811600452e-14,
+          97.98902818503707
+        ],
+        "tip": [
+          74.84949793012476,
+          -0.9787479031463447,
+          41.76639154520581
+        ],
+        "shaft": [
+          -0.9352536033227692,
+          -0.006161274853141697,
+          -0.35392476059744704
+        ],
+        "axis": [
+          -0.6329914728380336,
+          -0.004695882829557229,
+          -0.7741445239739075
+        ],
+        "right": [
+          -0.007418352090805758,
+          0.9999724836475536,
+          -4.336808689942018e-19
+        ],
+        "up": [
+          -0.7741232223403415,
+          -0.005742876648007666,
+          0.6330088909337784
+        ],
+        "beta": 20.727559830291042,
+        "az_rel": 0.37744836001620585,
+        "s_ins": 158.8547705589288,
+        "roll": 0.060257138752458535,
+        "delta": 30.0
+      },
+      "dsep_min_px": 39.429,
+      "dsep_median_px": 96.57,
+      "dsep_min_mm": 3.153,
+      "dsep_median_mm": 8.124,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 24.59160307078148,
+      "clip_artery_1.5mm": 18.552102997218277,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 24.59160307078148,
+      "clip_artery_2.0mm": 18.552102997218277,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "U_mid",
+      "seed": 5,
+      "method": "C_adaptive_cbf",
+      "V": 0.8628,
+      "cover": 1.0,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "U_mid",
+        "port": [
+          223.41899450037468,
+          -2.2707277811600452e-14,
+          97.98902818503707
+        ],
+        "tip": [
+          84.09528280127512,
+          -1.4587062115659224,
+          47.276564875727715
+        ],
+        "shaft": [
+          -0.9396411209039282,
+          -0.009837954523244036,
+          -0.3420201434962685
+        ],
+        "axis": [
+          -0.6426825033961951,
+          -0.016563391910678574,
+          -0.7659535585639726
+        ],
+        "right": [
+          -0.025763722793468308,
+          0.999668060201896,
+          0.0
+        ],
+        "up": [
+          -0.7656993080943858,
+          -0.01973381515551278,
+          0.6428959061334789
+        ],
+        "beta": 20.000000010401962,
+        "az_rel": 0.5998595268094195,
+        "s_ins": 148.27332329290903,
+        "roll": 1.126969187490511,
+        "delta": 30.0
+      },
+      "dsep_min_px": 30.821,
+      "dsep_median_px": 73.57,
+      "dsep_min_mm": 2.845,
+      "dsep_median_mm": 7.489,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 28.142794594616547,
+      "clip_artery_1.5mm": 19.019678625681404,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 28.142794594616547,
+      "clip_artery_2.0mm": 19.019678625681404,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "U_mid",
+      "seed": 6,
+      "method": "C_adaptive_cbf",
+      "V": 0.9579,
+      "cover": 1.0,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "U_mid",
+        "port": [
+          223.41899450037468,
+          -2.2707277811600452e-14,
+          97.98902818503707
+        ],
+        "tip": [
+          83.4716247953414,
+          -2.5015950060150436,
+          47.04421413281168
+        ],
+        "shaft": [
+          -0.939542529220436,
+          -0.016794562870244733,
+          -0.3420201433308622
+        ],
+        "axis": [
+          -0.6428264715974996,
+          -0.004504285273507805,
+          -0.7659985893118106
+        ],
+        "right": [
+          -0.007006828282238143,
+          0.9999754518774064,
+          4.336808689942018e-19
+        ],
+        "up": [
+          -0.7659797854845337,
+          -0.005367220579744515,
+          0.642842252167914
+        ],
+        "beta": 20.00000000031666,
+        "az_rel": 1.0240676420473662,
+        "s_ins": 148.95267148912507,
+        "roll": -0.8004808908999711,
+        "delta": 30.0
+      },
+      "dsep_min_px": 33.871,
+      "dsep_median_px": 83.605,
+      "dsep_min_mm": 3.122,
+      "dsep_median_mm": 8.307,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 24.347743055911565,
+      "clip_artery_1.5mm": 17.954237914619622,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 24.347743055911565,
+      "clip_artery_2.0mm": 17.954237914619622,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "U_mid",
+      "seed": 7,
+      "method": "C_adaptive_cbf",
+      "V": 0.3911,
+      "cover": 0.4,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "U_mid",
+        "port": [
+          223.41899450037468,
+          -2.2707277811600452e-14,
+          97.98902818503707
+        ],
+        "tip": [
+          73.87536527050847,
+          2.9586087969695214,
+          43.43799916442932
+        ],
+        "shaft": [
+          -0.9392846433099002,
+          0.018583043777033507,
+          -0.34263541750113113
+        ],
+        "axis": [
+          -0.6422772588577029,
+          0.007293864653370908,
+          -0.7664376832415364
+        ],
+        "right": [
+          0.011355523293604747,
+          0.9999355239667849,
+          0.0
+        ],
+        "up": [
+          -0.7663882663800144,
+          0.008703300965145723,
+          0.6423186730177991
+        ],
+        "beta": 20.037519521625313,
+        "az_rel": -1.1334062591795815,
+        "s_ins": 159.2101290008283,
+        "roll": 0.6201874953472977,
+        "delta": 30.0
+      },
+      "dsep_min_px": 35.902,
+      "dsep_median_px": 57.305,
+      "dsep_min_mm": 2.964,
+      "dsep_median_mm": 4.73,
+      "visible_duct_ratio": 0.5333,
+      "visible_artery_ratio": 0.4,
+      "clinical_resolvable_10": false,
+      "clinical_resolvable_15": false,
+      "clinical_resolvable_20": false,
+      "clip_duct_1.5mm": 11.364371163792924,
+      "clip_artery_1.5mm": 9.05574630573109,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 11.364371163792924,
+      "clip_artery_2.0mm": 9.05574630573109,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "U_mid",
+      "seed": 8,
+      "method": "C_adaptive_cbf",
+      "V": 0.9603,
+      "cover": 1.0,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "U_mid",
+        "port": [
+          223.41899450037468,
+          -2.2707277811600452e-14,
+          97.98902818503707
+        ],
+        "tip": [
+          86.09547932066923,
+          0.40155109625202495,
+          48.007142508736194
+        ],
+        "shaft": [
+          -0.9396886033830956,
+          0.0027477667486901203,
+          -0.3420201433392805
+        ],
+        "axis": [
+          -0.6427794411750571,
+          0.007711379018333649,
+          -0.7660124833423518
+        ],
+        "right": [
+          0.011996065289564905,
+          0.999928044619996,
+          0.0
+        ],
+        "up": [
+          -0.765957364623025,
+          0.009189135762796601,
+          0.642825695942285
+        ],
+        "beta": 20.00000000082995,
+        "az_rel": -0.16753953224959464,
+        "s_ins": 146.1372572630009,
+        "roll": -0.6682886920177328,
+        "delta": 30.0
+      },
+      "dsep_min_px": 31.364,
+      "dsep_median_px": 76.968,
+      "dsep_min_mm": 2.966,
+      "dsep_median_mm": 7.747,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 21.590774930774618,
+      "clip_artery_1.5mm": 19.19209950174925,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 21.590774930774618,
+      "clip_artery_2.0mm": 19.19209950174925,
+      "dual_clip_2.0mm": true
+    },
+    {
+      "port": "U_mid",
+      "seed": 9,
+      "method": "C_adaptive_cbf",
+      "V": 0.9614,
+      "cover": 1.0,
+      "hard_ok": true,
+      "final_scope_pose": {
+        "port_name": "U_mid",
+        "port": [
+          223.41899450037468,
+          -2.2707277811600452e-14,
+          97.98902818503707
+        ],
+        "tip": [
+          82.10909275270043,
+          0.8923788406143371,
+          46.48482178121897
+        ],
+        "shaft": [
+          -0.9395229713188856,
+          0.005933132848490602,
+          -0.34243449636205536
+        ],
+        "axis": [
+          -0.6424387476507998,
+          0.003772992461688554,
+          -0.7663277497551267
+        ],
+        "right": [
+          0.005872820420050643,
+          0.9999827548414593,
+          4.336808689942018e-19
+        ],
+        "up": [
+          -0.766314534311588,
+          0.004500505257213367,
+          0.6424498267999174
+        ],
+        "beta": 20.0252663326772,
+        "az_rel": -0.3618207995242931,
+        "s_ins": 150.40601034938607,
+        "roll": 0.03254784693566652,
+        "delta": 30.0
+      },
+      "dsep_min_px": 34.822,
+      "dsep_median_px": 83.497,
+      "dsep_min_mm": 3.168,
+      "dsep_median_mm": 7.972,
+      "visible_duct_ratio": 1.0,
+      "visible_artery_ratio": 1.0,
+      "clinical_resolvable_10": true,
+      "clinical_resolvable_15": true,
+      "clinical_resolvable_20": true,
+      "clip_duct_1.5mm": 23.94818206795437,
+      "clip_artery_1.5mm": 19.15915493474023,
+      "dual_clip_1.5mm": true,
+      "clip_duct_2.0mm": 23.94818206795437,
+      "clip_artery_2.0mm": 19.15915493474023,
+      "dual_clip_2.0mm": true
+    }
+  ],
+  "groups": {
+    "B_fixed": {
+      "dsep_min_px": 43.65435,
+      "dsep_median_px": 93.73889999999999,
+      "dsep_min_mm": 3.0012499999999998,
+      "dsep_median_mm": 7.15725,
+      "visible_duct_ratio": 0.9033299999999999,
+      "visible_artery_ratio": 0.9299950000000001,
+      "clinical_resolvable_10_rate": 0.9,
+      "clinical_resolvable_15_rate": 0.9,
+      "clinical_resolvable_20_rate": 0.9,
+      "dual_clip_1.5mm_rate": 0.9,
+      "dual_clip_2.0mm_rate": 0.9,
+      "clip_duct_1.5mm_mean_mm": 21.87527321698513,
+      "clip_artery_1.5mm_mean_mm": 15.96211156235671,
+      "clip_duct_2.0mm_mean_mm": 21.781992472019805,
+      "clip_artery_2.0mm_mean_mm": 15.96211156235671
+    },
+    "B_serial_fair": {
+      "dsep_min_px": 50.63275,
+      "dsep_median_px": 114.69770000000001,
+      "dsep_min_mm": 3.0045500000000005,
+      "dsep_median_mm": 7.46425,
+      "visible_duct_ratio": 0.9800000000000001,
+      "visible_artery_ratio": 0.963335,
+      "clinical_resolvable_10_rate": 0.95,
+      "clinical_resolvable_15_rate": 0.95,
+      "clinical_resolvable_20_rate": 0.95,
+      "dual_clip_1.5mm_rate": 1.0,
+      "dual_clip_2.0mm_rate": 1.0,
+      "clip_duct_1.5mm_mean_mm": 23.899477629310493,
+      "clip_artery_1.5mm_mean_mm": 17.13662557425578,
+      "clip_duct_2.0mm_mean_mm": 23.806196884345173,
+      "clip_artery_2.0mm_mean_mm": 17.13662557425578
+    },
+    "C_pareto_3d": {
+      "dsep_min_px": 42.90729999999999,
+      "dsep_median_px": 110.48329999999996,
+      "dsep_min_mm": 2.701,
+      "dsep_median_mm": 7.707249999999999,
+      "visible_duct_ratio": 0.936665,
+      "visible_artery_ratio": 0.8966750000000001,
+      "clinical_resolvable_10_rate": 0.75,
+      "clinical_resolvable_15_rate": 0.75,
+      "clinical_resolvable_20_rate": 0.75,
+      "dual_clip_1.5mm_rate": 1.0,
+      "dual_clip_2.0mm_rate": 1.0,
+      "clip_duct_1.5mm_mean_mm": 24.936272322046015,
+      "clip_artery_1.5mm_mean_mm": 17.580025327409878,
+      "clip_duct_2.0mm_mean_mm": 24.001512556042048,
+      "clip_artery_2.0mm_mean_mm": 17.04348109438631
+    },
+    "C_adaptive_nocbf": {
+      "dsep_min_px": 48.0368,
+      "dsep_median_px": 118.08795000000005,
+      "dsep_min_mm": 2.8095000000000003,
+      "dsep_median_mm": 7.57585,
+      "visible_duct_ratio": 0.9599899999999998,
+      "visible_artery_ratio": 0.9433300000000001,
+      "clinical_resolvable_10_rate": 0.9,
+      "clinical_resolvable_15_rate": 0.9,
+      "clinical_resolvable_20_rate": 0.9,
+      "dual_clip_1.5mm_rate": 1.0,
+      "dual_clip_2.0mm_rate": 1.0,
+      "clip_duct_1.5mm_mean_mm": 26.681797452834342,
+      "clip_artery_1.5mm_mean_mm": 21.126362908390178,
+      "clip_duct_2.0mm_mean_mm": 26.24597079405682,
+      "clip_artery_2.0mm_mean_mm": 20.7918048129985
+    },
+    "C_adaptive_cbf": {
+      "dsep_min_px": 51.539049999999996,
+      "dsep_median_px": 122.21924999999996,
+      "dsep_min_mm": 3.02485,
+      "dsep_median_mm": 7.907199999999999,
+      "visible_duct_ratio": 0.946665,
+      "visible_artery_ratio": 0.95,
+      "clinical_resolvable_10_rate": 0.9,
+      "clinical_resolvable_15_rate": 0.9,
+      "clinical_resolvable_20_rate": 0.9,
+      "dual_clip_1.5mm_rate": 1.0,
+      "dual_clip_2.0mm_rate": 1.0,
+      "clip_duct_1.5mm_mean_mm": 23.430700088428477,
+      "clip_artery_1.5mm_mean_mm": 18.16283920870037,
+      "clip_duct_2.0mm_mean_mm": 23.265601944155872,
+      "clip_artery_2.0mm_mean_mm": 18.07656416869109
+    }
+  },
+  "wilcoxon": {
+    "C_adaptive_cbf_vs_B_fixed|dsep_median_px": {
+      "p": 9.5367431640625e-06,
+      "median_diff": 21.502499999999994,
+      "pairs": 20
+    },
+    "C_adaptive_cbf_vs_B_fixed|dsep_median_mm": {
+      "p": 6.29425048828125e-05,
+      "median_diff": 0.5944999999999996,
+      "pairs": 20
+    },
+    "C_adaptive_cbf_vs_B_fixed|clip_duct_2.0mm": {
+      "p": 0.00365447998046875,
+      "median_diff": 1.0811260113201655,
+      "pairs": 20
+    },
+    "C_adaptive_cbf_vs_B_fixed|clip_artery_2.0mm": {
+      "p": 1.9073486328125e-06,
+      "median_diff": 1.6078419358904679,
+      "pairs": 20
+    },
+    "C_adaptive_cbf_vs_B_serial_fair|dsep_median_px": {
+      "p": 0.01531219482421875,
+      "median_diff": 4.6044999999999945,
+      "pairs": 20
+    },
+    "C_adaptive_cbf_vs_B_serial_fair|dsep_median_mm": {
+      "p": 0.01531219482421875,
+      "median_diff": 0.32649999999999935,
+      "pairs": 20
+    },
+    "C_adaptive_cbf_vs_B_serial_fair|clip_duct_2.0mm": {
+      "p": 0.2942523956298828,
+      "median_diff": 0.632511176706311,
+      "pairs": 20
+    },
+    "C_adaptive_cbf_vs_B_serial_fair|clip_artery_2.0mm": {
+      "p": 0.0031528472900390625,
+      "median_diff": 1.271982971992486,
+      "pairs": 20
+    },
+    "C_adaptive_cbf_vs_C_pareto_3d|dsep_median_px": {
+      "p": 0.013616561889648438,
+      "median_diff": 9.46799999999999,
+      "pairs": 20
+    },
+    "C_adaptive_cbf_vs_C_pareto_3d|dsep_median_mm": {
+      "p": 0.21616744995117188,
+      "median_diff": 0.30349999999999966,
+      "pairs": 20
+    },
+    "C_adaptive_cbf_vs_C_pareto_3d|clip_duct_2.0mm": {
+      "p": 0.5216732025146484,
+      "median_diff": -1.181759010159082,
+      "pairs": 20
+    },
+    "C_adaptive_cbf_vs_C_pareto_3d|clip_artery_2.0mm": {
+      "p": 0.36827659606933594,
+      "median_diff": 0.770579691495179,
+      "pairs": 20
+    }
+  },
+  "definitions": {
+    "resolvable": "both visible ratios >=0.8 and median 2-D separation >= threshold px",
+    "dual_clip": "both vessels have a continuous >=5 mm visible/clear segment",
+    "clearance": "nearest vertex to GB/liver/other vessel >= threshold"
+  }
+}

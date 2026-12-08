@@ -21,7 +21,8 @@ FIG = os.path.join(HERE, "figures")
 plt.rcParams.update({"font.size": 9.5, "axes.titlesize": 10.5, "axes.labelsize": 9.5,
                      "axes.spines.top": False, "axes.spines.right": False,
                      "figure.dpi": 300, "savefig.dpi": 300, "legend.frameon": False,
-                     "font.family": "DejaVu Sans"})
+                     "font.family": "serif", "font.serif": ["Times New Roman", "Nimbus Roman", "DejaVu Serif"],
+                     "mathtext.fontset": "stix", "pdf.fonttype": 42, "ps.fonttype": 42})
 METHODS = ("B_fixed", "B_serial_fair", "C_pareto", "C_pareto_3d", "C_adaptive_cbf", "C_adaptive_nocbf")
 COLORS = {"B_fixed": "#7f8c8d", "B_serial_fair": "#e67e22", "C_pareto": "#8e44ad",
           "C_pareto_3d": "#2c7a4b", "C_adaptive_cbf": "#2563eb", "C_adaptive_nocbf": "#16a085"}
@@ -55,11 +56,11 @@ def mv(st, metric):
 def gallery():
     specs = [
         ("fig_gb_view_rest.png", "B2 rest: gallbladder occludes Calot", None),
-        ("fig_gb_view_exposed.png", "B2 exposed: capped duct + artery", None),
-        ("fig_gb_view_overretract.png", "B2 over-retraction: dragged/rolled", None),
-        ("fig_gb_view_exposed.png", "Capped tube mouths (close-up)", (230, 140, 570, 460)),
-        ("../results/renders/gb_L_low_C_pareto.png", "L_low: C_pareto 30-deg view", None),
-        ("../results/renders/gb_U_mid_C_pareto.png", "U_mid: C_pareto 30-deg view", None),
+        ("../results/renders/gb_U_mid_ours_v7.png", "B2 exposed: capped duct + artery (Ours)", None),
+        ("../results/renders/gb_over_ours_v7.png", "B2 over-retraction: dragged/rolled (Ours)", None),
+        ("../results/renders/gb_L_low_ours_v7.png", "Capped tube mouths (close-up, Ours)", (230, 230, 540, 480)),
+        ("../results/renders/gb_L_low_ours_v7.png", "L_low: Ours (Full) 30-deg view", None),
+        ("../results/renders/gb_U_mid_ours_v7.png", "U_mid: Ours (Full) 30-deg view", None),
     ]
     fig, axes = plt.subplots(2, 3, figsize=(16.0, 10.4))
     for ax, (fn, title, crop) in zip(axes.ravel(), specs):
@@ -79,6 +80,7 @@ def gallery():
     fig.tight_layout(rect=(0, 0, 1, 0.95))
     out = os.path.join(FIG, "fig_v7_b2_gallery.png")
     fig.savefig(out, dpi=300, bbox_inches="tight")
+    fig.savefig(os.path.join(FIG, "fig_v7_b2_gallery.pdf"), bbox_inches="tight")
     plt.close(fig)
     return out
 

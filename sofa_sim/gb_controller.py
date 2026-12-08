@@ -105,11 +105,17 @@ def make_gb_scene(
     presettle: bool = True,
     **kwargs,
 ) -> SofaGallbladderScene:
+    gp = case.get("grasp_point_3d_mm")
+    if gp is None:
+        gp = gb_grasp_point(float(grasp_xy[0]), float(grasp_xy[1]))
+    else:
+        gp = tuple(float(v) for v in gp)
     return SofaGallbladderScene(
-        grasp_point_mm=gb_grasp_point(float(grasp_xy[0]), float(grasp_xy[1])),
+        grasp_point_mm=gp,
         kappa=case["kappa"],
         young_modulus_pa=case["young_modulus_pa"],
         anatomy_shift_xy_mm=(case["dx_mm"], case["dy_mm"]),
+        anatomy_yaw_deg=float(case.get("yaw_deg", 0.0)),
         delta_deg=case["delta"],
         presettle=presettle,
         **kwargs,
